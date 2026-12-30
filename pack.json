@@ -1,0 +1,101 @@
+{
+  "id": "xdu-lang-en",
+  "language": "en",
+  "version": "0.1.11",
+  "game": "Symphogear XD Unlimited, Japanese client 9.0.0 (story tables match the 9.0.0 CDN Utage scripts)",
+  "global_po_sha256": "8ee3ba155c95e722f606cf964026ea44c42e8100435ef372a7f35e7e8d7a1a48",
+  "generated": {
+    "files": 3287,
+    "content_sha256": "44ddf78b1bf0ab3bd51f70efa6eb4cac3de036450311d5122203bfe7b3c075b7",
+    "story": {
+      "tables": 3025,
+      "scenes_listed": 1541,
+      "english_rows": 121717,
+      "rows_in_tables": 682897,
+      "rows_by_source": {
+        "added_kamihikouki": 15,
+        "added_sonocchi": 3,
+        "added_teebalen": 7,
+        "author_kamihikouki": 9688,
+        "caption_cinnamoki": 1557,
+        "caption_sushirism": 390,
+        "extended_ocr_teebalen": 1,
+        "fan_badstion": 1479,
+        "fan_badstion_531gopen": 1398,
+        "fan_badstion_7thspacevelocity": 598,
+        "fan_badstion_balentine": 736,
+        "fan_badstion_chariotdunord": 67,
+        "fan_badstion_eri": 117,
+        "fan_badstion_gordof": 2933,
+        "fan_badstion_sonocchi": 10672,
+        "fan_badstion_sushirism": 40839,
+        "fan_badstion_the_masked_translator": 3157,
+        "fan_badstion_white_knight": 64,
+        "fan_badstion_zoid9000": 2240,
+        "fan_cinnamoki_si2": 210,
+        "fan_sushirism_ev128": 332,
+        "fan_web_eng": 9435,
+        "fix": 27,
+        "ocr_badstion_sonocchi": 99,
+        "ocr_badstion_sushirism": 488,
+        "ocr_badstion_the_masked_translator": 78,
+        "ocr_faithseafood": 329,
+        "ocr_kamihikouki": 349,
+        "ocr_kantan_subs": 203,
+        "ocr_sonocchi": 2192,
+        "ocr_sushirism": 322,
+        "ocr_teebalen": 3330,
+        "ocr_yukipogames": 50,
+        "official_en": 28309,
+        "revised_caption_cinnamoki": 3
+      },
+      "unrecorded_english_rows": 0
+    },
+    "po": {
+      "db/help_titles.po": {
+        "entries": 138,
+        "translated": 138
+      },
+      "ui/code_literals.po": {
+        "entries": 249,
+        "translated": 249
+      },
+      "ui/global_1.2.0.po": {
+        "entries": 1646,
+        "translated": 1646
+      },
+      "ui/ui.po": {
+        "entries": 139,
+        "translated": 139
+      }
+    }
+  },
+  "form": "release 1",
+  "release": {
+    "files": 3047,
+    "content_sha256": "f090fd3243eff5e926c7a67589baddda7052901be30b5a9570e7b5c8e0e5b594",
+    "story_scripts": 3025,
+    "story_english_rows": 121717,
+    "prebuilt": {
+      "parts": [
+        "L1 catalog",
+        "L2 scene texts",
+        "L3 code literals"
+      ],
+      "client": "DMM 8.4.0",
+      "client_sha1": {
+        "GameAssembly.dll": "eb92a0daa057da2b1a5bfc664cc92b19aafbe4f9",
+        "DMM_Symphogear_Data/il2cpp_data/Metadata/global-metadata.dat": "efb03d6db0d88fc781cc9272e527e60c2800462b"
+      },
+      "files": {
+        "gettext/en_US/LC_MESSAGES/messages.mo": "8f24826858ff250c845b4c3d50448f5e38c38cbed01d6025a39ea8c64f26ac37",
+        "messages.mo": "8f24826858ff250c845b4c3d50448f5e38c38cbed01d6025a39ea8c64f26ac37",
+        "messages.po": "a5a1ef70e16fe9e758ab12fcadacae43b132b6706cbb75d7db06df85e86dcbe4",
+        "ui/literals.tsv": "24b8476de5e6d87734de637baad12197adfbcd15037e7c6d1a65c779d0247700",
+        "ui/place_texts.tsv": "4976b562e3fa742b2091c32715a351f9bd59370cdf29d96d817872902ead37ba",
+        "ui/scene_texts.tsv": "018e7bffef24bceca253fe97b4bff3ab24daab6c54570355d663d308ef87c968"
+      },
+      "native_port": "5824ee3"
+    }
+  }
+}

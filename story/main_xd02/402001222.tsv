@@ -1,0 +1,60 @@
+row	ja	source_id	english
+19	5efa4037fa3d	fan_badstion_sushirism	You're just relics of our past that we've already overcome!\n You're no match for us!
+40	1d6a323130b9	fan_badstion_sushirism	Now, what's next……? Eh, what's this?
+48	922b251f5489	fan_badstion_sushirism	So many blocks all stacked up, like a wall.
+51	1e272411c705	fan_badstion_sushirism	Funununu……! And this time they don't move when pushed, dess.
+55	dd2da918aa05	fan_badstion_sushirism	It's testing something different then.
+59	a93a678516ec	fan_badstion_sushirism	If it's not about erasing the blocks, then what? Ah, over here. There's an opening\n between them, it looks like a pathway.
+60	fe22307cad75	fan_badstion_sushirism	What's inside?
+69	6862af4b29e2	fan_badstion_sushirism	……I see, so that's what this is about. This time it's a maze……
+73	47727f0ae94f	fan_badstion_sushirism	An actual labyrinth, dess!
+74	ea234227732b	fan_badstion_sushirism	Sure is.
+78	67461fa3370a	fan_badstion_sushirism	Let's get a move on then.
+89	d40cced152b5	fan_badstion_sushirism	T……totally lost, dess. No matter where we go, it's just dead ends and loops!
+92	c1cb67db419d	fan_badstion_sushirism	I don't have anything else to serve as markers either.
+95	55be319f68d7	fan_badstion_sushirism	Plus, the floor and the walls are impervious to our attacks. We can't make\n markers that way either……
+98	70bebc7e9834	fan_badstion_sushirism	Ahh, another dead end…… Huh? What direction did we even come in from……?
+101	5da8dbae9f27	fan_badstion_sushirism	That way, probably.
+104	485850722b48	fan_badstion_sushirism	I thought it was in the other direction, though…… I'm starting to lose confidence\n in my sense of direction.
+108	e3aa60b9f549	fan_badstion_sushirism	And all that surrounds us is blocks and more blocks, it's impossible to tell……
+109	1132a4f97c3d	fan_badstion_sushirism	Yeah…… there were so many splits in the road too, finding the entrance might\n be just as hard as the exit now……
+119	a797c8a28433	fan_badstion_sushirism	Another dead end……
+120	39a467c00f77	fan_badstion_sushirism	Does this maze even have an exit!? I'd love to break the walls to cheat our way through,\n if only we could.
+124	674ec195fa13	fan_badstion_sushirism	I want a mapping function……
+127	9be6c97fe92b	fan_badstion_sushirism	If only we had something to write on, but I'm sorry to say I didn't bring anything\n like that with me either.
+130	40d145636612	fan_badstion_sushirism	Same here. ……Looks like we'll just have to check every path.
+136	615d2e9cf430	fan_badstion_sushirism	-AH!!
+137	28235a79e5f6	fan_badstion_sushirism	What is it, Kiri-chan?
+138	56327ca6eed8	fan_badstion_sushirism	That made me remember, dess! If I put my left hand on the wall like this-
+139	f8bd9e89e5e7	fan_badstion_sushirism	And keep walking with it just like that, there's a strat where I'll eventually reach\n the exit for sure, dess!
+140	4e9d65b41f44	fan_badstion_sushirism	It's my own discovery I came up with sometime ago while gaming, the ultimate trick!
+144	e0b507ae3b12	fan_badstion_sushirism	Ah, the left-hand rule. It's actually pretty famous.
+147	1c0137093b39	fan_badstion_sushirism	What, dess!?
+150	f3b259f159c7	fan_badstion_sushirism	A very common and well-known method of conquering mazes.
+153	1563430854fd	fan_badstion_sushirism	I think I read about that in a book somewhere too.
+157	d93b7fd8375c	fan_badstion_sushirism	N-No way……!? I-It was supposed to be my own discovery……!
+158	acd758691998	fan_badstion_sushirism	Don't be so upset about it, Kiri-chan……
+162	81c2dfc5d34d	fan_badstion_sushirism	Still, it's simple enough to start with, let's give it a try.
+165	20e5ff1faff8	fan_badstion_sushirism	And here I thought I had a eureka moment, what was even the point of it……!?
+177	109be2351523	fan_badstion_sushirism	We've walked a good bit…… but we still haven't seen anything……
+178	1b84df304097	fan_badstion_sushirism	You gotta believe…… it's the ultimate trick I'm telling you, dess.
+181	fe9ddd41fcda	fan_badstion_sushirism	Ah, over there-
+182	ad1d463c8fba	fan_badstion_sushirism	It must be the exit!
+183	d1c91f86b57a	fan_badstion_sushirism	Actually the opposite…… this is the entrance again……
+187	8cfe01639c55	fan_badstion_sushirism	That means the goal isn't outside. That's gonna make looking for it pretty annoying……
+191	b5a9a8f51094	fan_badstion_sushirism	W-W-What do you mean, dess!?
+192	888c82487779	fan_badstion_sushirism	The left-hand rule relies on the exit to lead outside of the maze, where the exit is\n connected to the outer walls. Otherwise, it won't work.
+196	ef7d771412f2	fan_badstion_sushirism	Multiple floors, teleportation devices of any kind, or switching mechanisms\n can make it useless too.
+204	10181010d14d	fan_badstion_sushirism	It can't be…… my ultimate trick……
+209	ebb56576c1e5	fan_badstion_sushirism	Umm, but…… now we know where the exit isn't.
+218	2d026bb2b884	fan_badstion_sushirism	R-Right, dess! That means we're one step closer to it!
+219	81ffa52cb070	fan_badstion_sushirism	That was a quick rebound. But, Serena's right.
+223	523315f54d44	fan_badstion_sushirism	Anyway, the exit is probably in the center, so let's choose paths\n that lead us closer there.
+234	0ddd5f6ee852	fan_badstion_sushirism	……This sure is a long maze.
+238	0f8bee504e1c	fan_badstion_sushirism	Yeah…… my legs are gonna turn into bread, dess.
+239	cd67fc5dda34	fan_badstion_sushirism	I think you mean they're gonna turn into lead, but we did walk enough\n where we could've made bread multiple times over……
+243	edc27fa2e004	fan_badstion_sushirism	-W, What is that!?
+247	007c35a92804	fan_badstion_sushirism	A dead end…… ah, but there's something on the ground……?
+248	658eedd2750b	fan_badstion_sushirism	It's a seal, dess! Could it be-
+252	72e6cf3c221e	fan_badstion_sushirism	Must be the exit! Please…… tell me we're right!
+255	67b288e87b1a	fan_badstion_sushirism	Hmph, does appear that way.

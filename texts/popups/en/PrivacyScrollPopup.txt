@@ -1,0 +1,8 @@
+### 0 Title
+<b><size=32>Privacy Policy</size></b>
+### 1 Text
+Project BURST runs only on this computer.
+
+There is no account, no analytics and no advertising; no data is sent anywhere.
+
+Your save and settings stay in the save folder you chose in the launcher.

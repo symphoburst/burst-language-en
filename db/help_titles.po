@@ -1,0 +1,597 @@
+# English titles of the help and FAQ pages (client DBs HelpMst/FaqMst; UI by the user's decision 2026-12-03:
+# help/FAQ titles -> yes). Applied by the profile step "en-help-titles" (save-data scripts/en_texts.py).
+# Entries marked 'source: Global 1.2.0' are Global's official wording; 'fuzzy' ones are our drafts.
+msgid ""
+msgstr ""
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: FaqMst.middleTitle 20/80
+msgid "1つのデータを複数のスマートフォンまたはPCで利用できますか？"
+msgstr "Can I use one account on several phones or PCs?"
+
+#. source: Global 1.2.0 (messages.po)
+#: HelpMst.middleTitle 50/40
+msgid "SPクエスト"
+msgstr "SP Quest"
+
+#. source: Global 1.2.0 (messages.po)
+#: HelpMst.middleTitle 50/15
+msgid "XDクエスト"
+msgstr "XD Quest"
+
+#: HelpMst.middleTitle 60/41
+msgid "XDプレミアムパス"
+msgstr "XD Premium Pass"
+
+#: HelpMst.middleTitle 60/42
+msgid "XDボーナスパス"
+msgstr "XD Bonus Pass"
+
+#: FaqMst.middleTitle 20/30
+msgid "iOSからAndroid等、異なるOS間でデータを引き継げますか？"
+msgstr "Can I transfer data between different systems (e.g. iOS to Android)?"
+
+#: FaqMst.middleTitle 10/20
+msgid "iOS・Android・PC版による違いはありますか？"
+msgstr "Are there differences between iOS, Android and PC?"
+
+#: FaqMst.middleTitle 70/10
+msgid "「Shift / Shift for docomo版 戦姫絶唱シンフォギアXD UNLIMITED」はいつまで遊ぶ事ができますか？"
+msgstr "Until when will it be possible to play \"Shift / Shift for docomo version: Symphogear XD UNLIMITED\"?"
+
+#: FaqMst.middleTitle 60/20
+msgid "『戦姫絶唱シンフォギアXD UNLIMITED』に原作者は関わっていますか？"
+msgstr "Is the original creator involved in Symphogear XD UNLIMITED?"
+
+#: FaqMst.middleTitle 20/40
+msgid "『機種変更コード』や『パスワード』が分からず、データが引き継げません"
+msgstr "I can't transfer my data because I don't know my Transfer Code or password"
+
+#: FaqMst.middleTitle 40/30
+msgid "『歌唱石』の入手・消費履歴を確認したい"
+msgstr "I want to check my Song Stone history"
+
+#: FaqMst.middleTitle 40/20
+msgid "『歌唱石』を購入したのに反映されません"
+msgstr "I bought Song Stones but didn't receive them"
+
+#: FaqMst.middleTitle 30/20
+msgid "お問い合わせフォーム以外の方法でサポートしてほしい"
+msgstr "I want support other than through the contact form"
+
+#: HelpMst.largeTitle 60, HelpMst.largeTitle 70
+msgid "お役立ち情報"
+msgstr "Useful Info"
+
+#: HelpMst.middleTitle 60/50
+msgid "お気に入り機能"
+msgstr "Favorites"
+
+#: FaqMst.middleTitle 70/30
+msgid "アイテムはどうなりますか？"
+msgstr "What happens to my items?"
+
+#. source: Global 1.2.0 (messages.po)
+#: HelpMst.middleTitle 50/80
+msgid "アドベントバトル"
+msgstr "Advent Battle"
+
+#: HelpMst.middleTitle 70/70
+msgid "アドベントバトルの遊び方"
+msgstr "How to Play Advent Battles"
+
+#: HelpMst.middleTitle 10/96
+msgid "アドヴァンスシステム"
+msgstr "Advance System"
+
+#: HelpMst.middleTitle 60/157
+msgid "アドヴァンススキルの変換について"
+msgstr "About Advance Skill Conversion"
+
+#: FaqMst.middleTitle 50/30
+msgid "アプリの通知が行われない"
+msgstr "I don't get app notifications"
+
+#: FaqMst.middleTitle 10/30
+msgid "アプリをSDカード等に保存できますか？"
+msgstr "Can I store the app on an SD card?"
+
+#. source: Global 1.2.0 (messages.po)
+#: HelpMst.middleTitle 50/20
+msgid "イベントクエスト"
+msgstr "Event Quest"
+
+#: HelpMst.middleTitle 70/50
+msgid "イベントクエストの遊び方"
+msgstr "How to Play Event Quests"
+
+#. source: Global 1.2.0 (messages.po)
+#: HelpMst.middleTitle 20/10
+msgid "エネミー"
+msgstr "Enemy"
+
+#: HelpMst.middleTitle 30/82
+msgid "オート周回"
+msgstr "Auto Repeat"
+
+#: HelpMst.largeTitle 10
+msgid "カードと楽曲"
+msgstr "Cards and Music"
+
+#: HelpMst.largeTitle 40
+msgid "カードの育成"
+msgstr "Card Growth"
+
+#: HelpMst.middleTitle 40/41
+msgid "カード上限解放"
+msgstr "Card Limit Unlock"
+
+#: HelpMst.middleTitle 40/61
+msgid "カード分解"
+msgstr "Card Decomposition"
+
+#. source: Global 1.2.0 (messages.po)
+#: HelpMst.middleTitle 40/50
+msgid "カード売却"
+msgstr "Sell Cards"
+
+#. source: Global 1.2.0 (messages.po)
+#: HelpMst.middleTitle 40/20
+msgid "カード強化"
+msgstr "Enhance"
+
+#. source: Global 1.2.0 (messages.po)
+#: HelpMst.middleTitle 40/30
+msgid "カード覚醒"
+msgstr "Card Awakening"
+
+#: HelpMst.middleTitle 40/42
+msgid "カード超覚醒"
+msgstr "Card Super Sense"
+
+#: HelpMst.middleTitle 40/60
+msgid "カード錬成"
+msgstr "Card Alchemy"
+
+#. source: Global 1.2.0 (messages.po)
+#: HelpMst.middleTitle 40/40
+msgid "カード限界突破"
+msgstr "Limit Break"
+
+#: HelpMst.middleTitle 60/160
+msgid "ガチャボーナスについて"
+msgstr "About Gacha Bonuses"
+
+#: HelpMst.middleTitle 10/60
+msgid "キャラクタータイプ"
+msgstr "Character Type"
+
+#. source: Global 1.2.0 (messages.po)
+#: HelpMst.middleTitle 60/60
+msgid "キャラクタールーム"
+msgstr "Character Room"
+
+#: HelpMst.middleTitle 10/92
+msgid "ギア形状スキル"
+msgstr "Form Skill"
+
+#: FaqMst.largeTitle 70
+msgid "クローズについて"
+msgstr "About the Service End"
+
+#: HelpMst.middleTitle 70/60
+msgid "ゲームの最新攻略情報"
+msgstr "Latest Strategy Info"
+
+#: FaqMst.middleTitle 10/80
+msgid "ゲーム画面を動画配信サイトで生放送・実況していいですか？"
+msgstr "May I stream or record gameplay on video sites?"
+
+#: HelpMst.middleTitle 60/150
+msgid "ゴールドアリーナメダルショップについて"
+msgstr "About the Gold Arena Medal Shop"
+
+#. source: Global 1.2.0 (messages.po)
+#: HelpMst.middleTitle 50/30
+msgid "サイドクエスト"
+msgstr "Side Quest"
+
+#. source: Global 1.2.0 (messages.po)
+#: FaqMst.largeTitle 30
+msgid "サポート"
+msgstr "Support"
+
+#. source: Global 1.2.0 (messages.po)
+#: FaqMst.largeTitle 60
+msgid "シンフォギア"
+msgstr "Symphogear"
+
+#: FaqMst.middleTitle 60/10
+msgid "シンフォギアのグッズやアニメについて教えてほしい"
+msgstr "Tell me about Symphogear merchandise and anime"
+
+#. source: Global 1.2.0 (messages.po)
+#: HelpMst.middleTitle 10/10
+msgid "シンフォギアカード"
+msgstr "Symphogear Card"
+
+#: HelpMst.middleTitle 30/80
+msgid "スキルオート機能"
+msgstr "Auto Skill"
+
+#: HelpMst.middleTitle 40/65
+msgid "スキルオーブ"
+msgstr "Skill Orbs"
+
+#: HelpMst.middleTitle 60/155
+msgid "スキルフィルター"
+msgstr "Skill Filter"
+
+#: HelpMst.middleTitle 50/85
+msgid "スコアチャレンジクエスト"
+msgstr "Score Challenge Quest"
+
+#: HelpMst.middleTitle 30/90
+msgid "ステータス変化"
+msgstr "Status Changes"
+
+#: HelpMst.middleTitle 30/70
+msgid "スピードアップ機能"
+msgstr "Speed Up"
+
+#: FaqMst.middleTitle 20/70
+msgid "スマートフォン(またはタブレット端末)のバックアップ機能を利用してデータを引き継げますか？"
+msgstr "Can I transfer data with my phone's (or tablet's) backup function?"
+
+#: HelpMst.middleTitle 30/20
+msgid "ターン"
+msgstr "Turns"
+
+#. source: Global 1.2.0 (messages.po)
+#: HelpMst.middleTitle 50/70
+msgid "チャレンジカップ"
+msgstr "Challenge Cup"
+
+#: FaqMst.largeTitle 20
+msgid "データ"
+msgstr "Data"
+
+#: FaqMst.middleTitle 50/10
+msgid "データの読み込みが遅い"
+msgstr "Data loads slowly"
+
+#: FaqMst.middleTitle 20/10
+msgid "データを初期化したい・アプリを削除するとどうなりますか？"
+msgstr "I want to reset my data / What happens if I delete the app?"
+
+#: FaqMst.middleTitle 20/20
+msgid "データを別のスマートフォン・PC版に引き継ぎたい"
+msgstr "I want to transfer my data to another phone or the PC version"
+
+#: HelpMst.middleTitle 10/94
+msgid "トライブスキル"
+msgstr "Tribe Skill"
+
+#: HelpMst.middleTitle 70/20
+msgid "バトルで勝利しよう"
+msgstr "Win Battles"
+
+#: HelpMst.largeTitle 50
+msgid "バトルの種類"
+msgstr "Battle Types"
+
+#: HelpMst.largeTitle 30
+msgid "バトルの遊び方"
+msgstr "How to Battle"
+
+#. source: Global 1.2.0 (messages.po)
+#: HelpMst.middleTitle 50/60
+msgid "バトルアリーナ"
+msgstr "Battle Arena"
+
+#: HelpMst.middleTitle 50/65
+msgid "バトルアリーナ アドヴァンス"
+msgstr "Battle Arena Advance"
+
+#: HelpMst.middleTitle 70/85
+msgid "バトルアリーナ アドヴァンスの遊び方"
+msgstr "How to Play Battle Arena Advance"
+
+#: HelpMst.middleTitle 70/80
+msgid "バトルアリーナの遊び方"
+msgstr "How to Play Battle Arena"
+
+#: HelpMst.middleTitle 50/90
+msgid "バトルパレス"
+msgstr "Battle Palace"
+
+#. source: Global 1.2.0 (messages.po)
+#: HelpMst.middleTitle 10/80
+msgid "パッシブスキル"
+msgstr "Passive Skill"
+
+#: HelpMst.middleTitle 70/30
+msgid "パーティを強くしよう"
+msgstr "Strengthen Your Party"
+
+#. source: Global 1.2.0 (messages.po)
+#: HelpMst.middleTitle 40/10
+msgid "パーティ編成"
+msgstr "Party Build"
+
+#: HelpMst.middleTitle 10/98
+msgid "フィールド効果"
+msgstr "Field Effects"
+
+#: HelpMst.middleTitle 60/170
+msgid "フルブーストコアについて"
+msgstr "About Full Boost Cores"
+
+#. source: Global 1.2.0 (messages.po)
+#: HelpMst.middleTitle 30/50, HelpMst.middleTitle 60/20
+msgid "フレンド"
+msgstr "Friends"
+
+#: HelpMst.middleTitle 70/100
+msgid "ブレイカーの遊び方"
+msgstr "How to Play Breaker"
+
+#: HelpMst.middleTitle 60/165
+msgid "プラチナメダルショップについて"
+msgstr "About the Platinum Medal Shop"
+
+#: HelpMst.middleTitle 70/10
+msgid "プレイの流れ"
+msgstr "Game Flow"
+
+#. source: Global 1.2.0 (messages.po)
+#: HelpMst.middleTitle 60/90
+msgid "プレイヤーアイコン"
+msgstr "Player Icon"
+
+#: HelpMst.middleTitle 60/95
+msgid "プレートについて"
+msgstr "About Plates"
+
+#. source: Global 1.2.0 (messages.po)
+#: HelpMst.middleTitle 50/41
+msgid "ヘキサクエスト"
+msgstr "Hexa Quest"
+
+#: HelpMst.middleTitle 10/81
+msgid "ベーシックスキル"
+msgstr "Basic Skill"
+
+#: HelpMst.middleTitle 60/145
+msgid "ホーム画面イラスト設定機能について"
+msgstr "About Home Screen Illustrations"
+
+#: HelpMst.middleTitle 70/40
+msgid "ボイスを楽しもう"
+msgstr "Enjoy the Voices"
+
+#. source: Global 1.2.0 (messages.po)
+#: HelpMst.middleTitle 50/50
+msgid "マルチバトル"
+msgstr "Raid"
+
+#: HelpMst.middleTitle 70/90
+msgid "マルチバトルの遊び方"
+msgstr "How to Play Raids"
+
+#. source: Global 1.2.0 (messages.po)
+#: HelpMst.middleTitle 60/30
+msgid "ミッション"
+msgstr "Mission"
+
+#. source: Global 1.2.0 (messages.po)
+#: HelpMst.middleTitle 50/10
+msgid "メインクエスト"
+msgstr "Main Quest"
+
+#: HelpMst.middleTitle 60/10
+msgid "メダル"
+msgstr "Medals"
+
+#. source: Global 1.2.0 (messages.po)
+#: HelpMst.middleTitle 10/20
+msgid "メモリアカード"
+msgstr "Memoria Card"
+
+#: HelpMst.middleTitle 50/75
+msgid "リミテッドアリーナ"
+msgstr "Limited Arena"
+
+#. source: Global 1.2.0 (messages.po)
+#: HelpMst.middleTitle 10/90
+msgid "リーダースキル"
+msgstr "Leader Skill"
+
+#. source: Global 1.2.0 (messages.po)
+#: HelpMst.middleTitle 60/100
+msgid "倉庫"
+msgstr "Storage"
+
+#: HelpMst.middleTitle 60/120
+msgid "全必殺技演出スキップ"
+msgstr "Special Attack Skip Setting"
+
+#: FaqMst.middleTitle 10/10
+msgid "利用料金はかかりますか？"
+msgstr "Does the game cost money?"
+
+#: FaqMst.largeTitle 50
+msgid "動作"
+msgstr "Performance"
+
+#. source: Global 1.2.0 (messages.po)
+#: HelpMst.middleTitle 60/40
+msgid "司令のお助けボックス"
+msgstr "Commander's Support Box"
+
+#: FaqMst.middleTitle 30/10
+msgid "問い合わせの返事がありません"
+msgstr "I haven't received a reply to my inquiry"
+
+#. source: Global 1.2.0 (messages.po)
+#: HelpMst.middleTitle 60/130
+msgid "回想/ムービー"
+msgstr "Memories/Movies"
+
+#: FaqMst.largeTitle 10
+msgid "基本"
+msgstr "Basics"
+
+#: FaqMst.middleTitle 20/50
+msgid "家族や友人に自分のデータを貸したり、交換したい"
+msgstr "I want to lend or trade my data with family or friends"
+
+#: FaqMst.middleTitle 10/50
+msgid "将来のアップデート情報やイベントの予定が知りたい"
+msgstr "I want to know about future updates and events"
+
+#. source: Global 1.2.0 (messages.po)
+#: HelpMst.middleTitle 10/50
+msgid "属性"
+msgstr "Type"
+
+#: HelpMst.middleTitle 10/82
+msgid "属性スキル"
+msgstr "Type Skill"
+
+#. source: Global 1.2.0 (messages.po)
+#: HelpMst.middleTitle 10/30
+msgid "強化素材"
+msgstr "Enhancers"
+
+#. source: Global 1.2.0 (messages.po)
+#: HelpMst.middleTitle 10/70
+msgid "必殺技"
+msgstr "Special Attacks"
+
+#. source: Global 1.2.0 (messages.po)
+#: HelpMst.middleTitle 30/40
+msgid "必殺技パネル"
+msgstr "Special Attack Panel"
+
+#: HelpMst.middleTitle 60/110
+msgid "必殺技演出簡易設定"
+msgstr "Simple Special Attack Effects"
+
+#: FaqMst.middleTitle 50/40
+msgid "推奨環境を教えてください"
+msgstr "What are the recommended specs?"
+
+#: FaqMst.middleTitle 50/50
+msgid "推奨環境外のスマートフォン・PCでも利用できますか？"
+msgstr "Can I play on a phone or PC below the recommended specs?"
+
+#: HelpMst.middleTitle 30/30
+msgid "攻撃の種類"
+msgstr "Attack Types"
+
+#: HelpMst.largeTitle 70
+msgid "攻略のヒント"
+msgstr "Strategy Tips"
+
+#: HelpMst.largeTitle 20
+msgid "敵の種類"
+msgstr "Enemy Types"
+
+#: FaqMst.middleTitle 10/70
+msgid "最新バージョンのiOS・Androidに対応していますか？"
+msgstr "Does it support the latest iOS and Android?"
+
+#: FaqMst.middleTitle 70/40
+msgid "未使用の「歌唱石」(有償購入分)の払戻しの流れはどうなっていますか？"
+msgstr "How are unused paid Song Stones refunded?"
+
+#. source: Global 1.2.0 (messages.po)
+#: HelpMst.middleTitle 10/100
+msgid "楽曲"
+msgstr "Music"
+
+#: HelpMst.middleTitle 30/60
+msgid "楽曲切り替え"
+msgstr "Switching Music"
+
+#: FaqMst.middleTitle 70/20
+msgid "歌唱石はいつまで使えますか？"
+msgstr "Until when can I use Song Stones?"
+
+#: FaqMst.middleTitle 10/40
+msgid "海外から利用できますか？"
+msgstr "Can I play from outside Japan?"
+
+#: HelpMst.middleTitle 60/70
+msgid "画像シェア機能"
+msgstr "Image Sharing"
+
+#: FaqMst.middleTitle 50/20
+msgid "画面が正しく表示されない"
+msgstr "The screen doesn't display correctly"
+
+#: FaqMst.middleTitle 10/60
+msgid "禁止されている行為を教えてほしい"
+msgstr "What is prohibited?"
+
+#. source: Global 1.2.0 (messages.po)
+#: HelpMst.middleTitle 60/80
+msgid "称号"
+msgstr "Title"
+
+#: HelpMst.middleTitle 10/110
+msgid "種族"
+msgstr "Class"
+
+#: HelpMst.middleTitle 60/140
+msgid "編成一括解除"
+msgstr "Clear Whole Party"
+
+#: FaqMst.middleTitle 20/90
+msgid "誤って消費したカードを元に戻したい"
+msgstr "I want to restore cards I used by mistake"
+
+#: FaqMst.middleTitle 40/40
+msgid "誤って購入した『有償アイテム』を返金してください"
+msgstr "Please refund a paid item I bought by mistake"
+
+#: FaqMst.largeTitle 40
+msgid "課金"
+msgstr "Purchases"
+
+#: FaqMst.middleTitle 40/10
+msgid "購入分・無償分の『歌唱石』はどちらから消費されますか？"
+msgstr "Which Song Stones are used first, paid or free?"
+
+#: FaqMst.middleTitle 20/60
+msgid "退会したい"
+msgstr "I want to delete my account"
+
+#: HelpMst.middleTitle 30/10
+msgid "通常攻撃"
+msgstr "Normal Attack"
+
+#: HelpMst.middleTitle 10/40
+msgid "金塊"
+msgstr "Gold Ingots"
+
+#: HelpMst.middleTitle 10/99
+msgid "錬成効果"
+msgstr "Alchemy Effects"
+
+#: HelpMst.middleTitle 40/62
+msgid "錬成効果付与"
+msgstr "Adding Alchemy Effects"
+
+#: HelpMst.middleTitle 40/63
+msgid "錬成効果強化"
+msgstr "Enhancing Alchemy Effects"
+
+#: HelpMst.middleTitle 40/64
+msgid "錬成効果抽出"
+msgstr "Extracting Alchemy Effects"

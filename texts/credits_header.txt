@@ -1,0 +1,18 @@
+### English translation (shown above the game's staff credits in the EN build; build_story.py fills in the story sources)
+<b><size=32>English translation</size></b>
+
+<color=lightblue>Story</color>
+{story}
+
+<color=lightblue>Chapter and scene titles</color>
+Scene titles from the official script and from the fan translations above. Chapter names from the community sheets by community members 'Buttersworth' and '531gopen'.
+
+<color=lightblue>User interface</color>
+Official English text of Symphogear XD Unlimited (Global) 1.2.0, completed and corrected by 'Project BURST'.
+
+<color=lightblue>Translation data</color>
+XDU web player and its data project: unlimited.poweris.moe, git.yamatotoma.to/xdu
+
+<color=lightblue>Offline build and English version</color>
+Project BURST
+

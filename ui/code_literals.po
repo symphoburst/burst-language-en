@@ -1,0 +1,1251 @@
+# English for hard-coded code strings (string literals in global-metadata.dat that never go through
+# gettext, UI_TRANSLATION.md source B). Opt-in: ONLY literals listed here are patched by
+# scripts/ui_language.py EN, because a literal can also be a lookup key. Add only texts you checked are
+# display-only. Entries marked "source: Global 1.2.0" are Global's official wording (verbatim);
+# "#, fuzzy" = our draft. Survey: scripts/survey_ui_literals.py.
+msgid ""
+msgstr ""
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. Story player / loading screen progress bar.
+#: LoadingView$$SetUISlider
+msgid " </color> 完了"
+msgstr " </color> complete"
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: used only as a display label by the methods below.
+#: Diva.Menu.Gacha.FixingSlot.GachaFixingSlotView$$.ctor
+msgid "11回ガチャ"
+msgstr "11 Roll Gacha"
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Menu.ConditionsQuest.ConditionsQuestPartyController$$OnClickMusic; Diva.Menu.HexaQuest.HexaQuestPartyController$$OnClickMusic; Diva.Menu.Pvp.PvpPartyBaseController$$OnClickMusic; Diva.Menu.Quest.PartyController$$showErrorPopupMusicBox; Diva.Menu.Quest.PartyUnitSelectController$$ShowErrorPopupMu
+msgid "2ndにするシンフォギアカードを先に選択してください。"
+msgstr "First, select a Symphogear card to make 2nd."
+
+#. Story player / loading screen progress bar.
+#: LoadingView$$SetUISlider
+msgid "</color> 完了"
+msgstr "</color> complete"
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Menu.Shop.ShopListController$$SetHeaderTitle
+msgid "AP、BP、CP、EPの回復や、カード枠拡張ができます。"
+msgstr "Here you can expand your card inventory or restore your AP, BP, CP, and EP."
+
+#. source: Global 1.2.0 (messages.po)
+#: OptionView$$OnValueChangedNotifyApIsFull
+msgid "AP全回復通知を設定しました。"
+msgstr "AP full recovery notification has been enabled."
+
+#. source: Global 1.2.0 (messages.po)
+#: OptionView$$OnValueChangedNotifyApIsFull
+msgid "AP全回復通知を設定解除しました。"
+msgstr "AP full recovery notification has been disabled."
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Battle.Common.PausePanelController$$OnValueChangedBgmIsMuted; OptionView$$OnValueChangedBgmIsMuted
+msgid "BGMをミュートに設定しました。"
+msgstr "Music muted."
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Menu.Shop.ShopListController.<>c__DisplayClass81_0$$<OnClickExchangeItemConfirm>b__1; Diva.Menu.Shop.ShopListController.<>c__DisplayClass86_0$$<OnClickUseItemConfirm>b__0
+msgid "BPを満タンにしました。"
+msgstr "BP is now replenished."
+
+#. source: Global 1.2.0 (messages.po)
+#: OptionView$$OnValueChangedNotifyBpIsFull
+msgid "BP全回復通知を設定しました。"
+msgstr "BP full recovery notification has been enabled."
+
+#. source: Global 1.2.0 (messages.po)
+#: OptionView$$OnValueChangedNotifyBpIsFull
+msgid "BP全回復通知を設定解除しました。"
+msgstr "BP full recovery notification has been disabled."
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Menu.Menu.ItemController$$UseItemSuccess; Diva.Menu.Shop.ShopListController.<>c__DisplayClass81_0$$<OnClickExchangeItemConfirm>b__1; Diva.Menu.Shop.ShopListController.<>c__DisplayClass86_0$$<OnClickUseItemConfirm>b__0
+msgid "CPを全回復しました。"
+msgstr "CP has fully recovered."
+
+#. source: Global 1.2.0 (messages.po)
+#: OptionView$$OnValueChangedNotifyCpIsFull
+msgid "CP全回復通知を設定しました。"
+msgstr "CP full recovery notification has been enabled."
+
+#. source: Global 1.2.0 (messages.po)
+#: OptionView$$OnValueChangedNotifyCpIsFull
+msgid "CP全回復通知を設定解除しました。"
+msgstr "CP full recovery notification has been disabled."
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Menu.Menu.ItemController$$UseItemSuccess; Diva.Menu.Shop.ShopListController.<>c__DisplayClass81_0$$<OnClickExchangeItemConfirm>b__1; Diva.Menu.Shop.ShopListController.<>c__DisplayClass86_0$$<OnClickUseItemConfirm>b__0
+msgid "EPを全回復しました。"
+msgstr "EP has fully recovered."
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: used only as a display label by the methods below.
+#: Diva.Menu.Quest.QuestSceneListController$$CheckValidation
+msgid "EP不足"
+msgstr "Insufficient EP"
+
+#. source: Global 1.2.0 (messages.po)
+#: OptionView$$OnValueChangedNotifyEpIsFull
+msgid "EP全回復通知を設定しました。"
+msgstr "EP full recovery notification has been enabled."
+
+#. source: Global 1.2.0 (messages.po)
+#: OptionView$$OnValueChangedNotifyEpIsFull
+msgid "EP全回復通知を設定解除しました。"
+msgstr "EP full recovery notification has been disabled."
+
+#. source: Global 1.2.0 (messages.po)
+#: PartyLogic$$CheckErrorNoCardSelectExCard; System.Collections.Generic.ArraySortHelper<AnimationOutputWeightProcessor.WeightInfo>$$Sort
+msgid "EXカードに選択されています。"
+msgstr "This has been chosen as EX Card."
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Menu.Menu.ItemController$$UseItemSuccess
+msgid "FPを満タンにしました。"
+msgstr "FP is now replenished."
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: used only as a display label by the methods below.
+#: Diva.Menu.Menu.ItemController$$OpenItemUsePopup
+msgid "FP回復"
+msgstr "FP Recovery"
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Card.CardLimitBreakDetailController$$checkError
+msgid "Lv.が最大に達しています。"
+msgstr "The maximum Lv. has been reached."
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Battle.Common.PausePanelController$$OnValueChangedSeIsMuted; OptionView$$OnValueChangedSeIsMuted
+msgid "SEをミュートに設定しました。"
+msgstr "SFX muted."
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Menu.Quest.QuestChapterListController$$SetHeaderTitle; Diva.Menu.Quest.QuestSeriesListController$$SetHeaderInfo
+msgid "XDクエストのストーリーを回想することができます。"
+msgstr "You can reminisce about XD Quest stories."
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Model.User.UserTutorialDataRepository$$GetOpenConditionsString
+msgid "XDクエスト開放後にプレイすることが出来ます。"
+msgstr "You can play XD Quests after you have unlocked them."
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Controller.Creative.NewStuffGetController.<BuildCardImage>d__74$$MoveNext
+msgid "{0} x{1} 獲得！"
+msgstr "Got {0}×{1}!"
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Menu.Formation.FormationStatusView$$getStatusText
+msgid "{0}{1}%上昇"
+msgstr "{0} {1}% Up"
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Menu.Item.ItemUseItemConfirmPopup.ClassItemConfirmViewData$$GetParametersByEffectType
+msgid "{0}×1を消費してFPを満タンにしますか？"
+msgstr "Consume {0}x1 to replenish FP?"
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Menu.Common.UseItemPopupView$$SetUI
+msgid "{0}×1を消費して{1}を全回復({2})しますか？"
+msgstr "Consume {0}x1 to fully recover {1} ({2})?"
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Controller.Creative.NewStuffGetController$$applyItemChildrenVisibility; Diva.Controller.Creative.NewStuffGetController$$setItemSummary
+msgid "{0}×{1}  獲得!"
+msgstr "Got {0}×{1}!"
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Menu.Common.UseItemPopupView$$SetUI
+msgid "{0}×{1}を消費して{2}を全回復({3})しますか？"
+msgstr "Consume {0} x{1} to fully recover {2} ({3})?"
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Menu.Quest.QuestChapterListController$$OnClickChapterList; Diva.Menu.Quest.QuestChapterView$$OnFinishedCenter; Diva.Menu.Quest.QuestSelectController$$contentsLockMessage; Diva.Menu.Quest.QuestSeriesListController$$OnClickChapterList
+msgid "{0}できるクエストがありません。"
+msgstr "There are no {0} quests available."
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Menu.Raid.RaidResultController$$OnClickHelpCall
+msgid "{0}へ救援要請を\n出しますか？"
+msgstr "Send an aid request\nto {0}?"
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Menu.LimitedArena.LimitedArenaRewardListView$$GetLimitedArenaRewardList; Diva.Menu.WorldBoss.WorldBossTopController$$OnClickRewardInfo
+msgid "{0}位"
+msgstr "Rank: {0}"
+
+#. source: Global 1.2.0 (messages.po)
+#: GachaPopupConfrim$$SetUI
+msgid "{0}回ガチャをまわします。\nよろしいですか？"
+msgstr "Do the {0} Roll Gacha.\nAre you sure?"
+
+#. source: Global 1.2.0 (messages.po)
+#: FormatUtility$$GetRemainTimeFormat
+msgid "{0}日{1}時間"
+msgstr "{0} Day(s), {1} Hour(s)"
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Menu.Common.Element$$GetLastPlayTimeFormat; FormatUtility$$GetLastPlayTimeFormat
+msgid "{0}日以上前"
+msgstr "Over {0} day(s)"
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Menu.Common.Element$$GetLastPlayTimeFormat; FormatUtility$$GetLastPlayTimeFormat
+msgid "{0}時間前"
+msgstr "Over {0} hour(s)"
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Card.CardDetailLogic$$GetTextCardStatusInfo
+msgid "※上限解放後、最大まで強化したステータスを表示しています。獲得されるカードは上限解放前のものとなります。"
+msgstr "Stats shown are maxed out post-limit break. All cards received will be pre-limit unlock."
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Card.CardDetailLogic$$GetTextCardStatusInfo
+msgid "※限界突破MAX、レベル最大時のステータスを表示しています。獲得されるカードはLv.1のものとなります。"
+msgstr "Stats shown are at max limit break. All cards received will start at Lv. 1."
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Menu.Quest.PartyController$$isGoBattleChallengeCup
+msgid "「Lv.制限」の対象外のカードが含まれています。"
+msgstr "Cards outside the Lv. Limit are included in the selection."
+
+#. Options toast text (the setting name + " turned on/off." are separate literals).
+#: OptionController$$<OnValueChangedMaterialInclusive>b__47_0
+msgid "「お気に入り自動設定」の「素材カードをふくむ」"
+msgstr "Auto-favorite: Include Material Cards"
+
+#. source: Global 1.2.0 (messages.po)
+#: TopController$$OnVerifyFailure
+msgid "「パスワード」が登録されていません。"
+msgstr "You do not have a password registered."
+
+#. source: Global 1.2.0 (messages.po)
+#: TopController$$OnVerifyFailure
+msgid "「機種変更コード」と「パスワード」の検証失敗が規定回数に達しました。"
+msgstr "You have reached the maximum number of attempts for Transfer Code and password verification."
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Menu.Shop.ShopListController$$<OnClickAgeConfirm>b__90_0
+msgid "【16歳未満】で登録済みです。"
+msgstr "You have registered as \"Under 16.\""
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Menu.Mission.MissionElementView$$ReceiveLimitTime
+msgid "あと {0}"
+msgstr "Limit: {0}"
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Menu.ChallengeCup.PvpEventController$$SetRemainTime
+msgid "あと{0}分"
+msgstr "{0} Minute(s) Remaining"
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Menu.ChallengeCup.PvpEventController$$SetRemainTime
+msgid "あと{0}日"
+msgstr "{0} Day(s) Remaining"
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Menu.ChallengeCup.PvpEventController$$SetRemainTime
+msgid "あと{0}日{1}時間"
+msgstr "{0} Day(s), {1} Hour(s) Remaining"
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Menu.ChallengeCup.PvpEventController$$SetRemainTime
+msgid "あと{0}時間"
+msgstr "{0} Hour(s) Remaining"
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: used only as a display label by the methods below.
+#: Diva.Battle.Common.AutoOrbitSwitchController$$onClickSign; Diva.Menu.Road.DoorSelect.RoadDoorSelectController$$OnClickPullOut; QuestResultController2$$ShowStopAutoOrbitPopup
+msgid "いいえ"
+msgstr "No"
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Menu.Shop.ShopListController$$PurchaseItem; Diva.Menu.Shop.ShopListController$$PurchasePackItem
+msgid "このアイテムはこれ以上購入することができません。"
+msgstr "You cannot purchase any more of this item."
+
+#. source: Global 1.2.0 (messages.po)
+#: PopupSideQuest$$SetUI
+msgid "このクエスト(回想)に移動しますか？"
+msgstr "Move to this quest (Memories)?"
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Menu.VoiceRoom.VoiceRoomController$$InitListGameObject
+msgid "このボイスが再生されると開放されます。"
+msgstr "This voice will be unlocked after it is played."
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Card.CardEnhanceDetailController$$checkError
+msgid "これ以上このカードは強化できません。"
+msgstr "You cannot enhance this card any further."
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Menu.Raid.RaidTopController$$OnClickListBattle
+msgid "すでに同じクエストに挑戦中です。挑戦中タブからバトルを開始できます。"
+msgstr "You are already undertaking this quest. You can begin battle from the 'Currently Challenging' tab."
+
+#. source: Global 1.2.0 (messages.po)
+#: PresentView$$presentListUI
+msgid "すべて受け取り済みです。"
+msgstr "All rewards have been claimed."
+
+#. source: Global 1.2.0 (messages.po)
+#: OptionView.<>c__DisplayClass123_0$$<OnValueChangedSaveMoneyMessage>b__1
+msgid "つかい過ぎ確認を設定しました。"
+msgstr "Overuse warning setting has been enabled."
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: used only as a display label by the methods below.
+#: Diva.Battle.Common.AutoOrbitSwitchController$$onClickSign; Diva.Menu.Road.DoorSelect.RoadDoorSelectController$$OnClickPullOut; QuestResultController2$$ShowStopAutoOrbitPopup
+msgid "はい"
+msgstr "Yes"
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: used only as a display label by the methods below.
+#: Diva.Menu.Raid.RaidResultController$$OnClickHelpCall
+msgid "みんな"
+msgstr "Everyone"
+
+#. Options toast ending. Also passed to gettext (ui.po has it), but OptionController.ShowAlertMessage appends
+#. the literal directly in the path tested in game.
+#: OptionController$$ShowAlertMessage
+msgid "を解除しました。"
+msgstr " turned off."
+
+#. Options toast text (the setting name + " turned on/off." are separate literals).
+#: OptionController$$ShowAlertMessage
+msgid "を設定しました。"
+msgstr " turned on."
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Menu.Mission.MissionElementView$$TapRecieveButton
+msgid "を開放しました。"
+msgstr " unlocked."
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: the using methods only display it (no string compare / dictionary lookup in their code).
+#: Diva.Menu.CardEnhanceMaterialLogic$$CreateErrorMessageValueObject; Diva.Menu.Gacha.GachaController$$GetItemNameByItemMstId
+msgid "アイテム"
+msgstr "Items"
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: the using methods only display it (no string compare / dictionary lookup in their code).
+#: CardUtility$$GetCharaTypeName; Diva.Battle.Common.DummyData$$GetMusicData
+msgid "アダム・ヴァイスハウプト"
+msgstr "Adam Weishaupt"
+
+#: OptionView$$OnValueChangedAdventBattleSkillSkip
+msgid "アドベントバトル全必殺技演出スキップ設定を解除しました。"
+msgstr "Advent Battle Special Attack skip setting has been disabled."
+
+#: OptionView$$OnValueChangedAdventBattleSkillSkip
+msgid "アドベントバトル全必殺技演出スキップ設定を設定しました。"
+msgstr "Advent Battle Special Attack skip setting has been enabled."
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Menu.Quest.QuestChapterListController$$SetHeaderTitle
+msgid "イベントクエストのストーリーを回想することができます。"
+msgstr "You can reminisce about Event Quest stories."
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: the using methods only display it (no string compare / dictionary lookup in their code).
+#: Diva.Menu.Quest.QuestChapterView$$OnFinishedCenter
+msgid "イベントストーリー"
+msgstr "Event Story"
+
+#. source: Global 1.2.0 (messages.po)
+#: OptionView$$OnValueChangedNotifyInformation
+msgid "イベント情報通知を設定しました。"
+msgstr "Event information notification has been enabled."
+
+#. source: Global 1.2.0 (messages.po)
+#: OptionView$$OnValueChangedNotifyInformation
+msgid "イベント情報通知を設定解除しました。"
+msgstr "Event information notification has been disabled."
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: the using methods only display it (no string compare / dictionary lookup in their code).
+#: Diva.Menu.Mission.MissionAllReceiveListPrefab$$GetTypeName
+msgid "ウィークリー"
+msgstr "Weekly"
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: the using methods only display it (no string compare / dictionary lookup in their code).
+#: CardUtility$$GetCharaTypeName
+msgid "ウェル博士"
+msgstr "Dr. Ver"
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: the using methods only display it (no string compare / dictionary lookup in their code).
+#: CardUtility$$GetCharaTypeName
+msgid "カリオストロ"
+msgstr "Cagliostro"
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: used only as a display label by the methods below.
+#: Diva.Menu.CardEnhanceMaterialLogic$$CreateErrorMessageValueObject
+msgid "カード"
+msgstr "Card"
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Card.CardEnhanceDetailController$$checkError
+msgid "カードLv.はこれ以上あがりません。"
+msgstr "This card is already at the maximum level."
+
+#. source: Global 1.2.0 (messages.po). Reviewed: only the Card menu icon labels use it.
+#: Diva.Card.CardMenuIconView$$GetIconName; Diva.Card.CardMenuIconView$$Setup
+msgid "カード一覧"
+msgstr "Card List"
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Card.CardEnhanceDetailController$$checkError
+msgid "カード強化に必要なゴールドが不足しています。"
+msgstr "You lack the necessary gold to enhance this card."
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Menu.VoiceRoom.CharacterRoomController$$Initialize; Diva.Menu.VoiceRoom.DressRoomController$$Initialize; Diva.Menu.VoiceRoom.VoiceRoomController$$<Initialize>b__38_0
+msgid "キャラクターごとのボイスを聴いたり、着せ替えすることができます。"
+msgstr "You can listen to each character's voice and change their outfits."
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: used only as a display label by the methods below.
+#: Diva.Menu.VoiceRoom.CharacterRoomController$$Initialize
+msgid "キャラクタールーム"
+msgstr "Character Room"
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: used only as a display label by the methods below.
+#: Aries.Purchase.PurchaseGameLibProductController$$OnOrderPurchaseFailureCore; Diva.AdvMovieController$$Stop; Diva.Battle.Arena.ArenaBattleManager.<>c__DisplayClass70_0$$<Init>b__12; Diva.Card.CardHomeCharacterBaseController$$OnResetButtonCardSelect; Diva.Card.PopupCardDetailListPrefab$$onClickRelease
+msgid "キャンセル"
+msgstr "Cancel"
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Menu.Quest.QuestFriendController2$$Initialize
+msgid "クエストに連れていくプレイヤーを選択してください。"
+msgstr "Please choose a player to take on this quest."
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: the using methods only display it (no string compare / dictionary lookup in their code).
+#: LoadingTipsPrefab$$.ctor
+msgid "クリティカル"
+msgstr "Critical"
+
+#. source: Global 1.2.0 (messages.po)
+#: LoadingTipsPrefab$$.ctor
+msgid "クリティカルが発生すると通常より多くのダメージを与えることが出来ます。\n与えるダメージはCTDの値によって変わります。"
+msgstr "When you deal a critical hit, you can deal more damage than usual.\nThe amount of damage you deal depends on your CTD value."
+
+#. source: Global 1.2.0 (messages.po)
+#: LoadingTipsPrefab$$.ctor
+msgid "クリティカルはCTRの値が高いほど発生しやすくなります。"
+msgstr "Critical hits will have a higher chance of occurring if your CTR value is higher."
+
+#. Options toast text (the setting name + " turned on/off." are separate literals).
+#: Diva.Battle.Common.PausePanelController$$OnValueChangedSkipCollaboAnim; OptionView$$OnValueChangedBattleCollaboAnim
+msgid "コラボ演出のスキップ設定をOFFにしました。"
+msgstr "Collab animation skip turned off."
+
+#. source: Global 1.2.0 (messages.po)
+#: GachaPopupConfrim$$SetUI
+msgid "ゴールドを{0}消費して\n{1}回ガチャをまわします。\nよろしいですか？"
+msgstr "Consume {0} Gold to do\nthe {1} Roll Gacha.\nAre you sure?"
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: used only as a display label by the methods below.
+#: Diva.Controller.Card.Detail.Memoria.MemoriaSideStoryModel$$PopupSideQuest
+msgid "サイドクエスト(回想)"
+msgstr "Side Quest (Memory)"
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Menu.Quest.QuestChapterListController$$SetHeaderTitle
+msgid "サイドクエストのストーリーを回想することができます。"
+msgstr "You can reminisce about Side Quest stories."
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: the using methods only display it (no string compare / dictionary lookup in their code).
+#: CardUtility$$GetCharaTypeName
+msgid "サンジェルマン"
+msgstr "Saint-Germain"
+
+#. source: Global 1.2.0 (messages.po)
+#: Aries.GameLib.GameLibErrorClassification$$getPaymentCommonErrorModel; Aries.GameLib.GameLibErrorClassification$$getPaymentErrorModel
+msgid "システムに内部エラーが発生しました。"
+msgstr "There was an internal error."
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: the using methods only display it (no string compare / dictionary lookup in their code).
+#: LoadingTipsPrefab$$.ctor
+msgid "シンフォギアカード"
+msgstr "Symphogear Card"
+
+#. Options toast text (the setting name + " turned on/off." are separate literals).
+#: OptionController$$<OnValueChangedThreeStarredSymphogear>b__39_0
+msgid "シンフォギアカード★3の「お気に入り自動設定」"
+msgstr "Auto-favorite for ★3 Symphogear Cards"
+
+#. Options toast text (the setting name + " turned on/off." are separate literals).
+#: OptionController$$<OnValueChangedFourStarredSymphogear>b__40_0
+msgid "シンフォギアカード★4の「お気に入り自動設定」"
+msgstr "Auto-favorite for ★4 Symphogear Cards"
+
+#. Options toast text (the setting name + " turned on/off." are separate literals).
+#: HomeController.<>c$$<OnClickTrialQuest>b__58_0; OptionController$$<OnValueChangedFiveStarredSymphogear>b__41_0
+msgid "シンフォギアカード★5の「お気に入り自動設定」"
+msgstr "Auto-favorite for ★5 Symphogear Cards"
+
+#. Options toast text (the setting name + " turned on/off." are separate literals).
+#: OptionController$$<OnValueChangedSixStarredSymphogear>b__42_0
+msgid "シンフォギアカード★6の「お気に入り自動設定」"
+msgstr "Auto-favorite for ★6 Symphogear Cards"
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: the using methods only display it (no string compare / dictionary lookup in their code).
+#: PartyLogic$$GetTribe
+msgid "シンフォギア装者"
+msgstr "Symphogear Wielder"
+
+#. source: Global 1.2.0 (messages.po). Reviewed: story player / loading screen.
+#: Diva.AdvMovieController$$Stop; Diva.MovieController$$Stop; UtageUguiMainGame$$OnTapEndScenario
+msgid "スキップ確認"
+msgstr "Confirm Skip"
+
+#. source: Global 1.2.0 (messages.po). Reviewed: story player / loading screen.
+#: Utage.StaffRollView$$OnclickStaffRoll
+msgid "スタッフロールをスキップしますか？"
+msgstr "Do you want to skip the staff credits?"
+
+#. source: Global 1.2.0 (messages.po). Reviewed: story player / loading screen.
+#: Utage.StaffRollView$$OnclickStaffRoll
+msgid "スタッフロールスキップ"
+msgstr "Skip Credits"
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: the using methods only display it (no string compare / dictionary lookup in their code).
+#: Diva.Menu.Mission.MissionAllReceiveListPrefab$$GetTypeName
+msgid "スペシャル"
+msgstr "Special"
+
+#. source: Global 1.2.0 (messages.po)
+#: LoadingTipsPrefab$$.ctor
+msgid "セットしたシンフォギアカードに様々な効果を与えることが出来ます。"
+msgstr "Memoria cards can apply various effects on set Symphogear Cards."
+
+#. Options toast text (the setting name + " turned on/off." are separate literals).
+#: Diva.Battle.Common.PausePanelController$$OnValueChangedBattleVoiceOmmit; OptionView$$OnValueChangedBattleVoiceOmmit
+msgid "セリフスキップ設定をONにしました。"
+msgstr "Skip Battle Voice Lines turned on."
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: the using methods only display it (no string compare / dictionary lookup in their code).
+#: CardUtility$$GetCharaTypeName
+msgid "セレナ・カデンツァヴナ・イヴ"
+msgstr "Serena Cadenzavna Eve"
+
+#. source: Global 1.2.0 (messages.po). Reviewed: story player / loading screen.
+#: LoadingController$$Update; UtageUguiLoadWait$$Update
+msgid "ダウンロード中"
+msgstr "Downloading"
+
+#. source: Global 1.2.0 (messages.po)
+#: LocationMissionController$$OnClickCheckInButton
+msgid "チェックインミッションは開催期間外です。"
+msgstr "Check-in Mission not available at this time."
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: the using methods only display it (no string compare / dictionary lookup in their code).
+#: Diva.Menu.Mission.MissionAllReceiveListPrefab$$GetCategoryName
+msgid "チャレンジ"
+msgstr "Challenge"
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Menu.Menu.ItemController$$UsefulFP
+msgid "チャレンジカップが開催されていないので「FP回復」を使えません。"
+msgstr "There is no Challenge Cup right now, so you cannot use FP Recovery."
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: the using methods only display it (no string compare / dictionary lookup in their code).
+#: Diva.Menu.Mission.MissionAllReceiveListPrefab$$GetTypeName
+msgid "デイリー"
+msgstr "Daily"
+
+#. source: Global 1.2.0 (messages.po)
+#: TopController$$OnVerifyFailure
+msgid "データ引き継ぎが正常に完了しませんでした。"
+msgstr "Data transfer did not complete normally."
+
+#. source: Global 1.2.0 (messages.po)
+#: LoadingTipsPrefab$$.ctor
+msgid "バトルで使用するカードです。\nこのカードのアバターがバトルで活躍します。"
+msgstr "They are the cards you will use in battle.\nThe avatars on the cards will be used in battle."
+
+#: OptionView$$SetUI
+msgid "バトルアリーナでのバトル中、「FULL AUTO」と「SEMI AUTO」が有効な場合は絶技を自動的に発動します。\n※チャレンジカップを含みます。"
+msgstr "Auto-use Charge Skills in Battle Arena while\nFULL AUTO or SEMI AUTO is on (incl. Challenge Cup)."
+
+#: OptionView$$SetUI
+msgid "バトルアリーナ以外のバトル中、「SEMI AUTO」が有効な場合は絶技を自動的に発動します。"
+msgstr "Auto-use Charge Skills outside Battle Arena\nwhile SEMI AUTO is on."
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Battle.Arena.ArenaBattleManager$$get_OmmitCutinSkillMsg
+msgid "バトルアリーナ全必殺技演出スキップ設定が有効になっています\n変更する場合はオプションから変更できます"
+msgstr "The game is currently set to skip all Special Attack animations in Battle Arena.\nThis can be changed in Options."
+
+#. source: Global 1.2.0 (messages.po)
+#: OptionView$$OnValueChangedArenaSkillSkip
+msgid "バトルアリーナ全必殺技演出スキップ設定を解除しました。"
+msgstr "Battle Arena Special Attack skip setting has been disabled."
+
+#. source: Global 1.2.0 (messages.po)
+#: OptionView$$OnValueChangedArenaSkillSkip; Utage.AdvMessageWindowManager$$OnRead
+msgid "バトルアリーナ全必殺技演出スキップ設定を設定しました。"
+msgstr "Battle Arena Special Attack skip setting has been enabled."
+
+#: OptionView$$OnValueChangedRoadBattleSkillSkip
+msgid "バトルパレス全必殺技演出スキップ設定を解除しました。"
+msgstr "Battle Palace Special Attack skip setting has been disabled."
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: used only as a display label by the methods below.
+#: Diva.Menu.Pvp.PvpInfoView$$SetRematchUI
+msgid "バトル回数"
+msgstr "Battles"
+
+#. source: Global 1.2.0 (messages.po)
+#: LoadingTipsPrefab$$.ctor
+msgid "バトル画面上のシンフォギアカードのアイコンをタップすることで、\n流れている楽曲を切り替えることが出来ます。\n\n楽曲を切り替えると、切り替えた先のシンフォギアカードのATKが一定ターンアップします。"
+msgstr "In battle, you can tap the Symphogear Card icon to\nchange the track that is currently playing.\n\n By changing the track, you can temporarily raise the ATK of the Symphogear Card that you switched to."
+
+#. source: Global 1.2.0 (messages.po)
+#: OptionView$$OnValueChangedVibrationBattleIsOver
+msgid "バトル終了通知を設定しました。"
+msgstr "End of battle notification has been enabled."
+
+#. source: Global 1.2.0 (messages.po)
+#: OptionView$$OnValueChangedVibrationBattleIsOver
+msgid "バトル終了通知を設定解除しました。"
+msgstr "End of battle notification has been disabled."
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Menu.Device.DeviceChangeCodeController$$<IssueDeviceChangeCode>b__6_1
+msgid "パスワードを入力してください。"
+msgstr "Please enter your password."
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: used only as a display label by the methods below.
+#: Diva.Controller.Card.Detail.CardSkill.PassiveSkillDetailDataLogic$$GetSkillDetailData
+msgid "パッシブスキル"
+msgstr "Passive Skill"
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Menu.WorldBoss.WorldBossPartyController$$<Initialize>b__5_0
+msgid "パーティが決まったら「保存」をタップしてください。"
+msgstr "When you have decided on a party, tap \"Save\"."
+
+#. Story player / loading screen progress bar.
+#: LoadingController$$Update; UtageUguiLoadWait$$Update
+msgid "ファイル検証中"
+msgstr "Verifying files"
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: the using methods only display it (no string compare / dictionary lookup in their code).
+#: CardUtility$$GetCharaTypeName
+msgid "フィーネ"
+msgstr "Finé"
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: the using methods only display it (no string compare / dictionary lookup in their code).
+#: Diva.Menu.Mission.MissionAllReceiveListPrefab$$GetTypeName
+msgid "フリー"
+msgstr "Free"
+
+#. source: Global 1.2.0 (messages.po)
+#: GachaPopupNotEnoughStuff$$SetUI
+msgid "フレンドPが不足しています。"
+msgstr "Not enough Friend P"
+
+#. source: Global 1.2.0 (messages.po)
+#: GachaPopupConfrim$$SetUI
+msgid "フレンドPを{0}消費して\n{1}回ガチャをまわします。\nよろしいですか？"
+msgstr "Consume {0} Friend P to do\nthe {1} Roll Gacha.\nAre you sure?"
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Menu.Quest.QuestSceneListController$$SetHeaderTitleAndBgImage
+msgid "プレイするクエストを選択してください。"
+msgstr "Please select a quest to play."
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: the using methods only display it (no string compare / dictionary lookup in their code).
+#: CardUtility$$GetCharaTypeName
+msgid "プレラーティ"
+msgstr "Prelati"
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: used only as a display label by the methods below.
+#: Diva.Card.CardMenuPopupData$$GetPopupData; Diva.Card.CardMenuPopupData$$get_PartyOrganizationData
+msgid "ヘキサクエスト"
+msgstr "Hexa Quest"
+
+#: Diva.Card.CardHomeCharacterBaseController$$<OnOkButtonCardSelect>b__18_0
+msgid "ホーム設定決定"
+msgstr "Save Home Settings"
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Battle.Common.PausePanelController$$OnValueChangedVoiceIsMuted; OptionView$$OnValueChangedVoiceIsMuted
+msgid "ボイスをミュートに設定しました。"
+msgstr "Voice muted."
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Menu.VoiceRoom.VoiceRoomController$$SetUp
+msgid "ボイス一覧"
+msgstr "Voice List"
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Menu.VoiceRoom.CharacterRoomController$$MissionMessage
+msgid "ボイス一覧にボイスが追加されました。"
+msgstr "Voice added to voice list."
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: the using methods only display it (no string compare / dictionary lookup in their code).
+#: CardUtility$$GetCharaTypeName
+msgid "マリア・カデンツァヴナ・イヴ"
+msgstr "Maria Cadenzavna Eve"
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: the using methods only display it (no string compare / dictionary lookup in their code).
+#: Diva.Menu.Mission.MissionAllReceiveListPrefab$$GetCategoryName
+msgid "ミュージック"
+msgstr "Music"
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: used only as a display label by the methods below.
+#: Diva.Card.CardMenuPopupData$$GetPopupData; Diva.Card.CardMenuPopupData$$get_PartyOrganizationData
+msgid "メイン/イベントクエスト"
+msgstr "Main/Event Quest"
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Menu.Quest.QuestChapterListController$$SetHeaderTitle
+msgid "メインクエストのストーリーを回想することができます。"
+msgstr "You can reminisce about Main Quest stories."
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: the using methods only display it (no string compare / dictionary lookup in their code).
+#: LoadingTipsPrefab$$.ctor
+msgid "メモリアカード"
+msgstr "Memoria Card"
+
+#. Options toast text (the setting name + " turned on/off." are separate literals).
+#: OptionController$$<OnValueChangedThreeStarredMemoria>b__43_0
+msgid "メモリアカード★3の「お気に入り自動設定」"
+msgstr "Auto-favorite for ★3 Memoria Cards"
+
+#. Options toast text (the setting name + " turned on/off." are separate literals).
+#: OptionController$$<OnValueChangedFourStarredMemoria>b__44_0
+msgid "メモリアカード★4の「お気に入り自動設定」"
+msgstr "Auto-favorite for ★4 Memoria Cards"
+
+#. Options toast text (the setting name + " turned on/off." are separate literals).
+#: OptionController$$<OnValueChangedFiveStarredMemoria>b__45_0
+msgid "メモリアカード★5の「お気に入り自動設定」"
+msgstr "Auto-favorite for ★5 Memoria Cards"
+
+#. Options toast text (the setting name + " turned on/off." are separate literals).
+#: OptionController$$<OnValueChangedSixStarredMemoria>b__46_0
+msgid "メモリアカード★6の「お気に入り自動設定」"
+msgstr "Auto-favorite for ★6 Memoria Cards"
+
+#. source: Global 1.2.0 (messages.po)
+#: PvpResultRankView$$SetUI; System.Collections.Generic.EqualityComparer<UILineInfo>$$CreateComparer
+msgid "ランクが下がりました。"
+msgstr "Your rank has gone down!"
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: used only as a display label by the methods below.
+#: Diva.Controller.Card.Detail.CardSkill.LeaderSkillDetailDataLogic$$GetSkillDetailData; Diva.Controller.Card.Detail.CardSkill.PopupCardSkillDetailController$$.ctor; LoadingTipsPrefab$$.ctor
+msgid "リーダースキル"
+msgstr "Leader Skill"
+
+#. source: Global 1.2.0 (messages.po)
+#: LoadingTipsPrefab$$.ctor
+msgid "リーダースキルは、リーダーに設定したシンフォギアカードの効果が発動します。\nフレンドのリーダースキルも効果が発動します。"
+msgstr "Leader Skills refer to the effect of the Symphogear Cards set on the leader.\nA friend's leader skill will also activate."
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: the using methods only display it (no string compare / dictionary lookup in their code).
+#: PartyLogic$$GetAttribute
+msgid "万能"
+msgstr "All-Purpose"
+
+#. source: Global 1.2.0 (messages.po). Reviewed: only the Card menu icon labels use it.
+#: Diva.Card.CardMenuIconView$$GetIconName; Diva.Card.CardMenuIconView$$Setup
+msgid "上限解放"
+msgstr "Limit Unlock"
+
+#: Diva.Card.PopupCardDetailListPrefab$$OnClickRareBreakStatus; Diva.Card.PopupCardDetailListPrefab$$setStatusStateText; Diva.Menu.ChallengeCup.ChallengeCupResultController.<ViewInfoByParameter>d__12$$MoveNext
+msgid "上限解放ステータス"
+msgstr "Limit Unlock Status"
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Card.CardEvolutionConfirmPopupController$$Initialize
+msgid "以下の素材アイテムは覚醒後になくなります。\n\rよろしいですか？"
+msgstr "The following materials will be lost after awakening.\n\rWould you like to proceed?"
+
+#. source: Global 1.2.0 (messages.po)
+#: UtageUguiMainGame$$OnTapExit
+msgid "会話シーンを終了しますか？"
+msgstr "End scene?"
+
+#. source: Global 1.2.0 (messages.po)
+#: OptionView$$OnValueChangedAdvMuteSetting
+msgid "会話パートのボイスのミュートを解除しました。"
+msgstr "Voice unmuted for the conversational part."
+
+#. source: Global 1.2.0 (messages.po)
+#: OptionView$$OnValueChangedAdvMuteSetting
+msgid "会話パートのボイスをミュートに設定しました。"
+msgstr "Voice muted for the conversational part."
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: the using methods only display it (no string compare / dictionary lookup in their code).
+#: Diva.Menu.Party.AutoPartyOrganization$$TestGetAttributeName; GameAppUtility.CommonConst$$GetAttributeString; PartyLogic$$GetAttribute
+msgid "体"
+msgstr "Body"
+
+#. source: Global 1.2.0 (messages.po)
+#: LoadingTipsPrefab$$.ctor
+msgid "体属性は知属性に強く、技属性に弱い属性です。"
+msgstr "Body trumps Intelligence, but is vulnerable to Technique."
+
+#. source: Global 1.2.0 (messages.po). Reviewed: only the Card menu icon labels use it.
+#: Diva.Card.CardMenuIconView$$GetIconName; Diva.Card.CardMenuIconView$$Setup
+msgid "倉庫"
+msgstr "Storage"
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: used only as a display label by the methods below.
+#: Diva.Card.CardStockListBaseListController$$UpdateUI
+msgid "倉庫へ移動"
+msgstr "Move to Storage"
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: the using methods only display it (no string compare / dictionary lookup in their code).
+#: GameAppUtility.CommonConst$$GetAttributeString
+msgid "全"
+msgstr "All"
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: used only as a display label by the methods below.
+#: Diva.Menu.Road.UnitCreate.RoadUnitCreateView$$Initialize
+msgid "出撃"
+msgstr "Attack"
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: the using methods only display it (no string compare / dictionary lookup in their code).
+#: Diva.Menu.Party.AutoPartyOrganization$$TestGetAttributeName; GameAppUtility.CommonConst$$GetAttributeString; PartyLogic$$GetAttribute
+msgid "力"
+msgstr "Power"
+
+#. source: Global 1.2.0 (messages.po)
+#: LoadingTipsPrefab$$.ctor
+msgid "力属性は巧属性に強く、知属性に弱い属性です。"
+msgstr "Power trumps Dexterity, but is vulnerable to Intelligence."
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: used only as a display label by the methods below.
+#: Diva.Menu.Pvp.PvpInfoView$$SetRematchUI
+msgid "勝利回数"
+msgstr "Wins"
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: used only as a display label by the methods below.
+#: Diva.Menu.Pvp.PvpInfoView$$SetRematchUI
+msgid "勝率"
+msgstr "Win Rate"
+
+#. source: Global 1.2.0 (messages.po)
+#: RaidTopListView$$InitLoop
+msgid "参加救援のエネミーはいません。"
+msgstr "No enemy for join request available."
+
+#. source: Global 1.2.0 (messages.po)
+#: LoadingTipsPrefab$$.ctor
+msgid "各スロットの「楽曲枠」をタップすることで\n「楽曲選択画面」に移動し、楽曲を装備します。"
+msgstr "Each slot has a track slot which you can tap to go to the Track Selection screen, where you can equip a song."
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: the using methods only display it (no string compare / dictionary lookup in their code).
+#: Diva.Menu.Quest.QuestChapterListController$$OnClickChapterList; Diva.Menu.Quest.QuestChapterView$$OnFinishedCenter; Diva.Menu.Quest.QuestSelectController$$contentsLockMessage; Diva.Menu.Quest.QuestSeriesListController$$OnClickChapterList
+msgid "回想"
+msgstr "Memories"
+
+#. source: Global 1.2.0 (messages.po). Reviewed: only the Card menu icon labels use it.
+#: Diva.Card.CardMenuIconView$$GetIconName; Diva.Card.CardMenuIconView$$Setup
+msgid "図鑑"
+msgstr "Collection"
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: used only as a display label by the methods below.
+#: QuestCampaignPrefab$$SetChapterListUI; QuestCampaignPrefab$$SetSceneListUI
+msgid "報酬ドロップ率UP"
+msgstr "Reward Drop Rate Up"
+
+#. source: Global 1.2.0 (messages.po). Reviewed: only the Card menu icon labels use it.
+#: Diva.Card.CardMenuIconView$$GetIconName; Diva.Card.CardMenuIconView$$Setup
+msgid "売却"
+msgstr "Sell"
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Card.CardSellBaseListController$$CheckError
+msgid "売却カードが選択されていません。\n売却するカードを選択してください。"
+msgstr "No cards have been selected to sell.\nPlease select a card to sell."
+
+#. source: Global 1.2.0 (messages.po)
+#: OptionView$$OnValueChangedOtherAudioSetting
+msgid "外部音楽プレイヤーサウンド設定を有効にしました。アプリを再起動後反映されます。"
+msgstr "External music player sound settings have been enabled. This will be reflected in the app after restarting."
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Menu.Road.UnitCreate.RoadUnitCreateController$$Initialize; OptionView$$OnValueChangedOtherAudioSetting
+msgid "外部音楽プレイヤーサウンド設定を解除しました。アプリを再起動後反映されます。"
+msgstr "External music player sound settings have been disabled. This will be reflected in the app after restarting."
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: the using methods only display it (no string compare / dictionary lookup in their code).
+#: CardUtility$$GetCharaTypeName
+msgid "天羽 奏"
+msgstr "Kanade Amo"
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Menu.ChallengeCup.PvpEventInfoView$$ChangeEnemy
+msgid "対戦者を更新します。\nよろしいですか？"
+msgstr "Refreshing opponents.\nAre you sure?"
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: used only as a display label by the methods below.
+#: Diva.Battle.Common.DebugAddUnitStateController$$GetAbnormalityUnitStates; Diva.Battle.Common.SilenceUnitState$$get_CanNotUseSkillStateText
+msgid "封印"
+msgstr "Seal"
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: used only as a display label by the methods below.
+#: Diva.Menu.Quest.PartyUnitSelectController$$SetUI
+msgid "専用パーティ"
+msgstr "Special Party"
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: the using methods only display it (no string compare / dictionary lookup in their code).
+#: CardUtility$$GetCharaTypeName
+msgid "小日向 未来"
+msgstr "Miku Kohinata"
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Menu.HexaQuest.HexaQuestPartyController$$setHeaderContent
+msgid "左右フリックでパーティを変更できます。パーティが決まったら「保存」および「出撃」をタップしてください。"
+msgstr "Flick left or right to change parties. When you have decided on a party, tap \"Save\" and \"Attack\"."
+
+#. source: Global 1.2.0 (messages.po)
+#: LoadingTipsPrefab$$.ctor
+msgid "巧属性は心属性に強く、力属性に弱い属性です。"
+msgstr "Dexterity trumps Heart, but is vulnerable to Power."
+
+#. source: Global 1.2.0 (messages.po). Reviewed: only the Card menu icon labels use it.
+#: Diva.Card.CardMenuIconView$$GetIconName; Diva.Card.CardMenuIconView$$Setup
+msgid "強化"
+msgstr "Enhancement"
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: the using methods only display it (no string compare / dictionary lookup in their code).
+#: Diva.Music.MusicLogic$$ConvertToEnhanceData
+msgid "強化結果"
+msgstr "Results"
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: the using methods only display it (no string compare / dictionary lookup in their code).
+#: Diva.Menu.Party.AutoPartyOrganization$$TestGetAttributeName; GameAppUtility.CommonConst$$GetAttributeString; PartyLogic$$GetAttribute
+msgid "心"
+msgstr "Heart"
+
+#. source: Global 1.2.0 (messages.po)
+#: LoadingTipsPrefab$$.ctor
+msgid "心属性は技属性に強く、巧属性に弱い属性です。"
+msgstr "Heart trumps Technique, but is vulnerable to Dexterity."
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: the using methods only display it (no string compare / dictionary lookup in their code).
+#: LoadingTipsPrefab$$.ctor
+msgid "必殺技のクールタイム"
+msgstr "Special Attack Cooldown"
+
+#. source: Global 1.2.0 (messages.po)
+#: LoadingTipsPrefab$$.ctor
+msgid "必殺技を発動すると、次に使用するまでに一定時間必要となり、\n再使用可能になるまでの秒数がパネル上に表示されます。"
+msgstr "When you unleash a special attack, you must wait a fixed amount of time before it becomes usable again.\nA timer showing how much time is left will be displayed over the panel."
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Battle.Common.PausePanelController$$OnValueChangedCutinSkillSkip; OptionView$$OnValueChangedCutinSkillSkip
+msgid "必殺技演出の簡易設定を設定しました。"
+msgstr "Special Attack animations set to simple."
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: the using methods only display it (no string compare / dictionary lookup in their code).
+#: Diva.Menu.Party.AutoPartyOrganization$$TestGetAttributeName; GameAppUtility.CommonConst$$GetAttributeString; PartyLogic$$GetAttribute
+msgid "怒"
+msgstr "Rage"
+
+#. source: Global 1.2.0 (messages.po)
+#: LoadingTipsPrefab$$.ctor
+msgid "怒属性は全ての属性に対して、与えるダメージも受けるダメージも多い属性になります。"
+msgstr "Rage deals and receives extra damage from all other types."
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: used only as a display label by the methods below.
+#: Diva.Menu.Quest.PartyUnitSelectController$$SetCardCountUI
+msgid "所持数"
+msgstr "Owned: "
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: the using methods only display it (no string compare / dictionary lookup in their code).
+#: Diva.Menu.Party.AutoPartyOrganization$$TestGetAttributeName; GameAppUtility.CommonConst$$GetAttributeString; PartyLogic$$GetAttribute
+msgid "技"
+msgstr "Technique"
+
+#. source: Global 1.2.0 (messages.po)
+#: LoadingTipsPrefab$$.ctor
+msgid "技属性は体属性に強く、心属性に弱い属性です。"
+msgstr "Technique trumps Body, but is vulnerable to Heart."
+
+#. source: Global 1.2.0 (messages.po)
+#: RaidTopListView$$InitLoop
+msgid "挑戦中のエネミーはいません。"
+msgstr "No enemy for challenge request available."
+
+#. source: Global 1.2.0 (messages.po)
+#: PartyLogic$$CheckErrorNoCardSelect
+msgid "支援カードに選択されています。"
+msgstr "This has been chosen as Support Card."
+
+#. source: Global 1.2.0 (messages.po)
+#: RaidTopListView$$InitLoop
+msgid "救援要請のエネミーはいません。"
+msgstr "No enemy for support request available."
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: used only as a display label by the methods below.
+#: Diva.Menu.Pvp.PvpInfoView$$SetRematchUI
+msgid "敗北回数"
+msgstr "Losses"
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Menu.Shop.ShopListController$$PurchaseItem; Diva.Menu.Shop.ShopListController$$PurchasePackItem
+msgid "既に購入済みになります。"
+msgstr "You have already purchased this."
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: the using methods only display it (no string compare / dictionary lookup in their code).
+#: CardUtility$$GetCharaTypeName
+msgid "暁 切歌"
+msgstr "Kirika Akatsuki"
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: the using methods only display it (no string compare / dictionary lookup in their code).
+#: CardUtility$$GetCharaTypeName
+msgid "月読 調"
+msgstr "Shirabe Tsukuyomi"
+
+#. source: Global 1.2.0 (messages.po)
+#: LoadingTipsPrefab$$.ctor
+msgid "有利な属性に対してはクリティカルの発生確率が上昇します。"
+msgstr "Critical hits will be more likely against types you have an advantage over."
+
+#. source: Global 1.2.0 (messages.po)
+#: DG.Tweening.Core.TweenManager$$GetTweener<Quaternion, Quaternion, NoOptions>; GachaPopupNotEnoughStuff$$SetUI
+msgid "有効期限内のチケットがありません。\n「OK」タップで画面を再読み込みします。"
+msgstr "You do not have any tickets that can be used currently.\nTap \"OK\" to reload screen."
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: used only as a display label by the methods below.
+#: PresentView$$SortListText
+msgid "未受け取り"
+msgstr "Unclaimed"
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Menu.Raid.RaidTopController$$OnClickListBattle
+msgid "本日の挑戦回数上限に達しています。"
+msgstr "You have reached your maximum number of attempts for today."
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: the using methods only display it (no string compare / dictionary lookup in their code).
+#: LoadingTipsPrefab$$.ctor
+msgid "楽曲の切り替え"
+msgstr "Change Track"
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: the using methods only display it (no string compare / dictionary lookup in their code).
+#: LoadingTipsPrefab$$.ctor
+msgid "楽曲の選択"
+msgstr "Select Track"
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Music.MusicStatusView$$SetUINoData
+msgid "楽曲を所持していません"
+msgstr "You do not have this track."
+
+#. source: Global 1.2.0 (messages.po)
+#: MusicPopupEnhance$$OnClickEnhance
+msgid "楽曲強化に必要なゴールドが不足しています。"
+msgstr "You lack the necessary gold for Track Enhancement."
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Present.PresentController$$changeBoxTypeHeaderText
+msgid "歌唱石で手に入れたプレゼント一覧です。プレゼントの個別受け取りと、一括受け取りができます。"
+msgstr "This is a list of presents obtained by spending Song Stones. You can claim presents individually or all at once."
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: used only as a display label by the methods below.
+#: Diva.Battle.Common.DebugAddUnitStateController$$GetAbnormalityUnitStates; Diva.Battle.Common.StunUnitState$$get_CanNotUseSkillStateText
+msgid "気絶"
+msgstr "Faint"
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: the using methods only display it (no string compare / dictionary lookup in their code).
+#: Diva.Music.MusicBoxController$$OnScrollFinishMusicBox; Diva.Music.MusicLogic$$GetMusicEffectTypeText
+msgid "状態異常系"
+msgstr "Status Ailment"
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: used only as a display label by the methods below.
+#: Diva.Battle.Common.DebugAddUnitStateController$$GetAbnormalityUnitStates; Diva.Battle.Common.MadnessUnitState$$get_CanNotUseSkillStateText
+msgid "狂化"
+msgstr "Berserk"
+
+#. source: Global 1.2.0 (messages.po)
+#: HighResolutionLogic$$ChangeResolutionSetting; OptionView$$OnValueChangedResolution
+msgid "画質を低画質に設定しました。"
+msgstr "Image quality set to low."
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: used only as a display label by the methods below.
+#: DG.Tweening.Plugins.Core.PluginsManager$$GetDefaultPlugin<object, object, NoOptions>; Diva.Menu.VoiceRoom.DressRoomController$$<Initialize>b__31_0
+msgid "着せ替え一覧"
+msgstr "Outfit List"
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Menu.VoiceRoom.CharacterRoomController$$MissionMessage
+msgid "着せ替え一覧に衣装が追加されました。"
+msgstr "Clothes added to outfit list."
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: used only as a display label by the methods below.
+#: Diva.Battle.Common.DebugAddUnitStateController$$GetAbnormalityUnitStates; Diva.Battle.Common.SleepUnitState$$get_CanNotUseSkillStateText
+msgid "睡眠"
+msgstr "Sleep"
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: the using methods only display it (no string compare / dictionary lookup in their code).
+#: Diva.Menu.Party.AutoPartyOrganization$$TestGetAttributeName; GameAppUtility.CommonConst$$GetAttributeString; PartyLogic$$GetAttribute
+msgid "知"
+msgstr "Intelligence"
+
+#. source: Global 1.2.0 (messages.po)
+#: LoadingTipsPrefab$$.ctor
+msgid "知属性は力属性に強く、体属性に弱い属性です。"
+msgstr "Intelligence trumps Power, but is vulnerable to Body."
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: the using methods only display it (no string compare / dictionary lookup in their code).
+#: CardUtility$$GetCharaTypeName; System.Threading.Tasks.TaskFactory<VoidTaskResult>$$FromAsyncImpl
+msgid "立花 響"
+msgstr "Hibiki Tachibana"
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: the using methods only display it (no string compare / dictionary lookup in their code).
+#: System.Collections.Generic.List<Color32>$$.ctor; UtageUguiMainGame$$OnTapExit
+msgid "終了"
+msgstr "End"
+
+#. source: Global 1.2.0 (messages.po)
+#: RaidTopListView$$InitLoop
+msgid "終了したバトルはありません。"
+msgstr "There are no completed battles."
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: used only as a display label by the methods below.
+#: Diva.AdvanceSkill.AdvanceSkillConfirmPopup$$ShowResultPopup
+msgid "結果"
+msgstr "Results"
+
+#. source: Global 1.2.0 (messages.po). Same as 絞り込み:{0} (prefix variant).
+#: Diva.Card.AdvanceSystemMultiFilterController
+msgid "絞り込み:"
+msgstr "Filter:"
+
+#. source: Global 1.2.0 (messages.po). Also passed to gettext elsewhere, but CardMultiFilterController formats
+#. it directly (Collection filter count). Safe: gettext returns an unknown (English) key unchanged.
+#: Diva.Card.CardMultiFilterController$$SetFilteredCardCount; Diva.AdvanceSkill.AdvanceSkillFilterView$$SetFilteredSkillCount
+msgid "絞り込み:{0}"
+msgstr "Filter: {0}"
+
+#. Options toast text (the setting name + " turned on/off." are separate literals).
+#: Diva.Battle.Arena.ArenaBattleManager$$get_OffAutoChargeSkillMsg; OptionView$$OnValueChangedAutoChargeSkillPvP
+msgid "絶技自動発動設定(バトルアリーナ)を解除しました。"
+msgstr "Auto Charge Skill (Battle Arena) turned off."
+
+#. Options toast text (the setting name + " turned on/off." are separate literals).
+#: Diva.Battle.Arena.ArenaBattleManager$$get_OnAutoChargeSkillMsg; OptionView$$OnValueChangedAutoChargeSkillPvP
+msgid "絶技自動発動設定(バトルアリーナ)を設定しました。"
+msgstr "Auto Charge Skill (Battle Arena) turned on."
+
+#. Options toast text (the setting name + " turned on/off." are separate literals).
+#: Diva.Battle.Common.BattleManager$$get_OffAutoChargeSkillMsg; OptionView$$OnValueChangedAutoChargeSkillNormal
+msgid "絶技自動発動設定(バトルアリーナ以外)を解除しました。"
+msgstr "Auto Charge Skill (except Battle Arena) turned off."
+
+#. Options toast text (the setting name + " turned on/off." are separate literals).
+#: Diva.Battle.Common.BattleManager$$get_OnAutoChargeSkillMsg; OptionView$$OnValueChangedAutoChargeSkillNormal
+msgid "絶技自動発動設定(バトルアリーナ以外)を設定しました。"
+msgstr "Auto Charge Skill (except Battle Arena) turned on."
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: the using methods only display it (no string compare / dictionary lookup in their code).
+#: Diva.Scroll.FadeCellCenterTextView$$Update
+msgid "編成中"
+msgstr "Party Effects: "
+
+#. source: Global 1.2.0 (messages.po)
+#: UtageUguiMainGame$$OnTapEndScenario
+msgid "説明をスキップしますか？"
+msgstr "Skip explanation?"
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: used only as a display label by the methods below.
+#: ShopListView$$SetExchangeTypeText
+msgid "購入"
+msgstr "Purchase"
+
+#: Diva.Card.PopupCardDetailListPrefab$$OnClickRareBreakStatus; Diva.Card.PopupCardDetailListPrefab$$setStatusStateText
+msgid "超覚醒ステータス"
+msgstr "Super Sense Status"
+
+#. source: Global 1.2.0 (messages.po)
+#: Aries.Purchase.PurchaseGameLibProductController$$OnOrderPurchaseFailureCore
+msgid "通信環境が不安定のため、しばらくお待ち下さい。"
+msgstr "There is an issue with your connection. Please wait."
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: the using methods only display it (no string compare / dictionary lookup in their code).
+#: PartyLogic$$GetTribe
+msgid "達人"
+msgstr "Expert"
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: the using methods only display it (no string compare / dictionary lookup in their code).
+#: Diva.Scroll.FadeCellCenterTextView$$Update
+msgid "選択中"
+msgstr "Equipped"
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Music.MusicBoxController$$OnMusicEquipButtonTap
+msgid "選択中のシンフォギアカードに、この楽曲は装備できません。"
+msgstr "The selected Symphogear Card cannot equip this track."
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: the using methods only display it (no string compare / dictionary lookup in their code).
+#: PartyLogic$$GetTribe
+msgid "錬金術師"
+msgstr "Alchemist"
+
+#: Diva.Controller.Creative.TopMovieStarter$$OnClickAnyPositionAtScreen
+msgid "開始をタップ"
+msgstr "Tap to Start"
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: used only as a display label by the methods below.
+#: PopupWarInfoView$$ChangeViewOpen
+msgid "開放済"
+msgstr "Unlocked"
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Menu.Formation.FormationModel$$GetFormationExplainText
+msgid "陣形の選択及び強化ができます。"
+msgstr "You can select and enhance battle formations."
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Menu.Quest.PartyController$$isGoBattleChallengeCup; PartyLogic$$CheckFormationValidate; PartyLogic$$ValidateSaveDeckWithFormation
+msgid "陣形を選択してください。"
+msgstr "Select a Formation."
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Menu.Formation.FormationEnhancePop$$onClickEnhance
+msgid "陣形強化に必要なゴールドが不足しています。"
+msgstr "You lack the necessary gold for formation enhancement."
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: the using methods only display it (no string compare / dictionary lookup in their code).
+#: CardUtility$$GetCharaTypeName
+msgid "雪音 クリス"
+msgstr "Chris Yukine"
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: the using methods only display it (no string compare / dictionary lookup in their code).
+#: CardUtility$$GetCharaTypeName
+msgid "風鳴 弦十郎"
+msgstr "Genjuro Kazanari"
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: the using methods only display it (no string compare / dictionary lookup in their code).
+#: CardUtility$$GetCharaTypeName
+msgid "風鳴 翼"
+msgstr "Tsubasa Kazanari"
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: used only as a display label by the methods below.
+#: Diva.Battle.Common.CharmUnitState$$get_CanNotUseSkillStateText; Diva.Battle.Common.DebugAddUnitStateController$$GetAbnormalityUnitStates
+msgid "魅了"
+msgstr "Charm"
+
+#. source: Global 1.2.0 (messages.po). Reviewed 2026-12-03: used only as a display label by the methods below.
+#: Diva.Battle.Common.DebugAddUnitStateController$$GetAbnormalityUnitStates; Diva.Battle.Common.ParalysisUnitState$$get_CanNotUseSkillStateText
+msgid "麻痺"
+msgstr "Paralysis"
+
+#. source: Global 1.2.0 (messages.po)
+#: Diva.Menu.Quest.QuestSceneLogic$$MakeSceneData
+msgid "？？？"
+msgstr "???"
+
+#. source: ours (same as ui.po's scene-text entry). Reviewed 2026-12-07: MusicStatusView.SetUI only sets it as
+#. the Music Box badge text (Text.text, then SetActive); the GetDefaultPlugin caller is shared machine code.
+#: Diva.Music.MusicStatusView$$SetUI
+msgid "クエストクリア済楽曲"
+msgstr "Quest Clear Track"

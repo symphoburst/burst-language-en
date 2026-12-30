@@ -1,0 +1,250 @@
+code	0xC1026	488b05b3aa51024a8d1ccd00000000488b04034885c0753f4c8b051bae5102488b051cae510248635008486340104803d34903c04a634c0204428b14024803c8e8c5540500488b0d6eaa51024889040b
+9421	0x2625298	 </color> 完了	 </color> complete
+7991	0x2604978	11回ガチャ	11 Roll Gacha
+3001	0x2603698	2ndにするシンフォギアカードを先に選択してください。	First, select a Symphogear card to make 2nd.
+9420	0x2625250	</color> 完了	</color> complete
+13310	0x260E508	AP、BP、CP、EPの回復や、カード枠拡張ができます。	Here you can expand your card inventory or restore your AP, BP, CP, and EP.
+10813	0x2629D30	AP全回復通知を設定しました。	AP full recovery notification has been enabled.
+10814	0x2629D70	AP全回復通知を設定解除しました。	AP full recovery notification has been disabled.
+10809	0x25ECD38	BGMをミュートに設定しました。	Music muted.
+15559	0x260F8A0	BPを満タンにしました。	BP is now replenished.
+10815	0x2629E18	BP全回復通知を設定しました。	BP full recovery notification has been enabled.
+10816	0x2629E68	BP全回復通知を設定解除しました。	BP full recovery notification has been disabled.
+9064	0x2606760	CPを全回復しました。	CP has fully recovered.
+10817	0x2629EB8	CP全回復通知を設定しました。	CP full recovery notification has been enabled.
+10818	0x2629F28	CP全回復通知を設定解除しました。	CP full recovery notification has been disabled.
+9065	0x26067B8	EPを全回復しました。	EP has fully recovered.
+11967	0x260C220	EP不足	Insufficient EP
+10819	0x2629DA8	EP全回復通知を設定しました。	EP full recovery notification has been enabled.
+10820	0x2629DF0	EP全回復通知を設定解除しました。	EP full recovery notification has been disabled.
+11048	0x262B478	EXカードに選択されています。	This has been chosen as EX Card.
+9066	0x2606830	FPを満タンにしました。	FP is now replenished.
+9060	0x26064A0	FP回復	FP Recovery
+2287	0x25F2240	Lv.が最大に達しています。	The maximum Lv. has been reached.
+10827	0x25ECD88	SEをミュートに設定しました。	SFX muted.
+11896	0x260B2C8	XDクエストのストーリーを回想することができます。	You can reminisce about XD Quest stories.
+15994	0x2613328	XDクエスト開放後にプレイすることが出来ます。	You can play XD Quests after you have unlocked them.
+15088	0x25F4E90	{0} x{1} 獲得！	Got {0}×{1}!
+7543	0x26047F8	{0}{1}%上昇	{0} {1}% Up
+2627	0x2606090	{0}×1を消費してFPを満タンにしますか？	Consume {0}x1 to replenish FP?
+15939	0x2603018	{0}×1を消費して{1}を全回復({2})しますか？	Consume {0}x1 to fully recover {1} ({2})?
+10588	0x25F4B30	{0}×{1}  獲得!	Got {0}×{1}!
+15942	0x26030F0	{0}×{1}を消費して{2}を全回復({3})しますか？	Consume {0} x{1} to fully recover {2} ({3})?
+11874	0x260B408	{0}できるクエストがありません。	There are no {0} quests available.
+12093	0x260C900	{0}へ救援要請を\n出しますか？	Send an aid request\nto {0}?
+9329	0x2606170	{0}位	Rank: {0}
+8016	0x2619A58	{0}回ガチャをまわします。\nよろしいですか？	Do the {0} Roll Gacha.\nAre you sure?
+7518	0x2618A78	{0}日{1}時間	{0} Day(s), {1} Hour(s)
+6263	0x2602200	{0}日以上前	Over {0} day(s)
+6264	0x2602250	{0}時間前	Over {0} hour(s)
+2183	0x25F0F98	※上限解放後、最大まで強化したステータスを表示しています。獲得されるカードは上限解放前のものとなります。	Stats shown are maxed out post-limit break. All cards received will be pre-limit unlock.
+2182	0x25F0F50	※限界突破MAX、レベル最大時のステータスを表示しています。獲得されるカードはLv.1のものとなります。	Stats shown are at max limit break. All cards received will start at Lv. 1.
+11012	0x260A3F0	「Lv.制限」の対象外のカードが含まれています。	Cards outside the Lv. Limit are included in the selection.
+10788	0x2629AB0	「お気に入り自動設定」の「素材カードをふくむ」	Auto-favorite: Include Material Cards
+14623	0x2634DA0	「パスワード」が登録されていません。	You do not have a password registered.
+14624	0x2634DE8	「機種変更コード」と「パスワード」の検証失敗が規定回数に達しました。	You have reached the maximum number of attempts for Transfer Code and password verification.
+13319	0x260F598	【16歳未満】で登録済みです。	You have registered as "Under 16."
+9983	0x2607020	あと {0}	Limit: {0}
+11792	0x2601C18	あと{0}分	{0} Minute(s) Remaining
+11790	0x2601B88	あと{0}日	{0} Day(s) Remaining
+11789	0x2601B40	あと{0}日{1}時間	{0} Day(s), {1} Hour(s) Remaining
+11791	0x2601BC0	あと{0}時間	{0} Hour(s) Remaining
+1347	0x265C6B0	いいえ	No
+13294	0x260EB78	このアイテムはこれ以上購入することができません。	You cannot purchase any more of this item.
+11479	0x262C650	このクエスト(回想)に移動しますか？	Move to this quest (Memories)?
+16159	0x2611D88	このボイスが再生されると開放されます。	This voice will be unlocked after it is played.
+2210	0x25F1540	これ以上このカードは強化できません。	You cannot enhance this card any further.
+12101	0x260CAF8	すでに同じクエストに挑戦中です。挑戦中タブからバトルを開始できます。	You are already undertaking this quest. You can begin battle from the 'Currently Challenging' tab.
+11562	0x262C9C8	すべて受け取り済みです。	All rewards have been claimed.
+15431	0x262A4D0	つかい過ぎ確認を設定しました。	Overuse warning setting has been enabled.
+1346	0x265C688	はい	Yes
+12095	0x260C988	みんな	Everyone
+10782	0x26297B8	を解除しました。	 turned off.
+10783	0x2629820	を設定しました。	 turned on.
+9987	0x26070A8	を開放しました。	 unlocked.
+2238	0x26011B8	アイテム	Items
+2388	0x2657510	アダム・ヴァイスハウプト	Adam Weishaupt
+10802	0x262A130	アドベントバトル全必殺技演出スキップ設定を解除しました。	Advent Battle Special Attack skip setting has been disabled.
+10801	0x262A110	アドベントバトル全必殺技演出スキップ設定を設定しました。	Advent Battle Special Attack skip setting has been enabled.
+11892	0x260B1D0	イベントクエストのストーリーを回想することができます。	You can reminisce about Event Quest stories.
+11910	0x260BB80	イベントストーリー	Event Story
+10821	0x2629F50	イベント情報通知を設定しました。	Event information notification has been enabled.
+10822	0x2629FA8	イベント情報通知を設定解除しました。	Event information notification has been disabled.
+9957	0x2606CA8	ウィークリー	Weekly
+2382	0x2657390	ウェル博士	Dr. Ver
+2386	0x2657470	カリオストロ	Cagliostro
+2237	0x2601188	カード	Card
+2213	0x25F1610	カードLv.はこれ以上あがりません。	This card is already at the maximum level.
+2307	0x25F2660	カード一覧	Card List
+2214	0x25F1678	カード強化に必要なゴールドが不足しています。	You lack the necessary gold to enhance this card.
+2516	0x2611B28	キャラクターごとのボイスを聴いたり、着せ替えすることができます。	You can listen to each character's voice and change their outfits.
+2515	0x2611AD8	キャラクタールーム	Character Room
+437	0x2654FF0	キャンセル	Cancel
+11941	0x260BCA8	クエストに連れていくプレイヤーを選択してください。	Please choose a player to take on this quest.
+9404	0x2624DA8	クリティカル	Critical
+9405	0x2624E10	クリティカルが発生すると通常より多くのダメージを与えることが出来ます。\n与えるダメージはCTDの値によって変わります。	When you deal a critical hit, you can deal more damage than usual.\nThe amount of damage you deal depends on your CTD value.
+9406	0x2624E70	クリティカルはCTRの値が高いほど発生しやすくなります。	Critical hits will have a higher chance of occurring if your CTR value is higher.
+10806	0x25ECF10	コラボ演出のスキップ設定をOFFにしました。	Collab animation skip turned off.
+8015	0x2619A10	ゴールドを{0}消費して\n{1}回ガチャをまわします。\nよろしいですか？	Consume {0} Gold to do\nthe {1} Roll Gacha.\nAre you sure?
+9731	0x25F49E8	サイドクエスト(回想)	Side Quest (Memory)
+11894	0x260B230	サイドクエストのストーリーを回想することができます。	You can reminisce about Side Quest stories.
+2385	0x2657420	サンジェルマン	Saint-Germain
+8105	0x2651D30	システムに内部エラーが発生しました。	There was an internal error.
+9409	0x2624F10	シンフォギアカード	Symphogear Card
+10792	0x2629838	シンフォギアカード★3の「お気に入り自動設定」	Auto-favorite for ★3 Symphogear Cards
+10787	0x26298A8	シンフォギアカード★4の「お気に入り自動設定」	Auto-favorite for ★4 Symphogear Cards
+10785	0x26298F8	シンフォギアカード★5の「お気に入り自動設定」	Auto-favorite for ★5 Symphogear Cards
+10790	0x2629938	シンフォギアカード★6の「お気に入り自動設定」	Auto-favorite for ★6 Symphogear Cards
+11057	0x262B878	シンフォギア装者	Symphogear Wielder
+435	0x26596D0	スキップ確認	Confirm Skip
+13803	0x26406A0	スタッフロールをスキップしますか？	Do you want to skip the staff credits?
+13804	0x26406E8	スタッフロールスキップ	Skip Credits
+9955	0x2606C08	スペシャル	Special
+9412	0x2624FE8	セットしたシンフォギアカードに様々な効果を与えることが出来ます。	Memoria cards can apply various effects on set Symphogear Cards.
+10807	0x25ECFA8	セリフスキップ設定をONにしました。	Skip Battle Voice Lines turned on.
+2380	0x26572E0	セレナ・カデンツァヴナ・イヴ	Serena Cadenzavna Eve
+9389	0x2624978	ダウンロード中	Downloading
+9474	0x26253D0	チェックインミッションは開催期間外です。	Check-in Mission not available at this time.
+9951	0x2606AF8	チャレンジ	Challenge
+9070	0x2606600	チャレンジカップが開催されていないので「FP回復」を使えません。	There is no Challenge Cup right now, so you cannot use FP Recovery.
+9956	0x2606C50	デイリー	Daily
+14625	0x2634E58	データ引き継ぎが正常に完了しませんでした。	Data transfer did not complete normally.
+9410	0x2624F58	バトルで使用するカードです。\nこのカードのアバターがバトルで活躍します。	They are the cards you will use in battle.\nThe avatars on the cards will be used in battle.
+10838	0x2629B40	バトルアリーナでのバトル中、「FULL AUTO」と「SEMI AUTO」が有効な場合は絶技を自動的に発動します。\n※チャレンジカップを含みます。	Auto-use Charge Skills in Battle Arena while\nFULL AUTO or SEMI AUTO is on (incl. Challenge Cup).
+10839	0x2629B60	バトルアリーナ以外のバトル中、「SEMI AUTO」が有効な場合は絶技を自動的に発動します。	Auto-use Charge Skills outside Battle Arena\nwhile SEMI AUTO is on.
+993	0x265B108	バトルアリーナ全必殺技演出スキップ設定が有効になっています\n変更する場合はオプションから変更できます	The game is currently set to skip all Special Attack animations in Battle Arena.\nThis can be changed in Options.
+10804	0x262A0C0	バトルアリーナ全必殺技演出スキップ設定を解除しました。	Battle Arena Special Attack skip setting has been disabled.
+10803	0x262A090	バトルアリーナ全必殺技演出スキップ設定を設定しました。	Battle Arena Special Attack skip setting has been enabled.
+10826	0x262A1C8	バトルパレス全必殺技演出スキップ設定を解除しました。	Battle Palace Special Attack skip setting has been disabled.
+11816	0x2609790	バトル回数	Battles
+9416	0x2625110	バトル画面上のシンフォギアカードのアイコンをタップすることで、\n流れている楽曲を切り替えることが出来ます。\n\n楽曲を切り替えると、切り替えた先のシンフォギアカードのATKが一定ターンアップします。	In battle, you can tap the Symphogear Card icon to\nchange the track that is currently playing.\n\n By changing the track, you can temporarily raise the ATK of the Symphogear Card that you switched to.
+10829	0x2629FE8	バトル終了通知を設定しました。	End of battle notification has been enabled.
+10830	0x262A030	バトル終了通知を設定解除しました。	End of battle notification has been disabled.
+5689	0x2603D08	パスワードを入力してください。	Please enter your password.
+11100	0x25F4840	パッシブスキル	Passive Skill
+16456	0x2611FA8	パーティが決まったら「保存」をタップしてください。	When you have decided on a party, tap "Save".
+9388	0x2624930	ファイル検証中	Verifying files
+2381	0x2657328	フィーネ	Finé
+9954	0x2606BA0	フリー	Free
+8018	0x2619B08	フレンドPが不足しています。	Not enough Friend P
+8014	0x26199D8	フレンドPを{0}消費して\n{1}回ガチャをまわします。\nよろしいですか？	Consume {0} Friend P to do\nthe {1} Roll Gacha.\nAre you sure?
+11979	0x260BFF0	プレイするクエストを選択してください。	Please select a quest to play.
+2387	0x26574B0	プレラーティ	Prelati
+2319	0x25F2810	ヘキサクエスト	Hexa Quest
+2273	0x25F1F48	ホーム設定決定	Save Home Settings
+10831	0x25ECE30	ボイスをミュートに設定しました。	Voice muted.
+16160	0x2611CE8	ボイス一覧	Voice List
+2518	0x2611B78	ボイス一覧にボイスが追加されました。	Voice added to voice list.
+2375	0x26571A8	マリア・カデンツァヴナ・イヴ	Maria Cadenzavna Eve
+9949	0x2606A60	ミュージック	Music
+2318	0x25F27E0	メイン/イベントクエスト	Main/Event Quest
+11899	0x260B3A0	メインクエストのストーリーを回想することができます。	You can reminisce about Main Quest stories.
+9411	0x2624FA0	メモリアカード	Memoria Card
+10791	0x2629978	メモリアカード★3の「お気に入り自動設定」	Auto-favorite for ★3 Memoria Cards
+10786	0x26299D8	メモリアカード★4の「お気に入り自動設定」	Auto-favorite for ★4 Memoria Cards
+10784	0x26299F8	メモリアカード★5の「お気に入り自動設定」	Auto-favorite for ★5 Memoria Cards
+10789	0x2629A30	メモリアカード★6の「お気に入り自動設定」	Auto-favorite for ★6 Memoria Cards
+11832	0x262CD78	ランクが下がりました。	Your rank has gone down!
+9267	0x25F4808	リーダースキル	Leader Skill
+9408	0x2624EE0	リーダースキルは、リーダーに設定したシンフォギアカードの効果が発動します。\nフレンドのリーダースキルも効果が発動します。	Leader Skills refer to the effect of the Symphogear Cards set on the leader.\nA friend's leader skill will also activate.
+11053	0x262B828	万能	All-Purpose
+2305	0x25F25F8	上限解放	Limit Unlock
+11435	0x25F3D50	上限解放ステータス	Limit Unlock Status
+2257	0x25F1BD8	以下の素材アイテムは覚醒後になくなります。\n\rよろしいですか？	The following materials will be lost after awakening.\n\rWould you like to proceed?
+16018	0x26421C8	会話シーンを終了しますか？	End scene?
+10800	0x2629CD8	会話パートのボイスのミュートを解除しました。	Voice unmuted for the conversational part.
+10799	0x2629CA8	会話パートのボイスをミュートに設定しました。	Voice muted for the conversational part.
+1355	0x2608760	体	Body
+9395	0x2624B30	体属性は知属性に強く、技属性に弱い属性です。	Body trumps Intelligence, but is vulnerable to Technique.
+2309	0x25F26C0	倉庫	Storage
+2371	0x25F3338	倉庫へ移動	Move to Storage
+2736	0x261B248	全	All
+12790	0x260D668	出撃	Attack
+1352	0x2608660	力	Power
+9391	0x2624A18	力属性は巧属性に強く、知属性に弱い属性です。	Power trumps Dexterity, but is vulnerable to Intelligence.
+11817	0x26097E0	勝利回数	Wins
+11819	0x2609888	勝率	Win Rate
+12106	0x262D4A0	参加救援のエネミーはいません。	No enemy for join request available.
+9414	0x2625080	各スロットの「楽曲枠」をタップすることで\n「楽曲選択画面」に移動し、楽曲を装備します。	Each slot has a track slot which you can tap to go to the Track Selection screen, where you can equip a song.
+11876	0x260B498	回想	Memories
+2308	0x25F2680	図鑑	Collection
+11868	0x262CE00	報酬ドロップ率UP	Reward Drop Rate Up
+2306	0x25F2628	売却	Sell
+2343	0x25F2ED8	売却カードが選択されていません。\n売却するカードを選択してください。	No cards have been selected to sell.\nPlease select a card to sell.
+10823	0x2629BF8	外部音楽プレイヤーサウンド設定を有効にしました。アプリを再起動後反映されます。	External music player sound settings have been enabled. This will be reflected in the app after restarting.
+10824	0x2629C58	外部音楽プレイヤーサウンド設定を解除しました。アプリを再起動後反映されます。	External music player sound settings have been disabled. This will be reflected in the app after restarting.
+2378	0x2657260	天羽 奏	Kanade Amo
+11802	0x2602150	対戦者を更新します。\nよろしいですか？	Refreshing opponents.\nAre you sure?
+4823	0x25E61E8	封印	Seal
+11090	0x260AD28	専用パーティ	Special Party
+2379	0x26572A8	小日向 未来	Miku Kohinata
+8621	0x2605718	左右フリックでパーティを変更できます。パーティが決まったら「保存」および「出撃」をタップしてください。	Flick left or right to change parties. When you have decided on a party, tap "Save" and "Attack".
+9392	0x2624A68	巧属性は心属性に強く、力属性に弱い属性です。	Dexterity trumps Heart, but is vulnerable to Power.
+699	0x25F0098	強化	Enhancement
+10479	0x26137C8	強化結果	Results
+1356	0x2608780	心	Heart
+9393	0x2624AB8	心属性は技属性に強く、巧属性に弱い属性です。	Heart trumps Technique, but is vulnerable to Dexterity.
+9417	0x2625158	必殺技のクールタイム	Special Attack Cooldown
+9418	0x26251A0	必殺技を発動すると、次に使用するまでに一定時間必要となり、\n再使用可能になるまでの秒数がパネル上に表示されます。	When you unleash a special attack, you must wait a fixed amount of time before it becomes usable again.\nA timer showing how much time is left will be displayed over the panel.
+10811	0x25ECEA0	必殺技演出の簡易設定を設定しました。	Special Attack animations set to simple.
+1358	0x2608838	怒	Rage
+9397	0x2624BC8	怒属性は全ての属性に対して、与えるダメージも受けるダメージも多い属性になります。	Rage deals and receives extra damage from all other types.
+11085	0x260AF78	所持数	Owned: 
+1357	0x26087B8	技	Technique
+9394	0x2624AF8	技属性は体属性に強く、心属性に弱い属性です。	Technique trumps Body, but is vulnerable to Heart.
+12107	0x262D4D0	挑戦中のエネミーはいません。	No enemy for challenge request available.
+11049	0x262B428	支援カードに選択されています。	This has been chosen as Support Card.
+12105	0x262D448	救援要請のエネミーはいません。	No enemy for support request available.
+11818	0x2609808	敗北回数	Losses
+13295	0x260EBC0	既に購入済みになります。	You have already purchased this.
+2377	0x2657240	暁 切歌	Kirika Akatsuki
+2376	0x26571F0	月読 調	Shirabe Tsukuyomi
+9407	0x2624E88	有利な属性に対してはクリティカルの発生確率が上昇します。	Critical hits will be more likely against types you have an advantage over.
+8017	0x2619A80	有効期限内のチケットがありません。\n「OK」タップで画面を再読み込みします。	You do not have any tickets that can be used currently.\nTap "OK" to reload screen.
+11559	0x262C8F0	未受け取り	Unclaimed
+12102	0x260CB60	本日の挑戦回数上限に達しています。	You have reached your maximum number of attempts for today.
+9415	0x26250C8	楽曲の切り替え	Change Track
+9413	0x2625048	楽曲の選択	Select Track
+10495	0x26139C8	楽曲を所持していません	You do not have this track.
+10485	0x2627860	楽曲強化に必要なゴールドが不足しています。	You lack the necessary gold for Track Enhancement.
+11534	0x2613CE0	歌唱石で手に入れたプレゼント一覧です。プレゼントの個別受け取りと、一括受け取りができます。	This is a list of presents obtained by spending Song Stones. You can claim presents individually or all at once.
+4818	0x25E60B8	気絶	Faint
+10483	0x2613910	状態異常系	Status Ailment
+4824	0x25E6218	狂化	Berserk
+8624	0x261FBF0	画質を低画質に設定しました。	Image quality set to low.
+5916	0x2611C48	着せ替え一覧	Outfit List
+2519	0x2611BA8	着せ替え一覧に衣装が追加されました。	Clothes added to outfit list.
+4819	0x25E60D0	睡眠	Sleep
+1354	0x2608700	知	Intelligence
+9396	0x2624B78	知属性は力属性に強く、体属性に弱い属性です。	Intelligence trumps Power, but is vulnerable to Body.
+2372	0x26570F8	立花 響	Hibiki Tachibana
+16019	0x2642228	終了	End
+12108	0x262D528	終了したバトルはありません。	There are no completed battles.
+514	0x26598C0	結果	Results
+608	0x25EFF78	絞り込み:	Filter:
+534	0x2659DD0	絞り込み:{0}	Filter: {0}
+992	0x265B198	絶技自動発動設定(バトルアリーナ)を解除しました。	Auto Charge Skill (Battle Arena) turned off.
+994	0x265B168	絶技自動発動設定(バトルアリーナ)を設定しました。	Auto Charge Skill (Battle Arena) turned on.
+1632	0x265E6B0	絶技自動発動設定(バトルアリーナ以外)を解除しました。	Auto Charge Skill (except Battle Arena) turned off.
+1633	0x265E660	絶技自動発動設定(バトルアリーナ以外)を設定しました。	Auto Charge Skill (except Battle Arena) turned on.
+7289	0x2614FC0	編成中	Party Effects: 
+16017	0x26420F8	説明をスキップしますか？	Skip explanation?
+13346	0x2633780	購入	Purchase
+11436	0x25F3DB8	超覚醒ステータス	Super Sense Status
+11700	0x2654E30	通信環境が不安定のため、しばらくお待ち下さい。	There is an issue with your connection. Please wait.
+11059	0x262B8D0	達人	Expert
+7290	0x2615028	選択中	Equipped
+10470	0x26135C8	選択中のシンフォギアカードに、この楽曲は装備できません。	The selected Symphogear Card cannot equip this track.
+11058	0x262B8A0	錬金術師	Alchemist
+14648	0x25F65C8	開始をタップ	Tap to Start
+11481	0x262C710	開放済	Unlocked
+7542	0x26047C8	陣形の選択及び強化ができます。	You can select and enhance battle formations.
+11011	0x260A3D0	陣形を選択してください。	Select a Formation.
+7539	0x2604688	陣形強化に必要なゴールドが不足しています。	You lack the necessary gold for formation enhancement.
+2374	0x2657178	雪音 クリス	Chris Yukine
+2383	0x26573C8	風鳴 弦十郎	Genjuro Kazanari
+2373	0x2657130	風鳴 翼	Tsubasa Kazanari
+2529	0x265FB98	魅了	Charm
+4817	0x25E6058	麻痺	Paralysis
+11982	0x260C3B8	？？？	???
+10496	0x26139A8	クエストクリア済楽曲	Quest Clear Track

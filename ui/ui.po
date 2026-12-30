@@ -1,0 +1,700 @@
+# English UI translation for Symphogear XDU 9.0.0-homebrew: our own entries.
+# Format: gettext .po (see UI_TRANSLATION.md section 5). msgid = Japanese original (exact),
+# msgstr = English. Empty msgstr = not translated yet. "#, fuzzy" = draft, needs review.
+# Global 1.2.0's official entries are in global_1.2.0.po (verbatim, not edited). An entry here overrides
+# Global's wording.
+msgid ""
+msgstr ""
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. Overrides Global's "Battle Arena Memories": shorter, the Memories/Movies button is too narrow for it.
+msgid "バトルアリーナ回想"
+msgstr "Arena Memories"
+
+#. Menu → 回想/ムービー, added button (cloned from クエスト回想). Global: クエスト回想 = "Quest Memories".
+#: plugin/src/Homebrew90.cs ExtraMemories
+msgid "バトルパレス回想"
+msgstr "B. Palace Memories"
+
+#. Menu → 回想/ムービー, added button (cloned from クエスト回想).
+#: plugin/src/Homebrew90.cs ExtraMemories
+msgid "チュートリアル回想"
+msgstr "Tutorial Memories"
+
+#. Popup body shown instead of a web page that needs the internet (the page path follows on the next line).
+#: plugin/src/LocalScreens.cs BuiltInTexts
+msgid "このページはオフラインでは表示できません。"
+msgstr "This page is not available offline."
+
+#: Diva.Menu.ConditionsQuest.ConditionsQuestPartyController.<>c__DisplayClass28_0$$<CheckForBattleParameter>b__1
+#: Diva.Menu.HexaQuest.HexaQuestPartyController.<>c__DisplayClass38_0$$<CheckForBattleParameter>b__1
+#: Diva.Menu.Quest.PartyController.<>c__DisplayClass79_0$$<CheckForBattleParameter>b__1
+#: Ques
+msgid "\n[OK]タップで正常なデータを再取得します。"
+msgstr "\nTap [OK] to restore data."
+
+#: Diva.Menu.Home.HomeEventQuestLogic$$getDeadlineString
+msgid "<color=red>想定外エラー</color>"
+msgstr "<color=red>Unexpected error</color>"
+
+#: Diva.Menu.UserInfo.UserInfoController$$SetUI
+msgid "{0:D1}月{1:D1}日"
+msgstr "{0:D1}/{1:D1}"
+
+#: AppFw.App$$HandleLog
+msgid "「OK」タップでアプリを再起動し、"
+msgstr "Tap \"OK\" to restart the app."
+
+#: Diva.Menu.Quest.QuestChapterView$$setOpenFilterButtonText
+msgid "すべて表示"
+msgstr "Show All"
+
+#: Diva.Card.CardEvolutionConfirmPopupController$$Initialize
+msgid "よろしいですか？"
+msgstr "Are you sure?"
+
+#: Diva.Card.AdvanceSystemSkillListController$$OpenItemUsePopup
+msgid "アイテムを所持していません。"
+msgstr "You don't have this item."
+
+#: MenuListRemainController$$onClickEventCGButton
+msgid "イベントイラストはまだ見ることができません。"
+msgstr "Event illustrations can't be viewed yet."
+
+#: Diva.Menu.EventCG.EventCGChapterListController$$Initialize
+#: Diva.Menu.EventCG.EventCGChapterListController$$setHeaderInfo
+#: Diva.Menu.EventCG.EventCGListController$$Initialize
+#: Diva.Menu.EventCG.EventCGListController$$setHeaderInfo
+msgid "イベントイラストをみることができます。"
+msgstr "View event illustrations here."
+
+#: AppFw.App$$GetErrorMessage
+msgid "エラーコード:"
+msgstr "Error code:"
+
+#: MenuListRemainController$$onClickOpeningMoviePopup
+msgid "オープニングムービー"
+msgstr "Opening Movies"
+
+#: MenuListRemainController$$Initialize
+msgid "ストーリーの回想、イベントイラスト、ムービーをみることができます。"
+msgstr "View story memories, event illustrations and movies."
+
+#: Diva.Card.PopupCardDetailListPrefab$$setActiveSuperEvolutionTabButton
+msgid "スペシャル\nアビリティ"
+msgstr "Special\nAbility"
+
+#: Aries.GameLib.Initializer$$HandleMessage
+msgid "チート行為を検知しました。\nゲームを終了します。"
+msgstr "Cheating detected.\nThe game will close."
+
+#: Aries.GameLib.Initializer$$HandleMessage
+msgid "チート行為を検知しました。\nチート行為を停止してください。"
+msgstr "Cheating detected.\nPlease stop cheating."
+
+#: AppFw.App$$HandleLog
+msgid "データを再度ダウンロードします。"
+msgstr "Download the data again."
+
+#: Diva.Menu.UserInfo.UserInfoController.<GetUserInfoData>d__29$$MoveNext
+msgid "データ取得エラー"
+msgstr "Data Error"
+
+#: Diva.Menu.Quest.QuestChapterLogic$$GetQuestChapterDataList
+#: Diva.Model.User.UserTutorialDataRepository$$GetOpenConditionsString
+msgid "プレイヤーLv.{0}に到達"
+msgstr "Reach Player Lv. {0}"
+
+#: Diva.Menu.Menu.ItemController$$CheckQuestUserLevel
+msgid "プレイヤーLv.{0}に到達後、使用できるようになります。"
+msgstr "Available after reaching Player Lv. {0}."
+
+#: Diva.Card.CardHomeCharacterBaseController$$Initialize
+msgid "ホーム画面に表示するイラストを設定することができます。"
+msgstr "Choose the illustrations shown on the home screen."
+
+#: Diva.Card.CardHomeCharacterBaseController$$OnResetButtonCardSelect
+msgid "ホーム設定をリセットしますが\nよろしいですか？"
+msgstr "Reset the home settings.\nAre you sure?"
+
+#: Diva.Card.CardHomeCharacterBaseController$$<OnOkButtonCardSelect>b__18_0
+msgid "ホーム設定を決定しました。"
+msgstr "Home settings saved."
+
+#: Diva.Card.CardHomeCharacterBaseController$$OnResetButtonCardSelect
+msgid "ホーム設定リセット"
+msgstr "Reset Home Settings"
+
+#: HomeController$$OpenRadioPopup
+msgid "ムービーをダウンロードします"
+msgstr "Download the movie"
+
+#: Diva.Menu.UserInfo.UserInfoController.<GetUserInfoData>d__29$$MoveNext
+msgid "ユーザーデータを取得できませんでした。 \nタイトル画面へ戻ります。"
+msgstr "Could not load the user data. \nReturning to the title screen."
+
+#: Diva.Menu.Quest.PopupSettingAutoOrbitPrefab$$onClickPlusButton
+msgid "上限に達しています。"
+msgstr "Limit reached."
+
+#: BackButtonManager$$onNativeBackBtnClick
+#: Diva.Menu.Gacha.TreasureBoxController$$TryBack
+msgid "今は戻る操作をすることができません。"
+msgstr "You can't go back right now."
+
+#: UpdateAppPrefab$$SetUI
+msgid "新しいバージョンのアップデートをおこなってください。"
+msgstr "Please update to the new version."
+
+#: Diva.Menu.EventCG.EventCGPrefab$$onClickAlertMsg
+msgid "未開放のイベントイラストです。"
+msgstr "This event illustration is locked."
+
+#: Diva.Menu.UserInfo.UserPlateController$$Initialize
+msgid "設定するプレートを選択してください。"
+msgstr "Select a plate."
+
+#: Aries.GameLib.Initializer$$HandleMessage
+msgid "警告"
+msgstr "Warning"
+
+#: Diva.C
+#: Diva.Card.ChargeSkill.ChargeSkillLevelUpPopup$$<onClickIconSelect>b__34_0
+#: Diva.Card.ChargeSkill.ChargeSkillLevelUpPopup$$<setToggle>b__27_0
+#: Diva.Card.ChargeSkill.ChargeSkillLevelUpPopup$$onClickFavoriteSetting
+#: Diva.Card.SuperEvolution.SpecialAbilityLevelUpPopup$$<onClickIconSelect>b__42_0
+msgid "選択できるカードがありません。"
+msgstr "No cards to select."
+
+#: Diva.Menu.Movie.RadioSceneListController$$OnClickHighResolutionButton
+msgid "高画質版のムービーをダウンロードします"
+msgstr "Download the high-quality movie"
+
+#: Diva.Menu.Movie.RadioSceneListController$$OnClickHighResolutionButton
+msgid "高画質版は標準画質版よりもデータ量が多いため\nWi-Fi環境でのダウンロードをおすすめします。"
+msgstr "The high-quality version is larger than the standard one,\nso downloading over Wi-Fi is recommended."
+
+#: level2:Canvas_Main/Container/UI/ViewBlock/CopyRights (box 1024x56, size 15)
+msgid "© Project シンフォギア © Project シンフォギアＧ\n© Project シンフォギアＧＸ © Project シンフォギアAXZ © Project シンフォギアＸＶ\n© bushiroad All Rights Reserved.　© KINGPAWN, Inc."
+msgstr "© Project Symphogear © Project Symphogear G\n© Project Symphogear GX © Project Symphogear AXZ © Project Symphogear XV\n© bushiroad All Rights Reserved.　© KINGPAWN, Inc."
+
+#: level26:UtageControllerPF/AdvEngine/UI/StaffRollContainer/StaffRollScroller/CopyrightLayout/CopyrightText (box 0x0, size 19)
+#: resources.assets:UtageControllerPF/AdvEngine/UI/StaffRollContainer/StaffRollScroller/CopyrightLayout/CopyrightText (box 1247x69, size 19)
+msgid "© Project シンフォギア © Project シンフォギアＧ © Project シンフォギアＧＸ\n © Project シンフォギアAXZ © Project シンフォギアＸＶ\n© bushiroad All Rights Reserved. © KINGPAWN, Inc."
+msgstr "© Project Symphogear © Project Symphogear G © Project Symphogear GX\n © Project Symphogear AXZ © Project Symphogear XV\n© bushiroad All Rights Reserved. © KINGPAWN, Inc."
+
+#: resources.assets:ChargeSkillDetailPopup/AlertLabel (box 895x110, size 26)
+#: resources.assets:SpecialAbilityDetailPopup/AlertLabel (box 895x110, size 26)
+msgid "※最大までスペシャルアビリティを強化したステータスを表示しています。"
+msgstr "*Shows the stats with the Special Ability fully enhanced."
+
+#: SplashScreenController$$InitializeAfterCommonSceneLoad
+#: level0:Canvas_UI/Container/Text (box 1225x48, size 36, best-fit)
+msgid "このゲームは音声が再生されます。音量にご注意下さい。"
+msgstr "This game plays sound. Please mind the volume."
+
+#: resources.assets:UtageControllerPFBase/Canvas-AdvUI/Config/Buttons/Button-Back/Label (box 0x0, size 20)
+#: resources.assets:UtageControllerPFBase/Canvas-AdvUI/Gallery/ButtonBack/Label (box -20x-20, size 32)
+#: resources.assets:UtageControllerPFBase/Canvas-AdvUI/LoadWait/Button-Back/Label (box 0x0, size 20)
+#: resources.assets:UtageControllerPFBase/Canvas-AdvUI/SaveLoad/ButtonBack/Label (box 0x0, size 32)
+msgid "もどる"
+msgstr "Back"
+
+#: Diva.Menu.Quest.QuestChapterView$$SetTabName
+#: level110:Canvas_UI/Container/Contents/ListBlock/TabBlock/Toggle/NoOpen/Label (box 146x76, size 23)
+#: level110:Canvas_UI/Container/Contents/ListBlock/TabBlock/Toggle/Open/Label (box 146x76, size 23)
+#: level7:Canvas_UI/Container/Contents/ListBlock/TabBlock/Toggle/NoOpen/Label (box 146x76, size 23)
+#: level7:Canvas_UI/Container/Contents/ListBlock/TabBlock/Toggle/Open/Label (box 146x76, size 23)
+msgid "イベント\nストーリー"
+msgstr "Event\nStory"
+
+#: Diva.Menu.EventCG.EventCGChapterListController$$Initialize
+#: Diva.Menu.EventCG.EventCGChapterListController$$setHeaderInfo
+#: level20:Canvas/Contents/Main/GridWithElementOrOptions/ButtonEventCG/TitleText (box 10x110, size 28)
+msgid "イベントイラスト"
+msgstr "Event Illustrations"
+
+#: resources.assets:UtageControllerPFBase/Canvas-AdvUI/Config/Left/Slider-MessageWindowTransparency/Text (box 200x30, size 20)
+msgid "ウインドウの透明度"
+msgstr "Window Transparency"
+
+#: resources.assets:AlertMessage/AlertMessageText (box 0x0, size 26)
+msgid "エラーが発生しました"
+msgstr "An error occurred"
+
+#: resources.assets:UtageControllerPFBase/Canvas-AdvUI/MainGame/Buttons/Slide/Auto/Background/Label (box 110x50, size 24)
+msgid "オート"
+msgstr "Auto"
+
+#: level20:Canvas/PopupInner/OpeningMoviePopup/Buttons/ButtonOpening1/Label (box 2x2, size 22)
+msgid "オープニングムービー1"
+msgstr "Opening Movie 1"
+
+#: level20:Canvas/PopupInner/OpeningMoviePopup/Buttons/ButtonOpening2/Label (box 2x2, size 22)
+msgid "オープニングムービー2"
+msgstr "Opening Movie 2"
+
+#: level47:Canvas_UI/Container/Contents/Bottom/ContentsArea/Grid2/ButtonCharacterRoom/Text (box 164x67, size 26, best-fit)
+msgid "キャラクター"
+msgstr "Character"
+
+#: level53:Canvas_UI_New/Container/PopupInner/MusicSort/Refinement/Scroll View/Viewport/Content/AnotherCharacter/Text (box 423x22, size 22)
+msgid "キャラクター[Another](複数選択できます)"
+msgstr "Character [Another] (multiple choice)"
+
+#: level110:Canvas_UI/Container/PopupInner/PopupUseItemConfirm/Btns/ButtonNO/Text (box 160x56, size 26)
+#: level7:Canvas_UI/Container/PopupInner/PopupUseItemConfirm/Btns/ButtonNO/Text (box 160x56, size 26)
+msgid "キャンセル\n"
+msgstr "Cancel\n"
+
+#: resources.assets:PopupCardDetailListPrefab/Block/Status/StatusAnim/SkillComment/Viewport/Content/PassiveSkill/ImageGear/TextPassiveSkill (box 132x22, size 22)
+msgid "ギアパッシブ"
+msgstr "Gear Passive"
+
+#: resources.assets:UtageControllerPFBase/Canvas-AdvUI/Config/Right/ToggleGroup-VoiceStop/Toggle-StopOnClick/Background/Label (box 200x30, size 20)
+msgid "クリックで停止"
+msgstr "Stop on click"
+
+#: level109:Canvas_UI/Container/PopupInner/GoToBattlePopup/Btns/ButtonSkip/Text (box 258x47, size 24)
+#: level77:Canvas_UI/Container/PopupInner/GoToBattlePopup/Btns/ButtonSkip/Text (box 258x47, size 26)
+#: resources.assets:UtageControllerPFBase/Canvas-AdvUI/LoadWait/Button-Skip/Label (box 0x0, size 20)
+#: resources.assets:UtageControllerPFBase/Canvas-AdvUI/MainGame/Buttons/Slide/EndScenario/Label (box 110x50, size 24)
+msgid "スキップ"
+msgstr "Skip"
+
+#: level104:Canvas_UI/Container/PopupInner/SortFilterPopup/ContentsSizeObj/Contents/Filter/Scroll View/Viewport/Content/SkillDetail/Label (box 110x22, size 22)
+#: level109:Canvas_UI/Container/PopupInner/AdvanceSkillSortFilterPopup/Contents/Filter/Scroll View/Viewport/Content/SkillDetail/Label (box 110x22, size 22)
+#: level111:Canvas_UI/Container/PopupInner/SortFilterPopup/ContentsSizeObj/Contents/Filter/Scroll View/Viewport/Content/SkillDetail/Label (box 0x0, size 22)
+#: level113:Canvas_UI/Container/PopupInner/CardSortFilter/ContentsSizeObj/Contents/Filter/Scroll View/Viewport/Content/SkillDetail/Label (box 0x0, size 22)
+#: level117:Canvas_UI/Container/PopupInner/CardSortFilter/ContentsSizeObj/Contents/Filter/Scroll View/Viewport/Content/SkillDetail/Label (box 0x0, size 22)
+#: level118:Canvas_UI/Container/PopupInner/CardSortFilter/ContentsSizeObj/Contents/Filter/Scroll View/Viewport/Content/SkillDetail/Label (box 110x22, size 22)
+#: ... and 27 more
+msgid "スキル内容"
+msgstr "Skill Effect"
+
+#: level104:Canvas_UI/Container/PopupInner/SortFilterPopup/ContentsSizeObj/Contents/Filter/Scroll View/Viewport/Content/SkillType/Label (box 110x22, size 22)
+#: level111:Canvas_UI/Container/PopupInner/SortFilterPopup/ContentsSizeObj/Contents/Filter/Scroll View/Viewport/Content/SkillType/Label (box 0x0, size 22)
+#: level113:Canvas_UI/Container/PopupInner/CardSortFilter/ContentsSizeObj/Contents/Filter/Scroll View/Viewport/Content/SkillType/Label (box 0x0, size 22)
+#: level117:Canvas_UI/Container/PopupInner/CardSortFilter/ContentsSizeObj/Contents/Filter/Scroll View/Viewport/Content/SkillType/Label (box 0x0, size 22)
+#: level118:Canvas_UI/Container/PopupInner/CardSortFilter/ContentsSizeObj/Contents/Filter/Scroll View/Viewport/Content/SkillType/Label (box 110x22, size 22)
+#: level120:Canvas_UI/Container/PopupInner/CardSortFilter/ContentsSizeObj/Contents/Filter/Scroll View/Viewport/Content/SkillType/Label (box 110x22, size 22)
+#: ... and 14 more
+msgid "スキル種別"
+msgstr "Skill Type"
+
+#: resources.assets:UtageControllerPFBase/AdvEngine/UI/BackStoryList/Contents/Label (box -45x0, size 20)
+#: resources.assets:UtageControllerPFBase/Canvas-AdvUI/MainGame/Buttons/Exit/Label (box 260x0, size 30)
+msgid "ストーリー一覧へ"
+msgstr "Back to Story List"
+
+#: resources.assets:ChargeSkillDetailPopup/AbilityEffect (box 716x64, size 26)
+#: resources.assets:SpecialAbilityDetailFullBoostPopup/AbilityEffectLabel (box 716x64, size 26)
+#: resources.assets:SpecialAbilityDetailPopup/AbilityEffect (box 716x64, size 26)
+msgid "スペシャルアビリティ効果"
+msgstr "Special Ability Effect"
+
+#: level104:Canvas_UI/Container/PopupInner/SortFilterPopup/ContentsSizeObj/Contents/Filter/Scroll View/Viewport/Content/AdvanceSystem/AdvanceSystemToggle/Toggle/Off/Label (box 0x0, size 20)
+#: level104:Canvas_UI/Container/PopupInner/SortFilterPopup/ContentsSizeObj/Contents/Filter/Scroll View/Viewport/Content/AdvanceSystem/AdvanceSystemToggle/Toggle/On/Label (box 0x0, size 20)
+#: level111:Canvas_UI/Container/PopupInner/SortFilterPopup/ContentsSizeObj/Contents/Filter/Scroll View/Viewport/Content/AdvanceSystem/AdvanceSystemToggle/Toggle/Off/Label (box 0x0, size 20)
+#: level111:Canvas_UI/Container/PopupInner/SortFilterPopup/ContentsSizeObj/Contents/Filter/Scroll View/Viewport/Content/AdvanceSystem/AdvanceSystemToggle/Toggle/On/Label (box 0x0, size 20)
+#: level113:Canvas_UI/Container/PopupInner/CardSortFilter/ContentsSizeObj/Contents/Filter/Scroll View/Viewport/Content/AdvanceSystem/AdvanceSystemToggle/Toggle/Off/Label (box 0x0, size 20)
+#: level113:Canvas_UI/Container/PopupInner/CardSortFilter/ContentsSizeObj/Contents/Filter/Scroll View/Viewport/Content/AdvanceSystem/AdvanceSystemToggle/Toggle/On/Label (box 0x0, size 20)
+#: ... and 34 more
+msgid "スロット最大"
+msgstr "Max Slots"
+
+#: resources.assets:UtageControllerPFBase/Canvas-AdvUI/LoadWait/Button-Download/Label (box 0x0, size 32)
+#: resources.assets:UtageControllerPFBase/Canvas-AdvUI/Title/Download/Label (box 0x0, size 32)
+msgid "ダウンロード"
+msgstr "Download"
+
+#: resources.assets:UtageControllerPFBase/Canvas-AdvUI/LoadWait/Text Main (box -500x-170, size 26)
+msgid "ダウンロード中です"
+msgstr "Downloading"
+
+#: level80:Canvas/Contents/Main/Text (box 0x0, size 40)
+msgid "データ取得中"
+msgstr "Loading data"
+
+#: level104:Canvas_UI/Container/PopupInner/SortFilterPopup/ContentsSizeObj/Contents/Filter/Scroll View/Viewport/Content/SkillType/Type/Type6/Off/Label (box -40x0, size 26, best-fit)
+#: level104:Canvas_UI/Container/PopupInner/SortFilterPopup/ContentsSizeObj/Contents/Filter/Scroll View/Viewport/Content/SkillType/Type/Type6/On/Label (box -40x0, size 26, best-fit)
+#: level111:Canvas_UI/Container/PopupInner/SortFilterPopup/ContentsSizeObj/Contents/Filter/Scroll View/Viewport/Content/SkillType/Type/Type6/Off/Label (box -40x0, size 26, best-fit)
+#: level111:Canvas_UI/Container/PopupInner/SortFilterPopup/ContentsSizeObj/Contents/Filter/Scroll View/Viewport/Content/SkillType/Type/Type6/On/Label (box -40x0, size 26, best-fit)
+#: level113:Canvas_UI/Container/PopupInner/CardSortFilter/ContentsSizeObj/Contents/Filter/Scroll View/Viewport/Content/SkillType/Type/Type6/Off/Label (box -40x0, size 26, best-fit)
+#: level113:Canvas_UI/Container/PopupInner/CardSortFilter/ContentsSizeObj/Contents/Filter/Scroll View/Viewport/Content/SkillType/Type/Type6/On/Label (box -40x0, size 26, best-fit)
+#: ... and 34 more
+msgid "フィールド\n効果"
+msgstr "Field\nEffect"
+
+#: level104:Canvas_UI/Container/PopupInner/SortFilterPopup/ContentsSizeObj/Contents/Filter/LimitedFieldButton/LimitedFieldButton/NoOpen/Label (box 0x0, size 20)
+#: level104:Canvas_UI/Container/PopupInner/SortFilterPopup/ContentsSizeObj/Contents/Filter/LimitedFieldButton/LimitedFieldButton/Open/Label (box 0x0, size 20)
+#: level111:Canvas_UI/Container/PopupInner/SortFilterPopup/ContentsSizeObj/Contents/Filter/LimitedFieldButton/LimitedFieldButton/NoOpen/Label (box 0x0, size 20)
+#: level111:Canvas_UI/Container/PopupInner/SortFilterPopup/ContentsSizeObj/Contents/Filter/LimitedFieldButton/LimitedFieldButton/Open/Label (box 0x0, size 20)
+#: level113:Canvas_UI/Container/PopupInner/CardSortFilter/ContentsSizeObj/Contents/Filter/LimitedFieldButton/LimitedFieldButton/NoOpen/Label (box 0x0, size 20)
+#: level113:Canvas_UI/Container/PopupInner/CardSortFilter/ContentsSizeObj/Contents/Filter/LimitedFieldButton/LimitedFieldButton/Open/Label (box 0x0, size 20)
+#: ... and 34 more
+msgid "フィールド効果\n対象外"
+msgstr "Field Effect\nExempt"
+
+#: level22:OptionCanvas/Container/Contents/OtherContents/OtherBg/ContentsAreaScroll/Viewport/ContentsArea/FullScreen/ContentsInner/TitleText (box 256x26, size 24)
+msgid "フルスクリーンモード"
+msgstr "Full Screen Mode"
+
+#: level22:OptionCanvas/Container/Contents/OtherContents/OtherBg/ContentsAreaScroll/Viewport/ContentsArea/FullScreen/ContentsInner/ExplanatoryText (box 610x60, size 22)
+msgid "フルスクリーンモードで表示する"
+msgstr "Show in full screen mode"
+
+#: resources.assets:UtageControllerPFBase/Canvas-AdvUI/Config/Left/Toggle-FullScreen/Background/Label (box 200x30, size 20)
+msgid "フルスクリーン表示"
+msgstr "Full Screen"
+
+#: Diva.Menu.UserInfo.UserPlateController$$Initialize
+#: level38:Canvas_UI/Container/Main/ContentParts/DataParts/ButtonBlock/Block2/ButtonPlateChange/Label (box -7x0, size 18)
+msgid "プレート変更"
+msgstr "Change Plate"
+
+#: resources.assets:UtageControllerPFBase/Canvas-AdvUI/Config/Left/Toggle-MouseWheel/Background/Label (box 200x60, size 16)
+msgid "マウスホイールで\n文字送り"
+msgstr "Advance text\nwith mouse wheel"
+
+#: resources.assets:UtageControllerPFBase/Canvas-AdvUI/Config/Left/Slider-MessageSpeed/Text (box 200x30, size 20)
+msgid "メッセージ速度"
+msgstr "Text Speed"
+
+#: resources.assets:PopupCardDetailListPrefab/Block/Status/StatusAnim/SkillComment/Viewport/Content/PassiveSkill/ImageMemoria/Scroll View/Viewport/Content/TextPassiveSkill (box 555x22, size 22)
+msgid "メモリアパッシブ"
+msgstr "Memoria Passive"
+
+#: level104:Canvas_UI/Container/PopupInner/SortFilterPopup/ContentsSizeObj/Contents/Filter/Scroll View/Viewport/Content/RarityGroup/RarityLabel (box 330x22, size 22)
+#: level109:Canvas_UI/Container/PopupInner/AdvanceSkillSortFilterPopup/Contents/Filter/Scroll View/Viewport/Content/Rarity/Label (box 330x22, size 22)
+#: level111:Canvas_UI/Container/PopupInner/SortFilterPopup/ContentsSizeObj/Contents/Filter/Scroll View/Viewport/Content/RarityGroup/RarityLabel (box 0x0, size 22)
+#: level113:Canvas_UI/Container/PopupInner/CardSortFilter/ContentsSizeObj/Contents/Filter/Scroll View/Viewport/Content/RarityGroup/RarityLabel (box 0x0, size 22)
+#: level117:Canvas_UI/Container/PopupInner/CardSortFilter/ContentsSizeObj/Contents/Filter/Scroll View/Viewport/Content/RarityGroup/RarityLabel (box 0x0, size 22)
+#: level118:Canvas_UI/Container/PopupInner/CardSortFilter/ContentsSizeObj/Contents/Filter/Scroll View/Viewport/Content/RarityGroup/RarityLabel (box 330x22, size 22)
+#: ... and 29 more
+msgid "レアリティ（複数選択できます）"
+msgstr "Rarity (multiple choice)"
+
+#: resources.assets:UtageControllerPFBase/Canvas-AdvUI/MainGame/Buttons/Slide/BackLogButton/Label (box 100x50, size 24)
+msgid "ログ"
+msgstr "Log"
+
+#: level53:Canvas_UI_New/Container/Main/StatusBlock/MainBg/InfoBgPanel/Line3/Image (1)/MusicBaseInfo/InfoLyrics/InfoCompose/Text (box 99x60, size 18)
+#: level53:Canvas_UI_New/Container/Main_bk/StatusBlock/MainBg/InfoBgPanel/Line3/Image (1)/MusicBaseInfo/InfoLyrics/InfoCompose/Text (box 99x60, size 18)
+#. Music Box Track Data labels (right-aligned, box 99 wide): "Lyrics:" (Global), "Comp.:", "Arr.:" line up at the colon;
+#. Global's "Arrange.:" ran over the divider (UI polish pass 2026-12-19).
+msgid "作曲 :"
+msgstr "Comp.:"
+
+#. Overrides Global's "Arrange.:" (too wide, see "作曲 :").
+msgid "編曲 :"
+msgstr "Arr.:"
+
+#: level84:Canvas/Container/Contents/Main/MusicInfo/ObjectComposition/Text (box 75x20, size 20)
+msgid "作曲 ："
+msgstr "Comp.:"
+
+#: resources.assets:ItemListPrefab/Text (box 100x30, size 20)
+msgid "使用期限："
+msgstr "Expires:"
+
+#: resources.assets:UtageControllerPFBase/Canvas-AdvUI/Config/Right/Slider-MasterVolume/Text (box 60x30, size 20)
+msgid "全体"
+msgstr "Master"
+
+#: resources.assets:UtageControllerPFBase/Canvas-AdvUI/LoadWait/Button-ReDownload/Label (box 0x0, size 20)
+msgid "再ﾀﾞｳﾝﾛｰﾄﾞ"
+msgstr "Re-download"
+
+#: level26:UtageControllerPF/AdvEngine/UI/StaffRollContainer/StaffRollScroller/StaffRollLayoutReprint/JobLabel (box 598x5295, size 30)
+#: resources.assets:UtageControllerPF/AdvEngine/UI/StaffRollContainer/StaffRollScroller/StaffRollLayoutReprint/JobLabel (box 598x5295, size 30)
+msgid "原作\n\n企画・制作\n\n開発・配信\n\nプロデューサー\n\nアシスタントプロデューサー\n\n\nプロジェクトマネージャー\n\n\nアートディレクター\n\nコンテンツディレクター\n\nプランナー\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nシナリオ\n\n\n\n\n\nデザイナー\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nエンジニア\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n演出制作\n\n\n\n\n\n\n\n\n\n\n\n\n\n2Dグラフィッカー\n\n\n\n\n\n\n\n\n\n\n\nサウンドエフェクト\n\n\n\n品質管理\n\n\n\n\n開発サポート\n\n\n\n\n\n\n基盤エンジニア\n\n\nカスタマーサポート\n\n\n音楽\n\n音楽プロデューサー\n音楽ディレクター"
+msgstr "Original Work\n\nPlanning & Production\n\nDevelopment & Publishing\n\nProducer\n\nAssistant Producer\n\n\nProject Manager\n\n\nArt Director\n\nContent Director\n\nPlanner\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nScenario\n\n\n\n\n\nDesigner\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nEngineer\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nDirection & Effects\n\n\n\n\n\n\n\n\n\n\n\n\n\n2D Graphics\n\n\n\n\n\n\n\n\n\n\n\nSound Effects\n\n\n\nQuality Assurance\n\n\n\n\nDevelopment Support\n\n\n\n\n\n\nInfrastructure Engineer\n\n\nCustomer Support\n\n\nMusic\n\nMusic Producer\nMusic Director"
+
+#: level26:UtageControllerPF/AdvEngine/UI/StaffRollContainer/StaffRollScroller/StaffRollLayout/JobLabel (box 0x0, size 30)
+#: resources.assets:UtageControllerPF/AdvEngine/UI/StaffRollContainer/StaffRollScroller/StaffRollLayout/JobLabel (box 598x2682, size 30)
+msgid "原作\n\n企画・制作\n\n開発・配信\n\nプロデューサー\n\nアシスタントプロデューサー\n\n\nプロジェクトマネージャー\n\nコンテンツディレクター\n\nプランナー\n\n\n\n\n\n\n\n\n\n\n\n\n\nシナリオ\n\n\n\n\nデザイナー\n\n\n\n\n\n\n\n\n\n\n\n\n\nエンジニア\n\n\n\n\n\n\n\n\n\n\nサウンドエフェクト\n\n品質管理\n\nカスタマーサポート\n\n音楽\n\n音楽プロデューサー\n音楽ディレクター"
+msgstr "Original Work\n\nPlanning & Production\n\nDevelopment & Publishing\n\nProducer\n\nAssistant Producer\n\n\nProject Manager\n\nContent Director\n\nPlanner\n\n\n\n\n\n\n\n\n\n\n\n\n\nScenario\n\n\n\n\nDesigner\n\n\n\n\n\n\n\n\n\n\n\n\n\nEngineer\n\n\n\n\n\n\n\n\n\n\nSound Effects\n\nQuality Assurance\n\nCustomer Support\n\nMusic\n\nMusic Producer\nMusic Director"
+
+#: resources.assets:ItemDetailPopup/StatusGroup/TextName (box 310x0, size 24)
+#: resources.assets:PackRewardListPrefab/StatusGroup/TextArea/TextName (box 310x0, size 24, best-fit)
+msgid "名前"
+msgstr "Name"
+
+#: level22:OptionCanvas/Container/Contents/CardContents/CardBg/CutinSkillSkip/TitleText (box 250x135, size 24)
+msgid "必殺技演出簡易設定"
+msgstr "Simple Special Attack Effects"
+
+#: resources.assets:PopupCardDetailListPrefab/Block/Status/StatusAnim/SuperEvolution/SpecialAbilityGroup/SpecialAbilityGroup/HaveSpecialAbilityPointLabel (box 185x35, size 22)
+msgid "所持SAポイント："
+msgstr "SA Points Owned:"
+
+#: resources.assets:UtageControllerPFBase/Canvas-AdvUI/Config/Left/Toggle-SkipUnread/Background/Label (box 200x30, size 20)
+msgid "未読でもスキップする"
+msgstr "Skip unread text"
+
+#: Diva.Menu.Quest.QuestChapterView$$setOpenFilterButtonText
+#: level110:Canvas_UI/Container/Contents/EventStoryGroup/OpenFilterButton/Text (box -49x0, size 20, best-fit)
+#: level7:Canvas_UI/Container/Contents/EventStoryGroup/OpenFilterButton/Text (box -49x0, size 20, best-fit)
+msgid "未開放イベントを表示"
+msgstr "Show Locked Events"
+
+#: resources.assets:UtageControllerPFBase/Canvas-AdvUI/Config/Right/ToggleGroup-VoiceStop/Toggle-StopOnNextVoice/Background/Label (box 300x30, size 20)
+msgid "次の音声まで再生を続ける"
+msgstr "Keep playing until next voice"
+
+#: resources.assets:UtageControllerPFBase/Canvas-AdvUI/Config/Right/Slider-AmbienceVolume/Text (box 60x30, size 20)
+msgid "環境音"
+msgstr "Ambience"
+
+#: level26:UtageControllerPF/AdvEngine/UI/StaffRollContainer/StaffRollScroller/StaffRollLayout2/JobLabel (box 0x0, size 30)
+#: level26:UtageControllerPF/AdvEngine/UI/StaffRollContainer/StaffRollScroller/StaffRollLayout2Reprint/JobLabel (box 590x303, size 30)
+#: resources.assets:UtageControllerPF/AdvEngine/UI/StaffRollContainer/StaffRollScroller/StaffRollLayout2/JobLabel (box 590x303, size 30)
+#: resources.assets:UtageControllerPF/AdvEngine/UI/StaffRollContainer/StaffRollScroller/StaffRollLayout2Reprint/JobLabel (box 590x303, size 30)
+msgid "監修\n\n\n\n\n\nスペシャルサンクス\n"
+msgstr "Supervision\n\n\n\n\n\nSpecial Thanks\n"
+
+#: level104:Canvas_UI/Container/PopupInner/SortFilterPopup/ContentsSizeObj/Contents/Filter/Scroll View/Viewport/Content/AdvanceSystem/AdvanceSystemToggle/Toggle (1)/Off/Label (box 0x0, size 22)
+#: level104:Canvas_UI/Container/PopupInner/SortFilterPopup/ContentsSizeObj/Contents/Filter/Scroll View/Viewport/Content/AdvanceSystem/AdvanceSystemToggle/Toggle (1)/On/Label (box 0x0, size 22)
+#: level111:Canvas_UI/Container/PopupInner/SortFilterPopup/ContentsSizeObj/Contents/Filter/Scroll View/Viewport/Content/AdvanceSystem/AdvanceSystemToggle/Toggle (1)/Off/Label (box 0x0, size 22)
+#: level111:Canvas_UI/Container/PopupInner/SortFilterPopup/ContentsSizeObj/Contents/Filter/Scroll View/Viewport/Content/AdvanceSystem/AdvanceSystemToggle/Toggle (1)/On/Label (box 0x0, size 22)
+#: level113:Canvas_UI/Container/PopupInner/CardSortFilter/ContentsSizeObj/Contents/Filter/Scroll View/Viewport/Content/AdvanceSystem/AdvanceSystemToggle/Toggle (1)/Off/Label (box 0x0, size 22)
+#: level113:Canvas_UI/Container/PopupInner/CardSortFilter/ContentsSizeObj/Contents/Filter/Scroll View/Viewport/Content/AdvanceSystem/AdvanceSystemToggle/Toggle (1)/On/Label (box 0x0, size 22)
+#: ... and 34 more
+msgid "空スロット"
+msgstr "Empty Slot"
+
+#: level104:Canvas_UI/Container/PopupInner/SortFilterPopup/ContentsSizeObj/Contents/Filter/Scroll View/Viewport/Content/SkillType/Type/Type3/Off/Label (box -40x0, size 26, best-fit)
+#: level104:Canvas_UI/Container/PopupInner/SortFilterPopup/ContentsSizeObj/Contents/Filter/Scroll View/Viewport/Content/SkillType/Type/Type3/On/Label (box -40x0, size 26, best-fit)
+#: level111:Canvas_UI/Container/PopupInner/SortFilterPopup/ContentsSizeObj/Contents/Filter/Scroll View/Viewport/Content/SkillType/Type/Type3/Off/Label (box -40x0, size 26, best-fit)
+#: level111:Canvas_UI/Container/PopupInner/SortFilterPopup/ContentsSizeObj/Contents/Filter/Scroll View/Viewport/Content/SkillType/Type/Type3/On/Label (box -40x0, size 26, best-fit)
+#: level113:Canvas_UI/Container/PopupInner/CardSortFilter/ContentsSizeObj/Contents/Filter/Scroll View/Viewport/Content/SkillType/Type/Type3/Off/Label (box -40x0, size 26, best-fit)
+#: level113:Canvas_UI/Container/PopupInner/CardSortFilter/ContentsSizeObj/Contents/Filter/Scroll View/Viewport/Content/SkillType/Type/Type3/On/Label (box -40x0, size 26, best-fit)
+#: ... and 34 more
+msgid "絶技"
+msgstr "Charge Skill"
+
+#: level22:OptionCanvas/Container/Contents/OtherContents/OtherBg/ContentsAreaScroll/Viewport/ContentsArea/AutoChargeSkillNormal/ContentsInner/TitleText (box 256x26, size 24)
+msgid "絶技自動発動設定\n(バトルアリーナ以外)"
+msgstr "Auto Charge Skill\n(except Battle Arena)"
+
+#: level84:Canvas/Container/Contents/Main/MusicInfo/ObjectArrangement/Text (box 75x20, size 20)
+msgid "編曲 ："
+msgstr "Arrange.:"
+
+#: resources.assets:UtageControllerPFBase/Canvas-AdvUI/Config/Left/Slider-AutoBrPageSpeed/Text (box 200x30, size 20)
+msgid "自動メッセージ速度"
+msgstr "Auto Text Speed"
+
+#: level104:Canvas_UI/Container/Main/Side/CardFilterBg/Dress/Off/Text (box 136x50, size 24)
+#: level104:Canvas_UI/Container/Main/Side/CardFilterBg/Dress/On/Text (box 136x50, size 24)
+#: level104:Canvas_UI/Container/PopupInner/PopupLimitedMissionCondition/DressName (box -210x-360, size 26)
+#: level67:Canvas/Container/PopupInner/PopupLimitedMissionCondition/DressName (box -210x-360, size 26)
+#: resources.assets:PopupLimitedMissionCondition/DressName (box -210x-360, size 26)
+msgid "衣装"
+msgstr "Outfit"
+
+#: level102:Canvas_UI/Container/Contents/ListBlock/ChapterList/TextNoneList (box 536x130, size 25)
+msgid "表示できるイベントイラストがありません。"
+msgstr "No event illustrations to show."
+
+#: level53:Canvas_UI_New/Container/PopupInner/PopupFightInfo/Block/MusicBlock/ChangeBtn/ToggleChange/Text (box 160x30, size 18)
+msgid "表示切替"
+msgstr "Switch View"
+
+#: OptionView$$OnClickSelectResolution
+#: level22:OptionCanvas/Container/Contents/OtherContents/OtherBg/ContentsAreaScroll/Viewport/ContentsArea/SelectResolution/ContentsInner/TitleText (box 256x26, size 24)
+msgid "解像度"
+msgstr "Resolution"
+
+#: level22:OptionCanvas/Container/Contents/OtherContents/OtherBg/ContentsAreaScroll/Viewport/ContentsArea/SelectResolution/ContentsInner/ExplanatoryText (box 610x60, size 22)
+msgid "解像度変更"
+msgstr "Change Resolution"
+
+#: resources.assets:PopupCardDetailListPrefab/Block/Status/StatusAnim/SuperEvolution/SpecialAbilityGroup/FullBoostGroup/HaveSpecialAbilityPointLabel (box 115x35, size 22)
+msgid "解放回数："
+msgstr "Times Unlocked:"
+
+#: level104:Canvas_UI/Container/Main/DressListBaseList/DressList/EmptyDressText (box 0x0, size 30)
+msgid "該当する着せ替えを所持していません。"
+msgstr "You don't own any matching outfits."
+
+#: level104:Canvas_UI/Container/PopupInner/SortFilterPopup/ContentsSizeObj/Contents/Filter/Scroll View/Viewport/Content/SuperEvolution/SuperEvolutionLabel (box 546x22, size 22)
+#: level111:Canvas_UI/Container/PopupInner/SortFilterPopup/ContentsSizeObj/Contents/Filter/Scroll View/Viewport/Content/SuperEvolution/SuperEvolutionLabel (box 0x0, size 22)
+#: level113:Canvas_UI/Container/PopupInner/CardSortFilter/ContentsSizeObj/Contents/Filter/Scroll View/Viewport/Content/SuperEvolution/SuperEvolutionLabel (box 0x0, size 22)
+#: level117:Canvas_UI/Container/PopupInner/CardSortFilter/ContentsSizeObj/Contents/Filter/Scroll View/Viewport/Content/SuperEvolution/SuperEvolutionLabel (box 0x0, size 22)
+#: level118:Canvas_UI/Container/PopupInner/CardSortFilter/ContentsSizeObj/Contents/Filter/Scroll View/Viewport/Content/SuperEvolution/SuperEvolutionLabel (box 546x22, size 22)
+#: level120:Canvas_UI/Container/PopupInner/CardSortFilter/ContentsSizeObj/Contents/Filter/Scroll View/Viewport/Content/SuperEvolution/SuperEvolutionLabel (box 546x22, size 22)
+#: ... and 16 more
+msgid "超覚醒　(対象となるシンフォギアカードを表示します)"
+msgstr "Super Sense (shows eligible Symphogear cards)"
+
+#: Diva.Card.PopupCardDetailListPrefab$$OnClickRareBreakStatus
+#: Diva.Card.PopupCardDetailListPrefab$$setStatusStateText
+#: resources.assets:PopupCardDetailListPrefab/Block/Button/RareBreakBtn/StatusGroup/StatusFrameImage/CurrentStatusStateText (box 0x0, size 16)
+msgid "通常ステータス"
+msgstr "Regular Status"
+
+#: resources.assets:UtageControllerPFBase/Canvas-AdvUI/Config/Left/Toggle-StopSkipInSelection/Background/Label (box 200x30, size 20)
+msgid "選択肢でスキップ解除"
+msgstr "Stop skipping at choices"
+
+#: resources.assets:PopupCardDetailListPrefab/Block/Status/GearInfoTabs/Tabs/AlchemizeTab/Background/Label (box -24x0, size 22, best-fit)
+#: resources.assets:PopupCardDetailListPrefab/Block/Status/GearInfoTabs/Tabs/AlchemizeTab/Background/LabelOff (box -24x0, size 22, best-fit)
+msgid "錬成効果"
+msgstr "Alchemy Effects"
+
+#: resources.assets:PopupCardDetailListPrefab/Block/Status/StatusAnim/Alchemize/AlchemizeInfo/Slot/SlotNumLabel (box 284x40, size 22)
+msgid "錬成効果スロット数:"
+msgstr "Alchemy Slots:"
+
+#: resources.assets:PopupCardDetailListPrefab/Block/Status/StatusAnim/Alchemize/AlchemizeInfo/Level/HavePointLabel (box 270x40, size 22)
+msgid "錬成強化合計Lv."
+msgstr "Total Alchemy Lv."
+
+#: resources.assets:UtageControllerPFBase/Canvas-AdvUI/MainGame/Buttons/Slide/CloseButton/Label (box 110x50, size 24)
+msgid "非表示"
+msgstr "Hide"
+
+#: resources.assets:UtageControllerPFBase/Canvas-AdvUI/Config/Right/Text (box 200x30, size 20)
+msgid "音量"
+msgstr "Volume"
+
+#: resources.assets:UtageControllerPFBase/Canvas-AdvUI/Config/Buttons/Button-DefaultAll/Label (box 0x0, size 20)
+msgid "ﾃﾞﾌｫﾙﾄ\nに戻す"
+msgstr "Reset to\nDefault"
+
+#: level22:OptionCanvas/Container/Contents/OtherContents/OtherBg/ContentsAreaScroll/Viewport/ContentsArea/AdventBattleSkillSkip/ContentsInner/ExplanatoryText (box 610x120, size 22)
+msgid "アドベントバトルにおける必殺技演出を、初回から全てスキップします。\n※特定の機種においては設定の有無に関わらず、演出がスキップされます"
+msgstr "Skips every Special Attack animation in Advent Battle.\nAlways skipped on some devices."
+
+#: level22:OptionCanvas/Container/Contents/OtherContents/OtherBg/ContentsAreaScroll/Viewport/ContentsArea/AdventBattleSkillSkip/ContentsInner/TitleText (box 256x26, size 24)
+msgid "アドベントバトル全必殺技演出スキップ設定"
+msgstr "Advent Battle Special Attack Skip Setting"
+
+#: level22:OptionCanvas/Container/Contents/OtherContents/OtherBg/ContentsAreaScroll/Viewport/ContentsArea/BattleCollaborationAnimSkip/ContentsInner/ExplanatoryText (box 610x120, size 22)
+msgid "クエストにおけるコラボ演出をスキップします。\nバトルアリーナ、チャレンジカップ、マルチバトル、アドベントバトルにおいては、\n設定の有無に関わらず、演出がスキップされます。"
+msgstr "Skips collab animations in quests. They are always\nskipped in Battle Arena, Challenge Cup, Raid\nand Advent Battle."
+
+#: level105:Canvas_UI/Container/CoverBlock/Panel_Pause/PpupInner/Pause/TabContainers/BattleSettings/CollaborationBattleAnimSkip/SettingControllerUnit/Text (box 140x80, size 26)
+#: level126:Canvas_UI/Container/CoverBlock/Panel_Pause/PpupInner/Pause/TabContainers/BattleSettings/CollaborationBattleAnimSkip/SettingControllerUnit/Text (box 140x80, size 26)
+#: level22:OptionCanvas/Container/Contents/OtherContents/OtherBg/ContentsAreaScroll/Viewport/ContentsArea/BattleCollaborationAnimSkip/ContentsInner/TitleText (box 256x26, size 24)
+#: level24:Canvas_UI/Container/CoverBlock/Panel_Pause/PpupInner/Pause/TabContainers/BattleSettings/CollaborationBattleAnimSkip/SettingControllerUnit/Text (box 140x80, size 26)
+#: level35:Canvas_UI/Container/CoverBlock/Panel_Pause/PpupInner/Pause/TabContainers/BattleSettings/CollaborationBattleAnimSkip/SettingControllerUnit/Text (box 140x80, size 26)
+#: level41:Canvas_UI/Container/CoverBlock/Panel_Pause/PpupInner/Pause/TabContainers/BattleSettings/CollaborationBattleAnimSkip/SettingControllerUnit/Text (box 140x80, size 26)
+#: ... and 4 more
+msgid "コラボ演出\nスキップ設定"
+msgstr "Collab Animation\nSkip Setting"
+
+#: level22:OptionCanvas/Container/Contents/OtherContents/OtherBg/ContentsAreaScroll/Viewport/ContentsArea/BattleVoiceOmmit/ContentsInner/TitleText (box 256x26, size 24)
+msgid "セリフスキップ設定"
+msgstr "Skip Battle Voice Lines"
+
+#: level22:OptionCanvas/Container/Contents/OtherContents/OtherBg/ContentsAreaScroll/Viewport/ContentsArea/ArenaSkillSkip/ContentsInner/ExplanatoryText (box 610x140, size 22)
+msgid "バトルアリーナにおける必殺技演出を、初回から全てスキップします。\n※チャレンジカップも含まれます\n※特定の機種においては設定の有無に関わらず、演出がスキップされます"
+msgstr "Skips every Special Attack animation in Battle Arena\n(incl. Challenge Cup). Always skipped on some devices."
+
+#: level22:OptionCanvas/Container/Contents/OtherContents/OtherBg/ContentsAreaScroll/Viewport/ContentsArea/RoadBattleSkillSkip/ContentsInner/ExplanatoryText (box 610x120, size 22)
+msgid "バトルパレスにおける必殺技演出を、初回から全てスキップします。\n※特定の機種においては設定の有無に関わらず、演出がスキップされます"
+msgstr "Skips every Special Attack animation in Battle Palace.\nAlways skipped on some devices."
+
+#: level22:OptionCanvas/Container/Contents/OtherContents/OtherBg/ContentsAreaScroll/Viewport/ContentsArea/RoadBattleSkillSkip/ContentsInner/TitleText (box 256x26, size 24)
+msgid "バトルパレス全必殺技演出スキップ設定"
+msgstr "Battle Palace Special Attack Skip Setting"
+
+#: level22:OptionCanvas/Container/Contents/OtherContents/OtherBg/ContentsAreaScroll/Viewport/ContentsArea/BattleVoiceOmmit/ContentsInner/ExplanatoryText (box 610x80, size 22)
+msgid "全てのバトルにおいてバトル開始・戦闘不能時ボイスをスキップします。"
+msgstr "Skips the voice lines at battle start and on\nknockout, in all battles."
+
+#: level22:OptionCanvas/Container/Contents/OtherContents/OtherBg/ContentsAreaScroll/Viewport/ContentsArea/AutoChargeSkillPvP/ContentsInner/TitleText (box 256x26, size 24)
+msgid "絶技自動発動設定\n(バトルアリーナ)"
+msgstr "Auto Charge Skill\n(Battle Arena)"
+
+#: OptionController$$ShowAlertMessage
+msgid "を解除しました。"
+msgstr " turned off."
+
+#: Diva.Menu.Quest.QuestChapterListController$$OnClickOpenOldEvent
+msgid "このイベントストーリーを開放します。\nよろしいですか？"
+msgstr "Unlock this event story?\nAre you sure?"
+
+#: OptionView$$OnClickCacheDelete
+msgid "アプリ内のキャッシュを削除します。\nアカウントのデータは消えません。\n\nアプリが再起動しますがキャッシュを\n削除してよろしいですか？\n"
+msgstr "This clears the app's cache.\nYour account data is not deleted.\n\nThe app will restart.\nClear the cache now?\n"
+
+#: level38:Canvas_UI/Container/Main/ContentParts/DataParts/ButtonBlock/Block1/ButtonUserIconChange/Text (box -22x-11, size 12)
+msgid "プレイヤーアイコン\n変更"
+msgstr "Change Icon"
+
+#: level38:Canvas_UI/Container/Main/ContentParts/DataParts/ButtonBlock/Block2/ButtonHomeCharacter/Label (box -7x0, size 22)
+msgid "ホーム設定"
+msgstr "Home Settings"
+
+#: level47:Canvas_UI/Container/PopupInner/PopupRadioDownLoad/Button/ButtonNormal/Text (box 0x0, size 26)
+#: level96:Canvas_UI/Container/Contents/TopAnim/SceneInfoBlock/Bg/ButtonGroup/NormalButton/Text (box 0x0, size 30)
+#: level96:Canvas_UI/Container/Contents/TopAnim/SceneInfoBlock/Bg/NormalButton/Text (box 0x0, size 32)
+msgid "標準画質"
+msgstr "Standard Quality"
+
+#: level47:Canvas_UI/Container/PopupInner/PopupRadioDownLoad/Button/ButtonHigh/Text (box 0x0, size 26)
+#: level96:Canvas_UI/Container/Contents/TopAnim/SceneInfoBlock/Bg/ButtonGroup/HighResolutionButton/Text (box 0x0, size 30)
+#: level96:Canvas_UI/Container/Contents/TopAnim/SceneInfoBlock/Bg/HighResolutionButton/Text (box 0x0, size 32)
+msgid "高画質"
+msgstr "High Quality"
+
+#: level85:Canvas_UI/Container/Content/Side/SortBg/SortFilterBtn/FilterCountText (box 136x24, size 20)
+msgid "絞り込み:0"
+msgstr "Filter: 0"
+
+#: level53:Canvas_UI_New/Container/PopupInner/MusicSort/Refinement/UserBattleButton/Toggle/Background/TtextOff (box 0x0, size 20)
+#: level53:Canvas_UI_New/Container/PopupInner/MusicSort/Refinement/UserBattleButton/Toggle/TextOn (box 0x0, size 20)
+msgid "クエストクリア済み\n楽曲以外表示"
+msgstr "Hide tracks from\ncleared quests"
+
+#: resources.assets:PopupCardDetailListPrefab/Block/Button/RareBreakBtn/Off/Text (box 212x70, size 20)
+#: resources.assets:PopupCardDetailListPrefab/Block/Button/RareBreakBtn/On/Text (box 212x70, size 20)
+msgid "ステータス切り替え"
+msgstr "Switch Status"
+
+#: level38:Canvas_UI/Container/Main/ContentParts/DataParts/ButtonBlock/Block1/ButtonSymbolChange/Text (box -7x0, size 22)
+msgid "称号変更"
+msgstr "Change Title"
+
+#: level124:Canvas_UI/Container/Contents/Header/header_BG/header_Title (box 534x88, size 28, best-fit)
+#: level127:Canvas_UI/Container/Contents2/Header/Stage/TextStage (box -300x50, size 28, best-fit)
+#: level85:Canvas_UI/Container/PopupInner/UserSymbolSortFilterPopup/ContentsSizeObj/Contents/Filter/ObjContents/Contents/road/Off/Label (box 146x67, size 22)
+#: level85:Canvas_UI/Container/PopupInner/UserSymbolSortFilterPopup/ContentsSizeObj/Contents/Filter/ObjContents/Contents/road/On/Label (box 146x67, size 22)
+#: resources.assets:UserSymbolSortFilterPopup/ContentsSizeObj/Contents/Filter/ObjContents/Contents/road/Off/Label (box 146x67, size 22)
+#: resources.assets:UserSymbolSortFilterPopup/ContentsSizeObj/Contents/Filter/ObjContents/Contents/road/On/Label (box 146x67, size 22)
+msgid "バトルパレス"
+msgstr "Battle Palace"
+
+#: level85:Canvas_UI/Container/PopupInner/UserSymbolSortFilterPopup/ContentsSizeObj/Contents/Filter/ObjContents/Contents/pvp/Off/Label (box 146x67, size 22)
+#: level85:Canvas_UI/Container/PopupInner/UserSymbolSortFilterPopup/ContentsSizeObj/Contents/Filter/ObjContents/Contents/pvp/On/Label (box 146x67, size 22)
+#: resources.assets:UserSymbolSortFilterPopup/ContentsSizeObj/Contents/Filter/ObjContents/Contents/pvp/Off/Label (box 146x67, size 22)
+#: resources.assets:UserSymbolSortFilterPopup/ContentsSizeObj/Contents/Filter/ObjContents/Contents/pvp/On/Label (box 146x67, size 22)
+msgid "アリーナ"
+msgstr "Arena"
+
+#: level53:Canvas_UI_New/Container/Main/StatusBlock/MainBg/InfoBgPanel/Line1/UseBattleText/Text (box 0x0, size 16, best-fit)
+msgid "クエストクリア済楽曲"
+msgstr "Quest Clear Track"
+
+#: level38:Canvas_UI/Container/Main/ContentParts/DataParts/BirthDay/ValueText (box 278x30, size 30)
+msgid "未設定"
+msgstr "Not set"
+
+#. Splash screen notice, baked into the BgCesa picture (no Text): the plugin shows the English under it
+#. (SplashNotice.cs). Not in Global 1.2.0; wording by the project owner.
+#: plugin/src/SplashNotice.cs
+msgid "未成年の方へ"
+msgstr "To Minors"
+
+#. Splash screen notice, body (see 未成年の方へ).
+#: plugin/src/SplashNotice.cs
+msgid "未成年の方は、ゲームの利用方法（利用時間等）を保護者の方とよく相談したうえで利用してください"
+msgstr "Minors should be educated by their parents on how to use this game (including game time).\nPlease ask your parents / guardians before playing this game."

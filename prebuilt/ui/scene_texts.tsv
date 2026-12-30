@@ -1,0 +1,1769 @@
+japanese	english	wider	more_lines	in_files
+\n[OK]タップで正常なデータを再取得します。	\nTap [OK] to restore data.	0	0	0
+#所持数 	# Owned:  	1	0	0
+(回想)	(Memories)	1	0	0
+(最大5回)	(5 Times Max)	1	0	1
+(終了時間未定)	(End Time Unknown)	1	0	0
++値を含むカードが含まれています。	Cards with stat boosts are included.	1	0	0
+-位	Rank: -	1	0	0
+0分前	0 minute(s)	1	0	0
+0秒	0 seconds	1	0	1
+100位<SIZE=22>以内</SIZE>	<SIZE=22>Top</SIZE> 100	0	0	0
+11回ガチャ	11 Roll Gacha	1	0	1
+11回ガチャ確定枠はございません	There are no guaranteed slots in 11 roll gacha.	1	0	1
+15勝	15 Wins	1	0	1
+15際以下	Under 15	1	0	0
+16歳以上〜20歳未満	16 ~ 19	0	0	0
+16歳未満	Under 16	1	0	0
+1TB以上	Over 1 TB	1	0	0
+1位	1st	0	0	0
+1回ガチャ	1 Roll Gacha	1	0	1
+1回強化	Enhance once.	1	0	1
+1文字以上入力してください。	Please enter at least one letter.	1	0	0
+1日1回だけ再生	Play once per day.	1	0	1
+20歳以上	20 and above	1	0	0
+2ndにするシンフォギアカードを先に選択してください。	First, select a Symphogear card to make 2nd.	0	0	0
+3rdにするシンフォギアカードを先に選択してください。	First, select a Symphogear card to make 3rd.	0	0	0
+3日以上前	Over 3 day(s)	1	0	0
+4thにするシンフォギアカードを先に選択してください。	First, select a Symphogear Card to make 4th.	0	0	0
+<color=#D2FA1B>クリア回数 : </color><color=#77FFDF>	<color=#D2FA1B>Clears: </color><color=#77FFDF>	0	0	0
+<color=red>想定外エラー</color>	<color=red>Unexpected error</color>	1	0	0
+<color=white>を達成！</color>	<color=white> completed!</color>	1	0	0
+<color=yellow>バックグラウンド</color>で	<color=yellow>In the </color>background.	1	0	0
+<size=20>フォロワー数</size>\n{0}/{1}	<size=20>Followers</size>\n{0}/{1}	0	0	0
+<size=20>フォロー数</size>\n{0}/{1}	<size=20>Following</size>\n{0}/{1}	0	0	0
+<size=20>現時点で最大です</size>	<size=20>This is the current maximum.</size>	1	0	0
+AD0001	Would you like to save your score?\n\n<color=red>*Not saving your score,\nwill not reduce your attempts.</color>	1	1	0
+AP、BP、CP、EPの回復や、カード枠拡張ができます。	Here you can expand your card inventory or restore your AP, BP, CP, and EP.	1	0	0
+APが不足しています。\nAPが満タン以上の場合、それ以上APを回復することはできません。	You have insufficient AP.\nYou cannot recover AP when your AP is above the maximum.	1	0	0
+APが全回復しました。	AP has fully recovered.	1	0	0
+APが満タンです	AP is full.	0	0	0
+APが満タンなので購入できません。	You cannot purchase this because your AP is already full.	1	0	0
+APが満タンになった時にお知らせします。	You will be notified when AP is full.	0	0	1
+APを全回復(APの最大値分)するアイテムです。	This item fully recovers your AP (same as your maximum AP value).	1	0	0
+APを全回復しました。	AP has fully recovered.	1	0	0
+AP不足	Insufficient AP	1	0	0
+AP全回復通知	AP Full Recovery Notification	1	0	1
+AP全回復通知を設定しました。	AP full recovery notification has been enabled.	1	0	0
+AP全回復通知を設定解除しました。	AP full recovery notification has been disabled.	1	0	0
+AP回復	AP Recovery	1	0	0
+AP回復アイテム	AP Recovery Items	1	0	1
+ATK{0}%上昇	ATK {0}% Up	0	0	0
+Android  位置情報サービスを有効にしました	Android location information service enabled.	1	0	0
+Android  位置情報サービスを有効にできなかった	Could not enable Android location information service.	1	0	0
+Android 位置情報サービスが無効であった	Android location information service was disabled.	1	0	0
+Android 位置情報サービスは有効	Android location information service is enabled.	1	0	0
+ApplicationConfig.asset が存在しません（誤って削除された可能性があります）	ApplicationConfig.asset does not exist (It could have been deleted by mistake).	1	0	0
+BGMのミュートを解除しました。	Music unmuted.	0	0	0
+BGMをミュートに設定しました。	Music muted.	0	0	0
+BPが不足しています。\n{0}を所持していないので回復できません。\n{0}を購入しますか？	You don't have enough BP.\nYou don't have any {0}, so you cannot recover BP. Purchase {0}?	1	0	0
+BPが全回復しました。	BP has fully recovered.	1	0	0
+BPが満タンです	BP is full.	0	0	0
+BPが満タンなので購入できません。	You cannot purchase this because your BP is already full.	1	0	0
+BPが満タンになった時にお知らせします。	You will be notified when BP is full.	0	0	1
+BPを満タンにしました。	BP is now replenished.	1	0	0
+BPを満タンにするアイテムです。	This item fully recovers your BP.	1	0	0
+BP不足	Insufficient BP	1	0	0
+BP全回復通知	BP Full Recovery Notification	1	0	1
+BP全回復通知を設定しました。	BP full recovery notification has been enabled.	1	0	0
+BP全回復通知を設定解除しました。	BP full recovery notification has been disabled.	1	0	0
+BP回復	BP Recovery	1	0	0
+CH0001	・This information is important for moving gaming data.\n・Be sure to retain a copy of it in writing or with a screenshot.\n・After resetting your password, the new password will become valid.\n・If your password is obtained by a third party or made public, it could lead to you losing access\nto your game data, so be absolutely sure not to share it with anyone.	1	1	0
+CPが全回復しました。	CP has fully recovered.	1	0	0
+CPが満タンです	CP is full.	0	0	0
+CPが満タンなので購入できません。	You cannot purchase this because your CP is already full.	1	0	0
+CPが満タンになった時にお知らせします。	You will be notified when CP is full.	0	0	1
+CPを全回復しました。	CP has fully recovered.	1	0	0
+CPを消費して挑戦します	Consume CP to challenge.	1	0	0
+CPを満タンにするアイテムです。	This item fully recovers your CP.	1	0	0
+CP全回復通知	CP Full Recovery Notification	1	0	1
+CP全回復通知を設定しました。	CP full recovery notification has been enabled.	1	0	0
+CP全回復通知を設定解除しました。	CP full recovery notification has been disabled.	1	0	0
+CP回復	CP Recovery	1	0	0
+CV	Voice Actor	1	0	1
+CV情報	Voice Actor	1	0	1
+DEF{0}%上昇	DEF {0}% Up	0	0	0
+EPが不足しています。\nEPが満タン以上の場合、それ以上EPを回復することはできません。	You have insufficient EP.\nYou cannot recover EP when your EP is above the maximum.	1	0	0
+EPが全回復しました。	EP has fully recovered.	1	0	0
+EPが満タンです	EP is full.	0	0	0
+EPが満タンなので購入できません。	You cannot purchase this because your EP is already full.	1	0	0
+EPが満タンになった時にお知らせします。	You will be notified when EP is full.	0	0	1
+EPを全回復(EPの最大値分)するアイテムです。	This item fully recovers your EP (same as your maximum EP value).	1	0	0
+EPを全回復しました。	EP has fully recovered.	1	0	0
+EP不足	Insufficient EP	1	0	0
+EP全回復通知	EP Full Recovery Notification	1	0	1
+EP全回復通知を設定しました。	EP full recovery notification has been enabled.	1	0	0
+EP全回復通知を設定解除しました。	EP full recovery notification has been disabled.	1	0	0
+EP回復	EP Recovery	1	0	0
+EV2:戦姫絶唱シンフォギア3.5 (剛敵イベント）	EV2: Symphogear 3.5 (Fierce Opponent Event)	1	0	1
+EXアタック	EX Attack	0	0	1
+EXアタックによって与えるダメージを{0}%増加してダメージを与える	EX Attacks will do {0}% bonus damage.	0	0	1
+EXカードに選択されています。	This has been chosen as EX Card.	1	0	0
+EXクエストは定期的に追加されるクエストや\nミッション達成で追加されるクエストが入っているわ。	"EX quests will occasionally be added,\n and you can unlock more by completing missions."	1	0	0
+EXメンバー	EX Member	1	0	0
+EXメンバーを選択してください。1番目に選択したカードの必殺技がEXアタックとして使用されます。	Please select an EX Member. The Special Attack of the first card you select will be used as an EX Attack.	1	0	0
+EXメンバー選択	Select EX Member	1	0	0
+FAQ詳細	FAQ	0	0	0
+FPが不足しています。\nFP回復アイテムはチャレンジカップ開催\n期間中SP16:FP回復アイテムクエストで\nドロップします。\nSPクエストに移動しますか？	You don't have enough FP.\nFP recovery items drop\nin the SP16: FP Recovery Item Quest\nduring the Challenge Cup.\nGo to SP Quests?	1	0	0
+FPが満タンなので「FP回復」を使えません。	Your FP is full, so you cannot use FP Recovery.	1	0	0
+FPを満タンにしました。	FP is now replenished.	1	0	0
+FP不足	Insufficient FP	1	0	0
+FP回復	FP Recovery	1	0	0
+Google Play Games Servicesと連携して、\n実績の設定、閲覧ができます。	By linking to Google Play Games Services,\nyou can view achievement settings.	1	0	1
+Google Playのログイン情報が取得できません。	Unable to obtain Google Play login information.	1	0	0
+HI0001	This setting will enhance the image resolution. High-resolution may cause slower performance and shortened battery life.	1	0	0
+HI0002	You can change your resolution settings by going to Home > Menu > Options > Other.	1	0	0
+IDをコピー	Copy ID	0	0	1
+IDをコピーしました。	ID copied.	0	0	0
+IDを入力してください。	Please enter an ID.	0	0	0
+IDを入力してプレイヤーを検索することができます。	You can search for players by ID.	0	0	0
+JASRAC許諾第9018407001Y43031号	JASRAC Auth No. 9018407001Y43031	1	0	1
+JASRAC許諾第{0}号	JASRAC Auth No. {0}	1	0	0
+Lv.&\n+値MAX	Lv. &\nStat MAX	1	0	1
+Lv.MAX以外表示	Show all but\nLv. Max.	0	1	1
+Lv.が最大になるのでこのカードは選択できません。	You cannot select this card because it will increase its Lv. to the maximum.	1	0	0
+Lv.が最大に達しています。	The maximum Lv. has been reached.	1	0	0
+Lv.とプラス値、必殺技Lv上昇確率が100％になるのでこのカードは選択できません。	You cannot select this card because it will increase its Lv., +Stats, and Special Attack Lv. Up Chance to 100%.	1	0	0
+Mega Symphogear Enhance Pack	Song Stone x 184:\nPremium Symphogear Enhancement Pack	1	1	0
+PKを設定してください。	Please set a PK.	0	0	0
+PLAYER Lv.{0}まで	Until Lv. {0}	0	0	0
+SE	SFX	1	0	1
+SEのミュートを解除しました。	SFX unmuted.	0	0	0
+SEをミュートに設定しました。	SFX muted.	0	0	0
+SPクエスト	SP Quest	0	0	0
+SPクエストでは装者たちを鍛えるための\nカードやアイテムが手に入るクエストに挑戦できるの。	"In SP quests, you can get the items and cards\n necessary to enhance your cards!"	0	0	0
+SPクエストへ	To SP Quests	1	0	0
+SPクエストを開放	Unlock SP Quest	1	0	0
+Song Stone x 153: Special Pack	Song Stone x 153:\nSpecial Pack	0	1	0
+Song Stone x183 (147+36 Bonus)	Song Stone x 183:\n147 + 36 Bonus!	0	1	0
+Song Stone x183: 147+36 Bonus	Song Stone x 183:\n147 + 36 Bonus!	0	1	0
+Song Stone x19 + Storage	Song Stone x 19:\nBonus Storage Pack	0	1	0
+Song Stone x327 (245+82 Bonus)	Song Stone x 327:\n245 + 82 Bonus!	0	1	0
+Song Stone x327: 245+82 Bonus	Song Stone x 327:\n245 + 82 Bonus!	0	1	0
+Song Stone x6	Song Stone x 6	1	0	0
+Song Stone x715(500+215 Bonus)	Song Stone x 715:\n500 + 215 Bonus!	0	1	0
+Song Stone x715: 500+215 Bonus	Song Stone x 715:\n500 + 215 Bonus!	0	1	0
+Song Stone x90 (74+16 Bonus)	Song Stone x 90:\n74 + 16 Bonus!	0	1	0
+Song Stone x90: 74+16 Bonus	Song Stone x 90:\n74 + 16 Bonus!	0	1	0
+SongStone x184:Enhance Pack2	Song Stone x 184:\nPremium Symphogear Enhancement Pack	1	1	0
+SongStone x25:OpenTicket 4	Song Stone x 25:\nOpen Ticket (Player EXP) Set	0	1	0
+SongStone x25:OpenTicket 5	Song Stone x 25:\nOpen Ticket (Ultimate) Set	0	1	0
+SongStone x25:OpenTicketSet 2	Song Stone x 25:\nOpen Ticket (5☆ All-Purpose Enhancer) Set	1	1	0
+SongStone x25:OpenTicketSet 3	Song Stone x 25:\nOpen Ticket (5☆ Gold Ingot) Set	0	1	0
+SongStone x31:OpenTicketSet 1	Song Stone x 31:\nOpen Ticket (Tactics Book) Set	0	1	0
+SongStone x49:CABox	Song Stone x 49:\nCommander Assistance Box	1	1	0
+SongStone x61:Enhance Pack	Song Stone x 61:\nSymphogear Enhancement Pack	1	1	0
+SongStonex184:Novice Pack2	Song Stone x 184:\nPremium Novice Support Pack	0	1	0
+SongStonex43:LimitUnlock Pack2	Song Stone x 43:\nLimit Unlock Support Pack (Technique)	1	1	0
+SongStonex43:LimitUnlock Pack3	Song Stone x 43:\nLimit Unlock Support Pack (Dexterity)	1	1	0
+SongStonex43:LimitUnlock Pack4	Song Stone x 43:\nLimit Unlock Support Pack (Power)	1	1	0
+SongStonex43:Novice Pack1	Song Stone x 43:\nNovice Support Pack	0	1	0
+SongStonex500:Premium Pack	Song Stone x 500: Premium Pack	1	0	0
+SongStonex61:LimitUnlock Pack1	Song Stone x 61:\nLimit Unlock Support Pack (Rage)	0	1	0
+Sub{0}にするシンフォギアカードを先に選択してください。	First, select a Symphogear card to make Sub {0}.	0	0	0
+TO0001	There is an active battle.\nWill you restart?\n\n<color=red>*If you do not restart, only AP (or EP for Event Quests) will be consumed. </color>	1	1	0
+TOPへ	To TOP	1	0	1
+WORLD{0}位	{0}	0	0	0
+XDクエスト	XD Quest	0	0	0
+XDクエストでは、完全アプリオリジナルの長編ストーリーがプレイできるのよ。\nアプリでしか見ることができない、もうひとつのシンフォギアを楽しんでね。	"In XD quests, there are many long-form stories that you can only see in the game.\n Have fun playing through all-new Symphogear!"	1	0	0
+XDクエストのストーリーを回想することができます。	You can reminisce about XD Quest stories.	0	0	0
+XDクエストはメインクエストやイベントクエストを踏まえた内容になっているわ。\nまずはそちらをプレイしてみましょうッ！	"XD quests deal with events that happen in the main and event quests.\n Try playing those first!"	0	0	0
+XDクエスト開放後にプレイすることが出来ます。	You can play XD Quests after you have unlocked them.	1	0	0
+XDストーリーにそったクエストをプレイすることができます。	You can play quests that are part of XD Stories.	0	0	0
+XXXの本日分のボーナスが付与されました。	You have received today's bonus of XXX.	1	0	1
+XX日目の目玉報酬 <SIZE=50>あと、</SIZE><COLOR=YELLOW><SIZE=50>YY</SIZE></COLOR>日	</SIZE><COLOR=YELLOW><SIZE=50>YY</SIZE></COLOR> Day(s) Until <SIZE=50>Day XX Special Reward.	1	0	1
+[OK]タップで正常なデータを再取得します。	Tap [OK] to restore data.	0	0	0
+[OK]タップで画面を移動します。	Tap [OK] to move the window.	1	0	0
+[交換アイテム名]×[個数]個で購入しますか？	Purchase with [交換アイテム名]×[個数]?	0	0	1
+iOS 位置情報サービスが無効であった	iOS location information service was disabled.	1	0	0
+iOS 位置情報サービスは有効	iOS location information service is enabled.	1	0	0
+iOS 位置情報サービスは無効(有効にできなかった）	iOS location information service is disabled (could not enable)	1	0	0
+pkリストを設定してください。	Please set a PK List.	0	0	0
+{0:D1}月{1:D1}日	{0:D1}/{1:D1}	0	0	0
+{0}\n上記を購入しますか？	{0}\nPurchase the above?	1	0	0
+{0}\n出撃準備	{0}\nAttack Preparation	1	0	0
+{0}\n専用パーティ編成	{0}\nSpecial Party Build	1	0	0
+{0}\n歌唱石x{1}を受け取りました。\n{2}	{0}\nReceived Song Stones x{1}\n{2}	0	0	0
+{0} x{1} 獲得！	Got {0}×{1}!	0	0	0
+{0} 〜 {1}	{0} ~ {1}	0	0	0
+{0}thにするシンフォギアカードを先に選択してください。	First, select a Symphogear card to make {0}th.	0	0	0
+{0}x1を消費して、\n{1}を30分間開放します。	Use 1 {0} to unlock\nthe {1} for 30 minutes.	0	0	0
+{0}x1を消費して、\n{1}を開放します。\nよろしいですか？	This will consume {0} x1 to unlock {1}. Are you sure?	1	0	0
+{0}x1を消費して、{1}を30分間開放します。	Consume {0} x1 to unlock {1} for 30 minutes	1	0	0
+{0}x1を消費して、このイベントストーリーを開放します。\nよろしいですか？	This will consume {0} x1 to unlock this Event Story. \nAre you sure?	0	0	0
+{0}x{1}を受け取りました。	Received {0}x{1}.	0	0	0
+{0}x{1}を消費してAPを全回復({2})しますか？	Consume {0} x{1}  to fully recover AP({2})?	1	0	0
+{0}x{1}を消費してBPを満タンにしますか？	Consume {0} x{1} to replenish BP?	0	0	0
+{0}x{1}を消費してCPを全回復({2})しますか？	Consume {0} x{1} to fully recover CP ({2})?	1	0	0
+{0}x{1}を消費してEPを全回復({2})しますか？	Consume {0} x{1} to fully recover EP ({2})?	1	0	0
+{0}x{1}を消費してカード所持枠を拡張(+10)しますか？	Consume {0} x{1} to expand your card inventory slots (+10)?	1	0	0
+{0}x{1}を消費してカード所持枠を拡張(+{2})しますか？	Consume {0}x{1} to expand your card inventory slots (+{2})?	1	0	0
+{0}{1}%上昇	{0} {1}% Up	1	0	0
+{0}{1}{1}エラーコード：{2}	{0}{1}{1}Error code: {2}	0	0	0
+{0}×1を消費してAPを全回復({1})しますか？	Consume {0}x1 to fully recover AP({1})?	0	0	0
+{0}×1を消費してCPを全回復({1})しますか？	Consume {0}x1 to fully recover CP ({1})?	0	0	0
+{0}×1を消費してEPを全回復({1})しますか？	Consume {0}x1 to fully recover EP({1})?	0	0	0
+{0}×1を消費してFPを満タンにしますか？	Consume {0}x1 to replenish FP?	0	0	0
+{0}×1を消費して{1}を全回復({2})しますか？	Consume {0}x1 to fully recover {1} ({2})?	0	0	0
+{0}×1を消費して{1}を満タンにしますか？	Consume {0}x1 to replenish {1}?	0	0	0
+{0}×{1}  獲得!	Got {0}×{1}!	0	0	0
+{0}×{1}で{2}個購入しますか？	Purchase {2} with {0}×{1}?	0	0	0
+{0}×{1}を{2}個受け取りました。	Received {0} x {1} of {2}.	0	0	0
+{0}×{1}を消費して\n{2}回ガチャをまわします。\nよろしいですか？	Consume {0} ×{1} to do\nthe {2} Roll Gacha.\nAre you sure?	0	0	0
+{0}×{1}を消費して{2}を全回復({3})しますか？	Consume {0} x{1} to fully recover {2} ({3})?	1	0	0
+{0}×{1}を消費して{2}を満タンにしますか？	Consume {0} x{1} to replenish {2}?	0	0	0
+{0}　{1}\n上記を購入しますか？	{0}{1}\nPurchase the above?	1	0	1
+{0}【{1}】の上限解放達成！！\n強化画面から必殺技Lv.を上げることができるようになりました！	{0} 【{1}】's Limit Unlocked!!\nIts special attack Lv. can be increased from the Enhancement page.	1	0	0
+{0}〜{1}位	Rank: {0} - {1}	1	0	0
+{0}が不足しています。	Not enough {0}.	0	0	0
+{0}が足りないので回復できません。\n{0}を購入しますか？	You don't have enough {0}.\nPurchase {0}?	0	0	0
+{0}が足りないので購入できません。{0}を購入しますか？	You do not have enough {0} to purchase. Would you like to buy some {0}?	1	0	0
+{0}が足りません	Not enough {0}.	1	0	0
+{0}できるクエストがありません。	There are no {0} quests available.	1	0	0
+{0}でアプリのアップデート\nをおこなってください。\n「OK」をタップすると{1}に移動します。	Use {0} to update\nthe app. \nTap on "OK" to {1} transfer there.	0	0	0
+{0}でスペシャルアイテムを購入することができます。未成年の方は必ず親権者の同意をもらってから購入してください。	You can purchase Special Items with {0}.	0	0	0
+{0}で歌唱石を購入することができます。未成年の方は必ず親権者の同意をもらってから購入してください。	You can purchase Song Stones with {0}.	0	0	0
+{0}の必殺技Lv.がアップしました。\n{1}の必殺技Lv.がアップしました。	{0} special attack has leveled up to Lv.\n{1} special attack has leveled up to Lv.	1	0	0
+{0}の所持数上限に達したため{0}x{1}をプレゼントボックスに送りました。	You've reached the inventory limit for {0}, so {0}x{1} will be sent to your Present Box.	1	0	0
+{0}の所持数上限に達したため{1}x{2}をプレゼントボックスに送りました。	You've reached the inventory limit for {0}, so {1}x{2} will be sent to your Present Box.	1	0	0
+{0}の本日分のボーナスが付与されました。	You have received today's bonus {0}.	0	0	0
+{0}へ救援要請を\n出しますか？	Send an aid request\nto {0}?	1	0	0
+{0}まで({0}個増量)	{0} (more) until {0}	1	0	0
+{0}まで({0}個増量)後{0}回	{0} more times ({0} more) until {0}	1	0	0
+{0}まで{0}割引き	{0} discount until {0}	1	0	0
+{0}まで{0}割引き後{0}回	{0} more times {0} until {0} discount	1	0	0
+{0}まで後{0}回	{0} more times until {0}	1	0	0
+{0}まで適用中	Applicable until {0}	1	0	0
+{0}を\nセレクト11回ガチャの\n{1}回目確定枠に設定しますか？	Select {0} as your target after {1} 11 Roll Select Gachas?	1	0	1
+{0}を1個使って{1}を{2}回復します。\nよろしいでしょうか？	Use 1{0} to recover{1}{2}.\nAre you sure?	0	0	0
+{0}を{1}体編成	Equip {1} {0} cards.	1	0	0
+{0}をクリア	Clear {0}	0	0	0
+{0}をクリアすると開放されます。	This will be unlocked by clearing {0}.	1	0	0
+{0}を全回復しました。	{0} has fully recovered.	1	0	0
+{0}を受け取りました。	Received {0}.	0	0	0
+{0}を所持していないので{1}を開放できません。	You cannot unlock {1} because you do not have {0}.	1	0	0
+{0}を満タンにしました。	{0} is now replenished.	1	0	0
+{0}不足	Insufficient {0}	1	0	0
+{0}件のプレゼントは所持上限をオーバーしているため受け取れません。	You cannot claim {0} present(s) because your inventory is full.	0	0	0
+{0}件のプレゼントを受け取りました。	You received {0} present(s).	0	0	0
+{0}位	Rank: {0}	1	0	0
+{0}位～{1}位	Rank: {0} - {1}	1	0	0
+{0}分	{0} Minute(s)	1	0	0
+{0}分前	{0} minute(s)	1	0	0
+{0}回	{0} time(s)	1	0	0
+{0}回ガチャをまわします。\nよろしいですか？	Do the {0} Roll Gacha.\nAre you sure?	0	0	0
+{0}回目	No. {0}	1	0	1
+{0}属性を{1}体編成	Equip {1} {0}-type cards.	1	0	0
+{0}日	{0} Day(s)	1	0	0
+{0}日{1}時間	{0} Day(s), {1} Hour(s)	1	0	0
+{0}日以上前	Over {0} day(s)	1	0	0
+{0}日目の目玉報酬 <SIZE={2}>あと<COLOR=YELLOW>{1}</COLOR></SIZE>日	<COLOR=YELLOW><SIZE={2}>{1}</SIZE></COLOR> days until Day {0} Special Reward.	1	0	0
+{0}日目の目玉報酬あと{1}日	{1} day(s) until the special reward on Day {0}.	1	0	0
+{0}時間	{0} Hour(s)	1	0	0
+{0}時間前	Over {0} hour(s)	1	0	0
+{0}月{1}日	{0}/{1}	0	0	0
+{0}状態の為スキルが使えません	{0} Status effects are preventing skill use.	1	0	0
+{0}獲得!!	{0} Received!	1	0	1
+{0}秒	{0} Second(s)	1	0	0
+{Object}を1個使って{Object}を{回復量}回復します。\nよろしいでしょうか？	Using 1{Object} to recover{Object}{Recovery Amount}.\nAre you sure?	1	0	1
+© Project シンフォギア © Project シンフォギアＧ\n© Project シンフォギアＧＸ © Project シンフォギアAXZ © Project シンフォギアＸＶ\n© bushiroad All Rights Reserved.　© KINGPAWN, Inc.	© Project Symphogear © Project Symphogear G\n© Project Symphogear GX © Project Symphogear AXZ © Project Symphogear XV\n© bushiroad All Rights Reserved.　© KINGPAWN, Inc.	1	0	1
+© Project シンフォギア © Project シンフォギアＧ © Project シンフォギアＧＸ\n © Project シンフォギアAXZ © Project シンフォギアＸＶ\n© bushiroad All Rights Reserved. © KINGPAWN, Inc.	© Project Symphogear © Project Symphogear G © Project Symphogear GX\n © Project Symphogear AXZ © Project Symphogear XV\n© bushiroad All Rights Reserved. © KINGPAWN, Inc.	1	0	1
+© Project シンフォギア　© Project シンフォギアG　© Project シンフォギアGX\n© Project シンフォギアAXZ\n© Project シンフォギアXV\n© bushiroad All Rights Reserved.　© Pokelabo, Inc.	©Project SYMPHOGEAR ©Project SYMPHOGEAR G\n©Project SYMPHOGEAR GX ©Project SYMPHOGEAR AXZ ©Project SYMPHOGEAR XV\n©bushiroad All Rights Reserved. ©Pokelabo, Inc.	1	0	0
+×{0:#,0}	× {0:#,0}	1	0	0
+※+値は上限値以上は加算されません。	*Cards cannot have their stats increased beyond the maximum.	1	0	0
+※1回で最大10個まで購入できます。	*Up to 10 may be purchased at once.	1	0	0
+※[メニュー]→[オプション]から変更することもできます。	*It can also be changed from [Menu] to [Option].	0	0	1
+※まとめて受け取れる件数は\n最大{0}件です。	*The maximum number you can\nclaim at once is {0}.	1	0	0
+※カードLv.はこれ以上あがりません。	*This card is already at the maximum level.	1	0	1
+※カードLv.はこれ以上あがりません。\n※+値は上限値以上は加算されません。	*This card is already at the maximum level.\n*Cards cannot have their stats increased beyond the maximum.	1	0	0
+※カード所持数オーバー分のカードは、プレゼントボックスにおくられます。	*Cards that exceed the inventory limit will be sent to your Present Box.	1	0	1
+※バトルが終わるまで報酬が受け取れません。	*You cannot claim rewards until the battle is finished.	1	0	1
+※フレンド枠のボーナスカードで加算されるドロップボーナスは、\nシンフォギアカードとメモリアカードの合計で70が上限になります。	*With the Friend Slot Bonus Card's Drop Bonus,\nthe Symphogear and Memoria Card Limit is 70 in total.	0	0	1
+※プレゼントが含まれる場合、自動的に付与されます。	*Any presents that are included will be given to you automatically.	1	0	0
+※上限解放後、最大まで強化したステータスを表示しています。獲得されるカードは上限解放前のものとなります。	Stats shown are maxed out post-limit break. All cards received will be pre-limit unlock.	0	0	0
+※合計選択数が{0}を超えた場合、入手順が古いものから売却されます。	※If the total selected exceeds {0}, items will be sold starting with the oldest.	1	0	0
+※同じプレイヤーアイコンを2個以上獲得すると、自動で{0}に変換され\nプレゼントボックスに送られます。	*When you obtain the same player icon more than twice, it will automatically be converted to {0}and\nsent to your Present Box.	1	0	0
+※同じプレイヤーアイコンを2個以上獲得すると、自動でゴールドに変換され\n直接付与されます。	*When you obtain the same player icon more than once, it will automatically be converted to gold and\ndistributed to you directly.	1	0	1
+※強化に失敗しても、ゴールドと戦術書は消費します。	*Even if the enhancement fails, gold and a Tactics Book will be consumed.	1	0	1
+※強化に失敗しても、ゴールドは消費します。	*Even if the enhancement fails, gold will still be consumed.	1	0	1
+※必読※	IMPORTANT	1	0	0
+※最大10文字まで入力できます。\n※プレイヤー名は後で編集することができます。	*Names can be up to 10 characters long.\n*Player names can be changed later.	0	0	1
+※最大までスペシャルアビリティを強化したステータスを表示しています。	*Shows the stats with the Special Ability fully enhanced.	0	0	1
+※歌唱石はすでに付与済みです。	*Song Stones have already been distributed.	1	0	1
+※結果一覧から報酬を受け取ってください。	*Claim rewards from the results list.	0	0	1
+※表示内容は必殺技レベル最大時のものです。	Special attacks shown are at max level.	0	0	1
+※誕生日は1度設定すると変更できません。	*You cannot change your birthday once it has been set.	1	0	1
+※返金は、未消費有償歌唱石を所持されているお客様が対象です。\n※返金申請フォーム設置期間は、2020年10月31日 13:59までです。	Note: Refunds are only for unused paid Song Stones.\nNote: Refunds can be requested until October 31st, 2020 at 13:59 (JST)\n (October 30th, 2020 at 20:59 (PT)).	1	1	0
+※開放されたストーリーは、\nメニュー⇒回想⇒クエスト回想⇒イベントクエストの方に追加されます。	※The story you unlocked can be found in\nMenu⇒Memories⇒Quest Memories⇒Event Quests.	0	0	0
+※限界突破MAX、レベル最大時のステータスを表示しています。獲得されるカードはLv.1のものとなります。	Stats shown are at max limit break. All cards received will start at Lv. 1.	0	0	0
+※陣形効果はシンフォギアカードが5枚編成されている場合のみ適用されます	*Formation effects will only be applied in party with 5 or more Symphogear Cards.	1	0	1
+■お問い合わせに関する注意点\n・お問い合わせには可能な限り早く回答いたしますが、内容や状況によってはお時間をいただきます。\n・ドメイン指定など行っている場合、弊社からのメール(@pokelabo.co.jp)が受信できるよう設定を行ってください。 \n・メール送信後システムより自動返信が行われますので、自動返信メールが確認できない場合各種設定をご確認ください。 \n・お問い合わせへの回答はメールのみとなっております。また、大規模な障害などが発生した場合、アプリ内でのお知らせをもって回答とさせていただく場合がございます。\n・「データ復旧申請」フォームはメンテナンスにより一時的にご利用いただけない状況が発生する場合がございます。その際は恐れ入りますが、お時間を置いていただいてから再度アクセスをお願いいたします。	Please note the following before contacting support:\nAll questions and concerns will be handled as quickly as possible, but depending on the situation, more time may be necessary.\nIf you filter e-mail based on domain, please be sure that you are able to receive e-mail from us (@pokelabo.co.jp). Our system will automatically reply to you after receiving your message, so if you do not receive the automatic reply, please check all relevant settings before trying again.\nWe only respond to individual customer service requests through e-mail. If there is a large-scale problem, users may be notified about our handling of the situation through messages within the app.\nThe Data Restoration Application Form may be unavailable temporarily for maintenance at certain times. We apologize for the inconvenience, but we ask that you please wait until maintenance has finished before attempting to access it again.	1	0	0
+★3以上のカードが含まれています。	Cards 3★ and higher are included. 	1	0	0
+★{0}以上のカードが含まれています。	Cards at {0}★ and above are included.	1	0	0
+「EXカード」の編成がされていません。\nこのまま出撃してよろしいでしょうか？	There are no EX Cards in your party.\nAre you sure you want to attack?	1	0	1
+「EXカード」の編成確認	Confirm EX Card	0	0	0
+「Lv.制限」の対象外のカードが含まれています。	Cards outside the Lv. Limit are included in the selection.	1	0	0
+「OK」タップでアプリを再起動し、	Tap "OK" to restart the app.	0	0	0
+「OK」タップでアプリを再起動します。	Tap "OK" to restart the app.	0	0	0
+「[OSにおうじたストア名]でアプリのアップデートをおこなってください。\n「OK」をタップすると[OSにおうじたストア名]に移動します。	Use [OSにおうじたストア名] to update the app.\nTap "OK" to transfer to[OSにおうじたストア名].	0	0	1
+「{0}」は開催されていません。	There is no "{0}" right now.	0	0	0
+「{0}」をクリアすることで開放されます。	This will be unlocked by clearing "{0}."	1	0	0
+「お気に入り」に設定しました。	Added to Favorites.	0	0	0
+「お気に入り」の設定を解除しました。	Removed from Favorites.	0	0	0
+「お気に入り自動設定」の「素材カードをふくむ」の設定を解除しました。	Include materials has been removed from Auto Favorite settings.	0	0	0
+「お気に入り自動設定」の「素材カードをふくむ」を設定しました。	Auto Favorite setting has been set to include materials.	0	0	0
+「ギャラルホルン編」はいくつかのイベントストーリーを踏まえた内容となっていますので、気を付けてくださいね。	"Gjallarhorn contains spoilers for other event stories, so play at your own risk."	0	0	0
+「クールタイム」が終了すると「必殺技」が発動可能になります。	Once the cooldown timer has finished, a special attack can be activated.	1	0	0
+「サブメンバー」の編成がされていません。\nこのまま出撃してよろしいでしょうか？	There are no Sub Members in your party.\nAre you sure you want to attack?	1	0	1
+「サブメンバー」の編成確認	Confirm Sub Members	0	0	0
+「データ引き継ぎ画面」にて、下記「機種変更コード」と以下で設定いただいた「パスワード」を入力することでデータを引き継ぐことができます。\n「パスワード(半角英数字、8〜32文字)」入力後、「OK」をタップしてください。	On the Data Transfer screen, you can transfer your data by entering the transfer code along with the password you set below.\nEnter a password that is 8-32 alphanumeric characters in length, and tap "OK".	0	0	1
+「パスワード」が登録されていません。	You do not have a password registered.	1	0	0
+「上限解放」の機能は今はまだロックされていますが、シンフォギアカードを「限界突破」すると開放されますよ。	Limit unlocking is still unavailable, but will be unlocked after limit breaking a Symphogear card.	0	0	0
+「上限解放」をするとレアリティが上がって、シンフォギアカードがとっても強くなるんですッ！	By limit unlocking a card, you raise its rarity, making it even more powerful!	0	0	0
+「必殺技」にもクールタイムがあり自動でカウントダウンされます。	Special attacks also have cooldown timers that count down automatically.	1	0	0
+「楽曲」を切り替えると、選択されたシンフォギアカードのATKが上昇します。	Changing tracks improves the Attack (ATK) of the selected Symphogear card.	1	0	0
+「機種変更コード」と「パスワード」が一致しません。	Transfer Code and password do not match.	0	0	0
+「機種変更コード」と「パスワード」の検証失敗が規定回数に達しました。	You have reached the maximum number of attempts for Transfer Code and password verification.	1	0	0
+「機種変更コード」と「パスワード」を入力し、下記の【注意事項】をご確認のうえ、\n「データ引き継ぎ」をタップしてください。	Please enter your transfer code and password, and read the notice below before continuing.	1	0	1
+「通常攻撃」はキャラクターのSPD（スピード）に応じて自動でおこないます。	Normal attacks will occur automatically based on a characters Speed (SPD).	1	0	0
+『戦姫絶唱シンフォギアXD UNLIMITED』は\n2020年7月31日をもちましてサービスを終了致しました。\n\n返金をご希望のお客様は、[返金について]をご確認の上[お問い合わせ]から[歌唱石払い戻し]を選択いただきお問い合わせをお願いいたします。	Service for Symphogear XD UNLIMITED was discontinued on July 31st, 2020.\n\nCustomers who would like a refund, please check Regarding Refunds,\nand select Song Stone Refund from the contact page.	0	0	0
+『戦姫絶唱シンフォギアXD UNLIMITED』はただいまメンテナンス中です。	Symphogear XD UNLIMITED is currently under maintenance.	0	0	1
+【16歳以上〜20歳未満】で登録済みです。	You have registered as "16 to 20."	0	0	0
+【16歳未満】で登録済みです。	You have registered as "Under 16."	1	0	0
+【20歳以上】で登録済みです。	You have registered as "Over 20."	1	0	0
+【{0}】で登録済みです。	【{0}】 is already registered.	1	0	0
+【{0}】のLv達成!!\nNo.{0}のプレイヤーアイコンが付与されました！	You've reached Lv 【{0}】!! You now have access to the\nNo.{0} player icon!	1	0	0
+【あなたのID】	Your ID	0	0	0
+【以下の条件を満たす{0}【{1}】を編成】	Equip a {0} {1} card that meets the following.	1	0	0
+【司令のお助けボックス】(購入時49個+1日1回5個=最大194個)\n購入時に49個の歌唱石（有償）を受け取り、次の日から29日間ログインボーナスとして5個の歌唱石（無償）を受け取ることができるアイテムです。\n\n下記の注意事項をご確認のうえ、よろしければ[OK]をタップして「購入確認」へ進んでください。	(Commander’s Support Box) (49 at time of purchase + 5 more per day = 194 max) At the time of purchase, you will receive 49 Song Stones (Paid) and starting the next day, for the next 29 days, you will receive 5 Song Stones daily (Free) as a daily login bonus.\n\nPlease read the following before continuing.	1	0	1
+【期間】{0} 〜 {1}	Period: {0} - {1}	0	0	0
+【注意事項】\n※すでにこの端末でゲームをプレイしている場合、ゲームデータが上書きされます。\n※OSを移行した場合、「有償の歌唱石」は「無償の歌唱石」として扱われます。	Warning:\n *If the game has already been played on this device, that game data will be overwritten.\n *If the OS on the device has been changed, Paid Song Stones will be treated as Free Song Stones.	1	0	0
+ああ、そうそう、パーティ変更をした際は、\n必ず【保存】をタップしてね。	"Oh I almost forgot. Be sure to save your party\n after you edit it."	1	0	0
+あと	Limit: 	1	0	0
+あと {0}	Limit: {0}	1	0	0
+あとX日XX時間	X Day(s), XX Hour(s) Remaining	1	0	0
+あとmm:ss	mm:ss Remaining	1	0	1
+あとxx時間	xx hours remaining.	1	0	0
+あと{0}	Limit: {0}	1	0	0
+あと{0}で、\n{1}を消費せずに開放されますが、\nよろしいですか？	This will unlock in {0}\nwithout spending {1}.\nAre you sure?	0	0	0
+あと{0}分	{0} Minute(s) Remaining	1	0	0
+あと{0}回プレイ可能	Remaining plays: {0}	1	0	0
+あと{0}日	{0} Day(s) Remaining	1	0	1
+あと{0}日{1}時間	{0} Day(s), {1} Hour(s) Remaining	1	0	0
+あと{0}時間	{0} Hour(s) Remaining	1	0	0
+あと{0}秒	{0} Second(s) Remaining	1	0	0
+あと{2}で、{3}を消費せずに開放されますが、よろしいですか？	This will unlock in {2} without spending {3}. Are you sure?	1	0	0
+あなたがフォローされているプレイヤーの一覧です。フォローと、フォロワーの解除ができます。	This is a list of the players following you. Players can be removed from both the Following and Follower lists.	1	0	0
+あなたがフォローしているプレイヤーの一覧です。フォローの解除ができます。	This is a list of the players you are following. Players can be removed as well.	1	0	0
+あなたのID	Your ID	0	0	1
+あなたのフォロー人数がいっぱいのため、フォローできません。	You are already following the maximum number of people.	1	0	0
+あなたをフォローしているプレイヤーがいません。	No players are following you.	0	0	1
+いいえ	No	0	0	1
+おさらいすると、\n挑戦したいクエストを選んだらパーティ編成ね。	"To reiterate, you can build your party after selecting a quest."	1	0	0
+おめでとうございます。XDクエストが開放されました。	"Congratulations. You've unlocked XD quests."	0	0	0
+お使いの端末のタイムゾーンに変更があったため、ゲームデータの再取得を行います。	The device's timezone has changed,\nso game data will be refreshed.	0	1	0
+お問い\n合わせ	Contact	1	0	1
+お問い合わせ	Contact	0	0	1
+お問い合わせメール	Contact E-mail	0	0	0
+お気に入り	Favorite	0	0	1
+お気に入りの装者をたくさんバトルにつれていくと良いかもね。	"But I'll let you know when they're released."	0	0	0
+お気に入りカードがふくまれています。\nお気に入りカードは売却することができません。	Your selection includes cards from your Favorites.\nCards in your Favorites cannot be sold.	1	0	0
+お気に入りカードがふくまれています。\nお気に入りカードは素材にすることができません。	Your selection includes cards from your Favorites.\nCards in your Favorites cannot be used as materials.	1	0	0
+お気に入りカードがふくまれています。お気に入りカードは素材にすることができません。	Your selection includes cards from your Favorites. Cards in your Favorites cannot be used as materials.	1	0	0
+お気に入り自動設定	Auto-add Favorites Settings	1	0	1
+お知らせ	Notices	0	0	1
+お知らせ詳細	Notice Details	1	0	0
+お知らせ詳細エラー	Notifications Error	1	0	0
+が不足しています。	 is insufficient	0	0	0
+ここがメインクエスト一覧よ。次にアニメ1期の追体験ができる\n【戦姫絶唱シンフォギア】を選んでみてくれるかしら。	"This is the main quest list. Try selecting Symphogear,\n so you can relive the anime."	0	0	0
+ここでは、シンフォギアカード・メモリアカードの育成ができます。	You can strengthen your Symphogear and Memoria cards from here.	1	0	0
+ここまでクエストをクリアしたあなたに朗報よ。	"Here's a little present for your hard work up until now."	1	0	0
+このアイテムは\nこれ以上所持できません。	You cannot hold any\nmore of this item.	0	0	0
+このアイテムはこれ以上購入することができません。	You cannot purchase any more of this item.	0	0	0
+このアイテムを購入すると今月の課金額が\n¥{0:#,0}を超えます。\nこのまま購入を続けますか？	Purchasing this item will surpass your monthly purchase limit\nof ${0:#,0}.\nPurchase anyway?	1	0	0
+このアイテムを購入すると今月の課金額が\n¥{0}を超えます。\nこのまま購入を続けますか？	Purchasing this item will raise your monthly expenditure to over\n¥{0}. Purchase anyway?	1	0	1
+このイベントストーリーを開放します。\nよろしいですか？	Unlock this event story?\nAre you sure?	0	0	0
+このイベントバトルは、よりシナリオを楽しんでもらうため、\n特別な編成で挑むバトルになります。\n{0}を{1}消費してバトルを開始します。	This Event Battle uses a special formation\nto enhance the story.\nSpend {1} {0} to begin the battle.	0	0	0
+このイベントバトルは、よりシナリオを楽しんでもらうため、特別な編成で挑むバトルになります。	This event battle uses a special build to enhance the story.	0	0	0
+このガチャの提供期間は終了しました。	This Gacha offer period has ended.	0	0	0
+このクエスト(回想)に移動しますか？	Move to this quest (Memories)?	0	0	0
+このクエストに移動しますか？	Move to this quest?	0	0	0
+このクエストはあと<COLOR=YELLOW>{0}</COLOR>回挑戦できます	You can still attempt <COLOR=YELLOW>{0}</COLOR> time(s) for this quest.	1	0	0
+このクエストは終了しました	This quest is no longer available.	1	0	1
+このゲームは音声が再生されます。音量にご注意下さい。	This game plays sound. Please mind the volume.	0	0	1
+このシーンにおいてのバトル難易度の目安にするといいわよ。	"You can use it to judge how hard the battle will be."	0	0	0
+このテキスト	This text	0	0	1
+このパーティは保存済みです。	This party has been saved.	0	0	0
+このパーティをすべてリセットしますか？	Reset this party completely?	0	0	0
+このパーティをすべてリセットしますか？\n支援デッキもリセットされます。	Reset this party completely?\nThis will also reset your Support Deck.	1	0	0
+このページはオフラインでは表示できません。	This page is not available offline.	0	0	0
+このボイスが再生されると開放されます。	This voice will be unlocked after it is played.	1	0	0
+この回想はまだ見ることができません。	You cannot view this memory yet.	0	0	0
+この楽曲を装備中です。	This track is already equipped.	1	0	0
+この陣形は今後のアップデートで解放されます。	This formation will be unlocked in future updates.	1	0	0
+これで、私からの説明はすべて終了よ。	"This wraps up everything I had to say."	1	0	0
+これ以上このカードは強化できません。	You cannot enhance this card any further.	1	0	0
+これ以上このカードを強化できません。	You cannot enhance this card any further.	1	0	0
+これ以上カード所持枠を拡張できません。	You cannot expand your card inventory any further.	1	0	0
+これ以上ゴールドは増えません。\n※獲得したゴールドは「プレゼントボックス」に送られます。	You cannot hold any more gold.\nAcquired gold will be sent to your Present Box.	0	0	0
+これ以上ノーマルメダルは増えません。\n※獲得したノーマルメダルは「プレゼントボックス」に送られます。	You cannot hold any more Normal Medals.\nAcquired Normal Medals will be sent to your Present Box.	0	0	0
+これ以上強化できません。	You cannot enhance any more.	1	0	0
+これ以上挑戦できません。カオスビーストへの挑戦は1日{0}回までです。	You cannot make any more attempts. You can only challenege a Chaos Beast {0} times per day.	1	0	0
+これ以上購入することはできません。	You cannot purchase any more.	0	0	0
+ご利用の端末自体の通知設定をOFFにしている場合、すべての通知は行われません。	If global notification settings on your device are turned OFF, then no notifications will be displayed.	1	0	1
+ご協力ありがとうございました。	Thank you for your cooperation.	1	0	0
+ご意見をお聞かせください。	Please let us know what you think.	1	0	1
+ご意見をご記入ください。	Please leave us some feedback.	1	0	0
+さぁ、ロックされていたクエストを開放するわよ。	"Here, let me unlock that quest for you."	0	0	0
+さっそく、XDクエストの内容を見てみましょう。	"Let's check out some XD quests."	0	0	0
+さらに、メインクエストを進めると、メインクエスト以外のクエストなど、いろいろな機能が開放されていくのよ。	"Also, as you work your way through the Main Quests, you'll unlock plenty of stuff besides the main quests."	1	0	0
+しょうごうしょうごうしょうごう	Shogo Shogo Shogo	0	0	1
+すでに同じクエストに挑戦中です。挑戦中タブからバトルを開始できます。	You are already undertaking this quest. You can begin battle from the 'Currently Challenging' tab.	1	0	0
+すべてのお知らせをまとめて既読にしますか？	Do you want to mark all notifications as read?	1	0	0
+すべて受け取り済みです。	All rewards have been claimed.	1	0	1
+すべて表示	Show All	0	0	0
+ぜひお気に入りのカードを育成してくださいね。	Try powering up your favorite cards.	0	0	0
+そうそう、ユーザーレベルがLv.50になるまでは、メインクエストで獲得できる経験値がとっても多くなっているの。	"By the way, until you hit Player Level 50, the experience you get from main quests will be increased!"	0	0	0
+そうそう、良い感じよ～。	"Very good!"	0	0	0
+そして、「限界突破」がMAXになったシンフォギアカードは、「上限解放」ができるようになります。	Symphogear cards that have max limit break levels can then be limit unlocked.	0	0	0
+その他	Other	0	0	1
+その他を購入	Purchase Other	1	0	1
+その他機能の一覧です。	This is a list of of other features.	1	0	0
+それじゃ、選んでみて。	"Try choosing a friend."	1	0	0
+それじゃー、次はいよいよ出撃よッ！	"Looks like it's time to move out!"	1	0	0
+それじゃーまずは、アニメの追体験が出来る\n【メインクエスト】からプレイしてみましょッ！	"Let's start off with something related to the anime,\n main quests!"	1	0	0
+それでは、アプリオリジナルの長編ストーリーを楽しんでくださいッ！	"Have fun playing through the app-original long-form stories!"	0	0	0
+だから、まずはメインクエストをどんどん進めることをオススメするわッ！	"So I recommend starting by working your way through the main quests."	1	0	0
+だ・け・ど、XDクエストだけは開放されるのがもうちょっと先なの。	"Hoooweeeeveeer... You'll have to wait a little bit longer to unlock XD quests."	1	0	0
+ついでに、はじめにプレイするのにオススメなイベントをいくつか紹介するわ。	"How about I show you some of my favorite event quests while I'm at it."	1	0	0
+ついでに、オススメのイベントをいくつか紹介するわ。\nその他にも、たくさんのイベントを予定しているから、楽しみにしておいてね。	How about I tell you about a few of my favorite events?\nThere are plenty more planned so keep an eye out.	0	0	0
+つかい過ぎ確認	Overuse Warning	1	0	1
+つかい過ぎ確認を設定しました。	Overuse warning setting has been enabled.	1	0	0
+つかい過ぎ確認を設定解除しました。	Overuse warning setting has been disabled.	1	0	0
+では実際に必殺技を使用してノイズを倒してみましょう。	Now, try using some special attacks in a real battle to defeat the Noise.	1	0	0
+と、細かい説明は後回しにして、次に行ってみましょう。\nそれじゃ、シーンを選んでみてちょうだい。	"We can get into the nitty-gritty later.\n How about you select a scene for me?"	0	0	0
+どんなストーリーが追加されるか楽しみね。	"I wonder what sort of stories will be added!"	1	0	0
+はい	Yes	0	0	1
+はい、これでパーティ編成完了よ。	"All right, I think you know how to setup your party."	1	0	0
+はい、そしてここがシーン一覧ね。\nここで選んだシーンを実際にプレイすることになるのよん。	"Okay, this is the scene list.\n You can play through a scene by simply selecting it on this screen."	1	0	0
+はい、それじゃーこれから、アプリについての簡単な説明をするから、\nちゃ～んと聞いておくようにね。	"Okay, I'm going to explain a few things about the app,\n so you'd better listen closely."	0	0	0
+はい、次はフレンド選択ね。	"Okay, now to select a friend."	1	0	0
+はい、良く出来ました～。\nこれでメモリアカードがセットされたわね。	"Nicely done!\n Now you have a Memoria card equipped."	1	0	0
+はずす	Remove	1	0	1
+は～い、お疲れさま～。\nクエストの流れは大体わかったかしらん？	"Nice work!\n You got that all, right?"	0	0	0
+まず【推奨Lv.】は、このシーンに挑むために\n推奨されるパーティの平均Lv.を指すの。	"Rec. Lv is the recommended average level\n that your party members should be before you try this scene."	1	0	0
+まずは、「強化」をしてカードのレベルをあげましょう。	Why don't you try enhancing one of your cards?	0	0	0
+まずは【クエスト】の説明ね。\n画面の【クエスト】ボタンをタップしてもらえるかしら？	"Let's start with the quests.\n Can you tap the Quest button for me?"	0	0	0
+まで	 until	1	0	0
+まとめて\n受け取る	Claim\nAll	0	0	1
+まとめて既読	Mark All as Read	1	0	1
+みなさまからレビューいただけますと\n私達のフォニックゲインは高まりますッ！\n\nみなさまに愛され続けるゲーム作りを全力で\n続けていきますので、今後とも応援のほど\nよろしくお願いいたしますッ！	Reviews make our phonic gain go up!\n\nWe want to keep making the best games we can, so we would greatly appreciate any support you can give us!	1	0	1
+みんな	Everyone	1	0	0
+みんなへ救援要請	Request aid from everyone	1	0	1
+もうちょっと詳しく説明するわね。サイドクエストを押してみて。	"Allow me to explain a bit more in-depth. Select Side Quests."	1	0	0
+もどる	Back	0	0	1
+よくあるご質問の一覧です。	This is the FAQ list.	0	0	0
+よろしいですか？	Are you sure?	0	0	0
+を保存しました。	Saved	0	0	0
+を受け取りました。	 received.	0	0	0
+を解除しました。	 turned off.	0	0	0
+を購入しました。	Purchased	0	0	0
+を開放しました。	 unlocked.	0	0	0
+アイテム	Items	0	0	1
+アイテムの購入、各種回復、所持カード枠の拡張が行えます。	You can purchase items, recover energy points, and expand your card inventory.	1	0	0
+アイテムを所持していません。	You don't have this item.	0	0	0
+アイテムパックを購入	Purchase Item Pack	1	0	1
+アイテム交換	Item Exchange	1	0	1
+アダム・ヴァイスハウプト	Adam Weishaupt	0	0	0
+アップデート\nその他	Updates\nOther	0	0	1
+アップデート/その他	Updates/Other	0	0	0
+アドベント\nバトル	Advent\nBattle	0	0	1
+アドベントバトル	Advent Battle	0	0	0
+アドベントバトル\n回想	Advent Battle\nMemories	0	0	1
+アドベントバトルが開放されました。	Advent Battles Unlocked	0	0	0
+アドベントバトルにおける必殺技演出を、初回から全てスキップします。\n※特定の機種においては設定の有無に関わらず、演出がスキップされます	Skips every Special Attack animation in Advent Battle.\nAlways skipped on some devices.	0	0	1
+アドベントバトル全必殺技演出スキップ設定	Advent Battle Special Attack Skip Setting	1	0	1
+アドベントバトル開放後にプレイすることが出来ます。	You can play Advent Battle after you have unlocked it.	1	0	0
+アナザー	B-Sides	0	0	1
+アプリが再起動しますがキャッシュを\n削除してよろしいですか？	The app will restart. Do you want to\nproceed with deleting the cache?	1	0	0
+アプリを終了しますか？	Do you want to close the app?	1	0	1
+アプリケーションエラー	Application error.	0	0	0
+アプリケーションエラーが発生しました。\n\nタイトル画面に戻ります。	An unexpected error has occurred.\n\nReturning to title screen.	0	0	0
+アプリ内のキャッシュを削除します。\nアカウントのデータは消えません。\n\nアプリが再起動しますがキャッシュを\n削除してよろしいですか？	Clearing cache.\nAccount data will not be deleted.\n\nDo you want to reset the application\nand delete the cache?	1	0	0
+アプリ内のキャッシュを削除します。\nアカウントのデータは消えません。\n\nアプリが再起動しますがキャッシュを\n削除してよろしいですか？\n	This clears the app's cache.\nYour account data is not deleted.\n\nThe app will restart.\nClear the cache now?\n	0	0	0
+アプリ内のキャッシュを削除します。\nアカウントのデータは消えません。\n\nアプリが再起動しますがキャッシュを\n削除してよろしいですか？\n\n※プレイ中のバトルがある場合、\nそのバトルデータは削除されます。	Clearing cache.\nAccount data will not be deleted.\n\nDo you want to reset the application\nand delete the cache?\n※Any data for battles currently in progress\nwill be lost.	1	0	0
+アプリ内のデータを削除し、再度取得します。\nアカウント情報は削除されません。	Clearing app cache data.\nAccount information will not be deleted.	0	0	1
+アメリカ	United States	1	0	0
+アリーナ	Arena	0	0	1
+アリーナP	Arena P	0	0	1
+アリーナP上位	Arena P Rank	1	0	0
+アリーナの必殺技発動は全てオートで進行されます。	All special attacks will be performed automatically during arena battles.	1	0	0
+アリーナデータ	Arena Data	0	0	1
+アリーナメダルでアイテムを購入することができます。	You can purchase items using Arena Medals.	0	0	0
+アリーナメダルで購入	Purchase with Arena Medals	1	0	0
+アンリミブログ	Unlimited Blog	1	0	0
+イベント\nキャンペーン	Events\nCampaigns	0	0	1
+イベント\nクエスト	Event\nQuest	0	0	1
+イベント\nストーリー	Event\nStory	0	0	1
+イベント\n詳細	Event Details	1	0	0
+イベント/キャンペーン	Events/Campaigns	0	0	0
+イベント、ガチャ、キャンペーンなどの\n告知情報をお知らせします。	You will be notified about\nEvents, Gachas, Campaigns, and more.	1	0	1
+イベントを遊ぶ時に消費するEPを回復するアイテム、「EP回復アイテム」をプレゼントボックスに入れておくわね。	I'll put a little something in your Present Box to help recover your EP when you're playing event quests.	1	0	0
+イベントアイテムで購入	Purchase with Event Items	1	0	0
+イベントアイテム選択	Select Event Items	0	0	0
+イベントイラスト	Event Illustrations	1	0	1
+イベントイラストはまだ見ることができません。	Event illustrations can't be viewed yet.	0	0	0
+イベントイラストをみることができます。	View event illustrations here.	0	0	0
+イベントクエスト	Event Quest	0	0	0
+イベントクエスト\nムービー	Event Quest\nMovies	0	0	1
+イベントクエストでは期間ごとにストーリーやバトルステージが登場するから、見逃さないでね。	"Event quests are only available for a short time, so be sure to not miss them."	0	0	0
+イベントクエストのストーリーを回想することができます。	You can reminisce about Event Quest stories.	0	0	0
+イベントクエストムービー	Event Quest Movies	0	0	0
+イベントクエストムービーをみることができます。	You can watch Event Quest movies.	0	0	0
+イベントストーリー	Event Story	0	0	0
+イベントバトル	Event Battle	0	0	0
+イベント報酬P	Event Reward P	1	0	1
+イベント情報通知	Event Information Notification	1	0	1
+イベント情報通知を設定しました。	Event information notification has been enabled.	1	0	0
+イベント情報通知を設定解除しました。	Event information notification has been disabled.	1	0	0
+イベント詳細	Event Details	1	0	1
+ウィークリー	Weekly	0	0	1
+ウインドウの透明度	Window Transparency	1	0	1
+ウェル博士	Dr. Ver	0	0	0
+エネミー	Enemy	0	0	1
+エネミーはいません。	There is no enemy.	0	0	0
+エネミー詳細	Details	0	0	0
+エラー	Error	0	0	0
+エラーが発生しました	An error occurred	0	0	1
+エラーが発生しました。	An error has occurred.	1	0	0
+エラーコード:	Error code:	0	0	0
+エラーコード：{0}	Error code: {0}	0	0	0
+オブジェクトがありません。	Object missing.	0	0	0
+オプション	Options	0	0	1
+オーストラリア	Australia	0	0	0
+オート	Auto	0	0	1
+オープニング\nムービー	Opening\nMovies	0	0	1
+オープニングムービー	Opening Movies	0	0	0
+オープニングムービー1	Opening Movie 1	0	0	1
+オープニングムービー2	Opening Movie 2	0	0	1
+カテゴリー	Category	0	0	1
+カナダ	Canada	1	0	0
+カリオストロ	Cagliostro	0	0	0
+カード	Card	0	0	1
+カードLv.はこれ以上あがりません。	This card is already at the maximum level.	1	0	0
+カードLv.制限	Card Lv. Limit	1	0	1
+カード「【{0}】」の極Lv.{0}到達で開放されます。	「【{0}】」Card will unlock once Ult. Lv.{0} is reached.	1	0	0
+カードが選択されていません。	No cards selected.	0	0	0
+カードを移動しました。	Card moved.	0	0	0
+カードを選んだ状態で【決定ボタン】を押せばパーティにセットされるわ。	"Once you've selected the card, tap the OK button, and it'll be equipped to your party."	1	0	0
+カード一覧	Card List	0	0	0
+カード以外	All But Cards	1	0	1
+カード売却	Sell Cards	1	0	0
+カード売却確認	Confirm Card Sale	1	0	0
+カード強化	Enhance	0	0	0
+カード強化、カード覚醒、カード限界突破、カード上限解放、楽曲強化の際に必要なものです。	This will be needed for Card Enhancement, Card Awakening, Card Limit Break, Limit Unlock, and Enhance Track.	1	0	0
+カード強化に必要なゴールドが不足しています。	You lack the necessary gold to enhance this card.	1	0	0
+カード強化確認	Confirm Card Enhancement	1	0	0
+カード所持枠	Card Inventory	1	0	0
+カード所持枠を拡張(+10)するアイテムです。	This item expands your card inventory slots (+10).	1	0	0
+カード所持枠を拡張しました。	Card Inventory has been expanded.	1	0	0
+カード所持枠拡張	Expand Card Inventory	1	0	0
+カード未選択	No Card Selected	1	0	0
+カード枠\n拡張	Card Slot\nExpansion	1	0	1
+カード覚醒	Card Awakening	1	0	0
+カード覚醒確認	Confirm Card Awakening	1	0	0
+カード詳細	Details	0	0	1
+カード選択	Select Card	1	0	0
+カード限界突破	Limit Break	0	0	0
+カード限界突破確認	Confirm Card Limit Break	1	0	1
+ガチャ	Gacha	1	0	1
+ガチャ\nチケット	Gacha\nTicket	0	0	1
+ガチャの確定内容	Gacha Parameters	1	0	0
+ガチャへ	Gacha	0	0	1
+ガチャプレゼントボックス	Gacha Present Box	0	0	0
+ガチャ回数の上限に達しました。	You've reached the Gacha turn limit.	1	0	0
+ガチャ結果	Gacha Results	1	0	1
+キャッシュの削除が完了しました。\n「OK」をタップするとアプリが再起動します。	Cache cleared.\nTap on "OK" to restart the app.	0	0	0
+キャッシュ削除	Clear Cache	0	0	1
+キャッシュ削除完了	Cache Clear Complete	1	0	0
+キャラアイコン表示	Character Icon Display	1	0	0
+キャラクター	Character	0	0	1
+キャラクター\nルーム	Character\nRoom	0	0	0
+キャラクター[Another](複数選択できます)	Character [Another] (multiple choice)	0	0	1
+キャラクターごとのボイスを聴いたり、着せ替えすることができます。	You can listen to each character's voice and change their outfits.	1	0	0
+キャラクターパネルをタップして「楽曲」を切り替えてみましょう。	Try tapping the track panel and changing the track.	0	0	0
+キャラクターボーナス	Character Bonus	0	0	1
+キャラクタールーム	Character Room	0	0	0
+キャラクター名	Character Name	1	0	1
+キャラクター（複数選択できます）	Character (1 or more)	0	0	1
+キャンセル	Cancel	0	0	1
+キャンセル\n	Cancel\n	0	0	1
+ギアパッシブ	Gear Passive	1	0	1
+ギア形状:	Form:	0	0	1
+ギャラルホルン	Gjallarhorn	0	0	1
+ギャラルホルンにより並行世界へと渡った装者たち。\n辿り着いたのは、天羽奏が生き残った世界だったッ！	"Gjallarhorn follows the wielders as they travel to another world.\n When they show up, they find a world where Kanade Amo never died!"	1	0	0
+クエスト	Quest	0	0	1
+クエスト\n詳細	Quest\nDetails	0	0	1
+クエストにおけるコラボ演出をスキップします。\nバトルアリーナ、チャレンジカップ、マルチバトル、アドベントバトルにおいては、\n設定の有無に関わらず、演出がスキップされます。	Skips collab animations in quests. They are always\nskipped in Battle Arena, Challenge Cup, Raid\nand Advent Battle.	0	0	1
+クエストには【メインクエスト】【ヘキサクエスト】【イベントクエスト】\n【XDクエスト】【サイドクエスト】【SPクエスト】の6種類があるのよん。	"There are six kinds of quests, including: Main Quests, Hexa Quests, Event Quests,\n XD Quests, Side Quests, and SP Quests."	1	0	0
+クエストに連れていくプレイヤーを選択してください。	Please choose a player to take on this quest.	0	0	0
+クエストの種類を選択してください。	Please select a quest type.	0	0	0
+クエストの説明はここまでよ。最後まで聞いてくれてありがとう。	"That about wraps it up. Thanks for listening through to the end."	1	0	0
+クエストへ	To Quests	1	0	1
+クエストクリア済み\n楽曲以外表示	Hide tracks from\ncleared quests	0	0	1
+クエストクリア済楽曲	Quest Clear Track	0	0	1
+クエスト回想	Quest Memories	1	0	1
+クエスト情報	Quest Info	0	0	1
+クエスト消費AP半額	Quest AP consumption 50%	1	0	0
+クエスト詳細	Quest Details	1	0	1
+クリアしたクエストのストーリーは【メニュー】＞【回想/ムービー】＞\n【クエスト回想】からいつでも見ることができるわよ。	"You can re-watch quests that you've finished before by tapping Menu > Memories/Movies>\n Quest Memories."	1	0	0
+クリックで停止	Stop on click	0	0	1
+クリティカル	Critical	0	0	0
+クリティカルが発生すると通常より多くのダメージを与えることが出来ます。\n与えるダメージはCTDの値によって変わります。	When you deal a critical hit, you can deal more damage than usual.\nThe amount of damage you deal depends on your CTD value.	0	0	0
+クリティカルはCTRの値が高いほど発生しやすくなります。	Critical hits will have a higher chance of occurring if your CTR value is higher.	1	0	0
+クレジット	Credit	0	0	1
+グレード	Grade	0	0	1
+グレード1	Grade 1	0	0	1
+グレード2	Grade 2	0	0	1
+グレード3	Grade 3	0	0	1
+グレード4	Grade 4	0	0	1
+グレード5	Grade 5	0	0	1
+グレード6	Grade 6	0	0	0
+グレード（複数選択できます）	Grade (1 or more)	0	0	1
+ゲームの更新データがあります。\n「OK」タップでアプリを再起動し、「TOUCH TO START」タップでデータのダウンロードをおこなってください。	A game update is available.\nTap "OK" to restart the app and tap "TOUCH TO START" to download the data.	0	0	0
+ゲームの更新データがあります。\n「OK」タップでタイトル画面に移動し、「TOUCH TO START」タップでデータのダウンロードをおこなってください。	A game update is available.\nTap "OK" to go to the title screen and tap "TOUCH TO START" to download the data.	0	0	0
+ゲームオリジナルのイベントストーリーにそったクエストをプレイすることができます。	You can play quests that are part of game-exclusive Event Stories.	0	0	0
+ゲームサーバでデータ異常を検出したため処理を続行できません。	The game server detected a data error, so the process could not be carried out.	1	0	0
+ゲームサーバにログインできませんでした。	Could not log into the game server.	0	0	0
+ゲームサーバへのアクセスが拒否されました。	Could not access the game server.	0	0	0
+ゲームサーバーで障害が発生したため処理を続行できません。	There was a problem connecting with the game server, so the process could not be carried out.	1	0	0
+ゲームデータ再取得	Refreshing Game Data	1	0	0
+ゲーム中で協力するフレンド(フォロー／フォロワー)に関するメニュー一覧です。	These are the menus for friends that can join your game (Following/Followers).	1	0	0
+ゲーム内の各種設定ができます。	Settings can be changed from within the game.	1	0	0
+ゲーム内通貨利用規約	In-Game Currency Terms of Service	1	0	0
+コスト	Cost	0	0	1
+コスト\nオーバー	Cost\nOver	0	0	1
+コストオーバーにより出撃することが出来ません。	Cost is too high to attack.	0	0	0
+コスト制限	Cost Limit	1	0	1
+コラボ演出\nスキップ設定	Collab Animation\nSkip Setting	1	0	1
+コードをコピー	Copy code	0	0	1
+ゴールド	Gold	0	0	1
+ゴールドx{0}を受け取りました。	Received {0}x Gold.	0	0	0
+ゴールドが不足しています。	Insufficient gold.	0	0	0
+ゴールドが足りません。	Not enough gold.	0	0	0
+ゴールドの所持数上限に達したためゴールドx{0}をプレゼントボックスに送りました。	You've reached the inventory limit for gold, so {0} gold will be sent to your Present Box.	1	0	0
+ゴールドを{0}消費して\n{1}回ガチャをまわします。\nよろしいですか？	Consume {0} Gold to do\nthe {1} Roll Gacha.\nAre you sure?	0	0	0
+ゴールドを消費して楽曲強化をおこないますか？	Consume gold to enhance Track?	0	0	0
+ゴールド不足	Insufficient Gold.	1	0	0
+サイドクエスト	Side Quest	0	0	0
+サイドクエスト(回想)	Side Quest (Memory)	1	0	0
+サイドクエスト「{0}」が開放されました。	Side quest「{0}」unlocked.	0	0	0
+サイドクエストではアニメ原作では描かれなかった装者たちの日常を見ることができるわよ。	"In the side quests, you can dive into the daily lives of the wielders not shown in the anime!"	1	0	0
+サイドクエストには３つのカテゴリがあるの。	"There are three types of side quests."	0	0	0
+サイドクエストのストーリーを回想することができます。	You can reminisce about Side Quest stories.	0	0	0
+サイドストーリーにそったクエストをプレイすることができます。	You can play quests that are part of Side Stories.	0	0	0
+サウンド	Sound	0	0	1
+サウンドをリセットしました。	Sound has been reset.	0	0	0
+サブメンバー	Sub Members	1	0	1
+サポート	Support	1	0	1
+サンジェルマン	Saint-Germain	1	0	0
+サービス終了のお知らせ	End of Service	0	0	0
+システム	System	0	0	1
+システムに内部エラーが発生しました。	There was an internal error.	0	0	0
+シナリオをスキップしますか？	Skip story sequence?	0	0	0
+ショップ	Shop	0	0	1
+ショップで\n購入	Purchase\nat Shop	0	0	0
+ショップで購入	Purchase at Shop	1	0	0
+シリアルコードの入力が完了しました	Finished inputting serial code.	0	0	0
+シンガポール	Singapore	0	0	0
+シンフォギア	Symphogear	1	0	1
+シンフォギアカード	Symphogear Card	1	0	1
+シンフォギアカード★3の「お気に入り自動設定」を解除しました。	3★ Symphogear cards are no longer set to Auto Favorite.	0	0	0
+シンフォギアカード★3の「お気に入り自動設定」を設定しました。	3★ Symphogear cards have been set to Auto Favorite.	0	0	0
+シンフォギアカード★4の「お気に入り自動設定」を解除しました。	4★ Symphogear cards are no longer set to Auto Favorite.	0	0	0
+シンフォギアカード★4の「お気に入り自動設定」を設定しました。	4★ Symphogear cards have been set to Auto Favorite.	0	0	0
+シンフォギアカード★5の「お気に入り自動設定」を解除しました。	5★ Symphogear cards are no longer set to Auto Favorite.	0	0	0
+シンフォギアカード★5の「お気に入り自動設定」を設定しました。	5★ Symphogear cards have been set to Auto Favorite.	0	0	0
+シンフォギアカード★6の「お気に入り自動設定」を解除しました。	6★ Symphogear cards are no longer set to Auto Favorite.	0	0	0
+シンフォギアカード★6の「お気に入り自動設定」を設定しました。	6★ Symphogear cards have been set to Auto Favorite.	0	0	0
+シンフォギアカードと楽曲はすでにセット済みよ。	"You're finished selecting your Symphogear cards and tracks."	1	0	0
+シンフォギアカードにセットしている「楽曲」は、切り替えることができます。	Tracks set into Symphogear cards can be changed.	0	0	0
+シンフォギアカードにメモリアカードをセットすると\nスキル効果が付与されたりパラメーターが上昇するの。	"If you attach a Memoria card to a Symphogear card,\n they'll gain special bonuses or higher stats."	1	0	0
+シンフォギアカードは覚醒素材を使って「覚醒」をすると、カードの見た目が変わったり、各種ステータスが上昇したりします。	If you awaken your Symphogear cards, their appearance will change and they'll get stronger.	0	0	0
+シンフォギアカードを1回限界突破することで開放されます。	This will be unlocked after one Symphogear Card reaches Limit Break status.	1	0	0
+シンフォギアカードを{0}体編成	Equip {0} Symphogear cards.	1	0	0
+シンフォギアカードボーナス	Symphogear Card Bonus	0	0	1
+シンフォギアカード選択	Select Card	0	0	0
+シンフォギア装者	Symphogear Wielder	1	0	1
+スキップ	Skip	0	0	1
+スキップしますか？	Skip?	0	0	0
+スキップ確認	Confirm Skip	1	0	0
+スキル	Skills	0	0	1
+スキル内容	Skill Effect	1	0	1
+スキル種別	Skill Type	0	0	1
+スタッフロールをスキップしますか？	Do you want to skip the staff credits?	1	0	0
+スタッフロールスキップ	Skip Credits	0	0	0
+スタートメンバー	Starting Members	1	0	1
+スタートメンバーを設定してください。	Please set your starting members.	0	0	0
+ステータス	Status	0	0	1
+ステータス切り替え	Switch Status	0	0	1
+ストア	Store	0	0	0
+ストーリーの回想、イベントイラスト、ムービーをみることができます。	View story memories, event illustrations and movies.	0	0	0
+ストーリーの回想、ムービーをみることができます。	You can view story memories and movies.	0	0	0
+ストーリーやバトルを楽しんだ後は報酬を受け取りましょ。	"You'll get great rewards after completing the stories and battles."	1	0	0
+ストーリー一覧へ	Back to Story List	1	0	1
+スペシャル	Special	0	0	1
+スペシャル\nアビリティ	Special\nAbility	0	0	0
+スペシャルアイテムを購入	Purchase Special Items	0	0	0
+スペシャルアビリティ効果	Special Ability Effect	0	0	1
+スレッドがエラー	Thread error	0	0	0
+スロット最大	Max Slots	0	0	1
+セットしたシンフォギアカードに様々な効果を与えることが出来ます。	Memoria cards can apply various effects on set Symphogear Cards.	1	0	0
+セリフスキップ設定	Skip Battle Voice Lines	1	0	1
+セレクト11回ガチャの選択カード確定枠を設定できます。	You can set which card slots you will receive in an 11 Roll Select Gacha.	1	0	0
+セレクトガチャ詳細	Details	0	0	0
+セレナ・カデンツァヴナ・イヴ	Serena Cadenzavna Eve	0	0	0
+タイトル	Title	0	0	1
+タイムアウト	Timeout	0	0	0
+タップしてコードを入力	Tap and enter your code.	1	0	1
+タップしてパスワードを入力	Tap and enter your password.	1	0	1
+タップして入力	Tap to enter.	0	0	1
+ダウンロード	Download	0	0	1
+ダウンロード中	Downloading	0	0	1
+ダウンロード中です	Downloading	0	0	1
+ダメージスコア\n報酬	Damage Score\nRewards	1	0	1
+ダメージスコア報酬	Damage Score Rewards	1	0	1
+チェックイン	Check-in	0	0	1
+チェックイン\nミッション	Check-in\nMission	0	0	0
+チェックインすることができませんでした。\n指定された場所の近くの電波の良いところで、時間をおいて再度おこなってください。	Could not check in.\nPlease find a place with a good connection near the designated location, and wait briefly before trying again.	1	0	0
+チェックインエラー	Check-in Error	0	0	0
+チェックインミッション	Check-in Mission	0	0	0
+チェックインミッションでは端末の位置情報を使用します。\n位置情報の利用に同意をいただいた方は、[OK]をタップし、チェックインミッションをご利用ください。\n※位置情報はチェックイン時に、端末の位置を確認する目的でのみ利用されます。	Check-in Missions use location data from your device. \nIf you agree to allow this app to use location data, tap [OK] to play Check-in Missions.\n*Location data will only be used to confirm the device location when checking into a mission.	0	0	0
+チェックインミッションの一覧です。達成報酬の受け取りと、チェックインミッションの進捗状況をみることができます。指定された場所の近くで[チェックイン]をタップしてください。	This is a list of Check-in Missions. You can claim mission rewards and view your Check-in mission progress. Tap [Check-in] while near the location indicated.	0	0	0
+チェックインミッションは開催期間外です。	Check-in Mission not available at this time.	1	0	0
+チャレンジ	Challenge	0	0	1
+チャレンジ\nカップ	Challenge\nCup	0	0	1
+チャレンジカップ	Challenge Cup	0	0	1
+チャレンジカップP	Challenge Cup P	0	0	1
+チャレンジカップが開催されていないので「FP回復」を使えません。	There is no Challenge Cup right now, so you cannot use FP Recovery.	1	0	0
+チャレンジカップは開催されていません。	There is no Challenge Cup right now.	0	0	0
+チャレンジカップデータ	Challenge Cup Data	0	0	1
+チャレンジカップ用の専用パーティを編成してください。	Please form a special party for the Challenge Cup.	0	0	0
+チュートリアル	Tutorial	0	0	1
+チュートリアル回想	Tutorial Memories	1	0	0
+チート行為を検知しました。\nゲームを終了します。	Cheating detected.\nThe game will close.	0	0	0
+チート行為を検知しました。\nチート行為を停止してください。	Cheating detected.\nPlease stop cheating.	0	0	0
+ツイート\nキャンペーン	Tweet\nCampaigns	0	0	0
+デイリー	Daily	0	0	1
+データの引き継ぎが完了しました。\n再起動後引き続き、\n『戦姫絶唱シンフォギアXD UNLIMITED』\nをお楽しみいただけます。	Data transfer complete.\nAfter restarting the app,\nyou may continue playing\nSymphogear XD Unlimited.	0	0	1
+データの更新	Update Data	1	0	0
+データを再度ダウンロードします。	Download the data again.	0	0	0
+データサイズが大きいため、Wi-Fiなど通信環境の良いところで通信を行ってください。	The data size is large, so please be sure to use Wi-Fi or be in a location with a strong connection.	1	0	1
+データ取得エラー	Data Error	0	0	0
+データ取得中	Loading data	1	0	1
+データ多重送信を検出したため処理をいったんキャンセルしました。	Multiple attempts to perform an action were detected, so the process was cancelled.	1	0	0
+データ引き継ぎ	Data Transfer	0	0	1
+データ引き継ぎが完了した端末のためプレイできません。\nアプリケーションを終了します。	You cannot play with this device because its data has been transferred.\nClosing application.	1	0	0
+データ引き継ぎが正常に完了しませんでした。	Data transfer did not complete normally.	0	0	0
+データ引き継ぎ完了	Data transfer complete	1	0	0
+データ復旧申請	Request Data Restore	1	0	1
+ドロップするアイテム	Items Dropped	0	0	1
+ドロップイベントとか	Drop Events etc.	0	0	1
+ノイズ	Noise	0	0	0
+ノーマルメダルでアイテムを購入することができます。	You can purchase items using Normal Medals.	0	0	0
+ノーマルメダルで購入	Purchase with Normal Medals	1	0	0
+バトル	Battle	0	0	1
+バトル\nアリーナ	Battle\nArena	0	0	0
+バトル\n詳細	Battle\nDetails	1	0	1
+バトル\n選択	Select\nBattle	1	0	1
+バトルでは重要な要素よ。	"This is absolutely key to battling."	1	0	0
+バトルで使用するカードです。\nこのカードのアバターがバトルで活躍します。	They are the cards you will use in battle.\nThe avatars on the cards will be used in battle.	1	0	0
+バトルに戻る	Resume Battle	1	0	1
+バトルに連れていくプレイヤーを選択してください。	Please choose a player to take into battle.	0	0	0
+バトルの説明を開始します。	Battle Tutorial	0	0	0
+バトルアリーナ	Battle Arena	0	0	1
+バトルアリーナが開放されました。	Battle Arena Unlocked	0	0	0
+バトルアリーナにおける必殺技演出を、初回から全てスキップします。\n※チャレンジカップも含まれます\n※特定の機種においては設定の有無に関わらず、演出がスキップされます	Skips every Special Attack animation in Battle Arena\n(incl. Challenge Cup). Always skipped on some devices.	0	0	1
+バトルアリーナにおける必殺技演出を初回から全てスキップします。\n※チャレンジカップも含まれます。\n※特定の機種においては設定の有無に関わらず、演出がスキップされます。	All Special Attack animations in Battle Arena mode will be skipped from the outset.\n*This also includes the Challenge Cup. \n*On certain devices, animations will be skipped regardless of settings.	1	0	0
+バトルアリーナの種類を選択してください。	Select Battle Arena type.	0	0	0
+バトルアリーナの開催期間外なので購入できません。	You cannot purchase this because Battle Arena is not currently active.	1	0	0
+バトルアリーナ全必殺技演出スキップ設定	Battle Arena Special Attack Skip Setting	1	0	1
+バトルアリーナ全必殺技演出スキップ設定が有効になっています\n変更する場合はオプションから変更できます	The game is currently set to skip all Special Attack animations in Battle Arena.\nThis can be changed in Options.	1	0	0
+バトルアリーナ全必殺技演出スキップ設定を解除しました。	Battle Arena Special Attack skip setting has been disabled.	1	0	0
+バトルアリーナ全必殺技演出スキップ設定を設定しました。	Battle Arena Special Attack skip setting has been enabled.	1	0	0
+バトルアリーナ回想	Arena Memories	0	0	1
+バトルアリーナ用の専用パーティを編成してください。	Please form a special party for Battle Arena.	0	0	0
+バトルアリーナ開放後にプレイすることが出来ます。	You can play Battle Arena after you have unlocked it.	1	0	0
+バトルパレス	Battle Palace	1	0	1
+バトルパレスにおける必殺技演出を、初回から全てスキップします。\n※特定の機種においては設定の有無に関わらず、演出がスキップされます	Skips every Special Attack animation in Battle Palace.\nAlways skipped on some devices.	0	0	1
+バトルパレス全必殺技演出スキップ設定	Battle Palace Special Attack Skip Setting	1	0	1
+バトルパレス回想	B. Palace Memories	1	0	0
+バトルメンバー	Battle Members	1	0	0
+バトル一時停止	Pause battle	0	0	0
+バトル参加者	Battle Participant	1	0	1
+バトル参加者はまだいません	There are no battle participants yet.	1	0	1
+バトル回数	Battles	0	0	1
+バトル挑戦回数	Attempts	0	0	1
+バトル期間外です。	Battle is not open.	1	0	0
+バトル画面上のシンフォギアカードのアイコンをタップすることで、\n流れている楽曲を切り替えることが出来ます。\n\n楽曲を切り替えると、切り替えた先のシンフォギアカードのATKが一定ターンアップします。	In battle, you can tap the Symphogear Card icon to\nchange the track that is currently playing.\n\n By changing the track, you can temporarily raise the ATK of the Symphogear Card that you switched to.	1	0	0
+バトル終了通知	End of Battle Notification	1	0	1
+バトル終了通知を設定しました。	End of battle notification has been enabled.	1	0	0
+バトル終了通知を設定解除しました。	End of battle notification has been disabled.	1	0	0
+バトル選択	Filter	0	0	0
+バトル開催期間は終了しています。	This battle is no longer available.	1	0	0
+バトル開始条件	Battle Requirements	1	0	0
+パスワード	Password	0	0	1
+パスワードを入力してください。	Please enter your password.	0	0	0
+パスワードを登録しました。	Password registered.	0	0	0
+パッシブスキル	Passive Skill	0	0	1
+パラメータ	Stats	0	0	1
+パラメータ上昇系	Stat Boost	0	0	1
+パラメータ表示	Show Stats	0	0	1
+パーティ	Party	0	0	0
+パーティ{0}を保存しました。	Party {0} has been saved.	0	0	0
+パーティが決まったら「保存」をタップしてください。	When you have decided on a party, tap "Save".	0	0	0
+パーティが決まったら「出撃」をタップしてください。	When you have decided on a party, tap "Attack".	0	0	0
+パーティに入れるカードを選択してください。長押しで詳細を確認できます。	Select cards to put into your party. Press on a card and hold to view its stats and info.	1	0	0
+パーティに入れるシンフォギアカードを選択してください。カードを長押しで詳細を確認できます。	Select a Symphogear Card to put into the party. Press on a card and hold to view its stats and info.	1	0	0
+パーティに入れるメモリアカードを選択して、「決定」をタップしてください。カードを長押しで詳細を確認できます。	Select a Memoria Card to put into the party, then tap "Confirm." Press a card and hold to view its stats and info.	1	0	0
+パーティの戦闘可能人数が２人以下になった場合、\n自動でバトルに参加するわ。	"If you have two or fewer characters left fighting,\n they'll automatically join the battle."	1	0	0
+パーティ編成	Party Build	0	0	1
+パーティ編成や育成など、カードに関するメニュー一覧です。	These are the menus for Party Build, Training, and Cards.	1	0	0
+パーティ編成中	Building Party	1	0	1
+パーティ編成確認	Confirm Party Build	1	0	0
+フィルタ	Filter	0	0	1
+フィルタ導入予定地	Planned Filter Location	1	0	1
+フィーネ	Finé	0	0	0
+フィールド\n効果	Field\nEffect	0	0	1
+フィールド効果\n対象外	Field Effect\nExempt	0	0	1
+フォロワーを解除しますか？	Delete Follower?	0	0	0
+フォロワー一覧	Follower List	0	0	1
+フォロワー枠	Follower Slots	1	0	1
+フォロワー解除	Remove	0	0	1
+フォロワー解除しました。	You have deleted this follower.	1	0	0
+フォロワー解除確認	Confirm Deletion.	0	0	0
+フォローしているプレイヤーはいません。	You aren't following any players.	0	0	1
+フォローしました。	You are now following this player.	1	0	0
+フォローしますか？	Follow this person?	1	0	0
+フォローする	Follow	0	0	1
+フォローを解除しますか？	Unfollow this person?	0	0	0
+フォロー一覧	Following List	1	0	1
+フォロー数	Following	0	0	1
+フォロー数 {0}	Following	0	0	0
+フォロー枠	Follow Slots	1	0	1
+フォロー確認	Confirm follow.	1	0	0
+フォロー解除	Unfollow	0	0	1
+フォロー解除しました。	You have unfollowed this person.	1	0	0
+フォロー解除確認	Confirm Unfollow.	1	0	0
+フリー	Free	0	0	1
+フルスクリーンモード	Full Screen Mode	0	0	1
+フルスクリーンモードで表示する	Show in full screen mode	0	0	1
+フルスクリーン表示	Full Screen	0	0	1
+フレンド	Friends	0	0	1
+フレンド&フォロワー	Friends & Followers	1	0	0
+フレンド&フォロワーへ\n救援要請	Request aid from Friends & Followers	1	0	1
+フレンドP	Friend P	0	0	0
+フレンドPが不足しています。	Not enough Friend P	0	0	0
+フレンドPを{0}消費して\n{1}回ガチャをまわします。\nよろしいですか？	Consume {0} Friend P to do\nthe {1} Roll Gacha.\nAre you sure?	1	0	0
+フレンドP不足	Insufficient Friend P	1	0	0
+フレンドP：	Friend P:	0	0	1
+フレンドガチャをまわすために必要なものです。	This is needed to roll the Friend Gacha.	0	0	0
+フレンドスキル：	Friend Skill: 	0	0	1
+フレンド更新	Refresh Friends	1	0	1
+フレンド表示しない時のサイズ	Size when not showing friends.	1	0	0
+フレンド表示しない時の位置	Position when not showing friends.	1	0	0
+フレンド選択	Select Friend	1	0	0
+フレンド選択では、一緒にバトルで戦ってくれる仲間を\n１人選択できるのよ。	"You can choose one friend\n who will follow you into battle."	0	0	0
+フレンドＰ	Friend P	0	0	1
+フロンティア\n事変	Frontier\nIncident	0	0	1
+ブーストボーナス	Boost Bonus	0	0	1
+プライバシー\nポリシー	Privacy Policy	1	0	1
+プライバシーポリシー	Privacy Policy	0	0	1
+プラス値(ATK)が最大になるのでこのカードは選択できません。	You cannot select this card because it will increase its +ATK to the maximum.	1	0	0
+プラス値(DEF)が最大になるのでこのカードは選択できません。	You cannot select this card because it will increase its +DEF to the maximum.	1	0	0
+プラス値(HP)が最大になるのでこのカードは選択できません。	You cannot select this card because it will increase its +HP to the maximum.	1	0	0
+プレイ	Play	0	0	0
+プレイするクエストを選択してください。	Please select a quest to play.	0	0	0
+プレイヤーID	Player ID	0	0	0
+プレイヤーID : 	Player ID: 	0	0	0
+プレイヤーIDをタップで入力	Tap to enter Player ID.	0	0	1
+プレイヤーLv.	Player Lv.	0	0	1
+プレイヤーLv.{0}に到達	Reach Player Lv. {0}	0	0	0
+プレイヤーLv.{0}に到達後、使用できるようになります。	Available after reaching Player Lv. {0}.	0	0	0
+プレイヤーアイコン	Player Icon	0	0	0
+プレイヤーアイコン\n変更	Change Icon	0	0	1
+プレイヤーアイコン獲得!!	Received Player Icon!	0	0	1
+プレイヤーデータの作成に時間がかかっています。\nしばらくしてから再度お試しください。	Creating your player data is taking some time.\nPlease wait a short while then try again.	1	0	0
+プレイヤー名を入力してください。	Please enter player name.	0	0	1
+プレイヤー情報	Player Info	0	0	1
+プレイヤー検索	Player Search	0	0	1
+プレイヤー検索失敗	Player search failed.	1	0	0
+プレイ時間	Play Time	0	0	1
+プレゼント\nボックス	Present\nBox	0	0	1
+プレゼントの一覧です。プレゼントの個別受け取りと、一括受け取りができます。90日が経過したプレゼント／14日が経過した受け取り履歴は自動で削除されます。	This is the presents list. You can claim presents individually or all at once. Unclaimed presents will be deleted after 90 days, and present claimed history will be deleted automatically every 14 days. 	1	0	0
+プレゼントを{0}ものから\n{1}件受け取りますか？	Will you claim {1} present(s) from {0}?	1	0	0
+プレゼントを受け取りました。	You received a present.	0	0	1
+プレゼントボックス	Present Box	0	0	0
+プレゼント分	Present	0	0	1
+プレゼント分残高	Present Balance	1	0	1
+プレゼント受け取り	Claim present	0	0	0
+プレラーティ	Prelati	0	0	0
+プレート変更	Change Plate	1	0	1
+プロローグをクリアしていません。プロローグシナリオに関しては、\nイベントクエスト画面からプレイし、クリアすれば開放されます。	You have not cleared the Prologue. You can play the Prologue Scenario by\ngoing to the Event Quest screen. Clear it to unlock this!	1	0	0
+ヘキサクエスト	Hexa Quest	0	0	0
+ヘキサクエストでは強力なボスエネミーと戦い、一定確率でドロップするシンフォギアカードやメモリアカードが入手できるわ。	"In Hexa quests, you can take on powerful bosses to get Symphogear and Memoria cards."	0	0	0
+ヘキサクエストは開催期間にしかオープンしないから気をつけてね。	"Hexa quests are only available for a short time, so keep an eye out."	1	0	0
+ヘキサクエストパーティ編成	Build Hexa Quest Party	0	0	0
+ヘッドホンやスピーカーで、音を出しながらプレイして世界観をお楽しみください。	Enjoy deeper immersion by playing with the sound on with headphones or speakers.	1	0	1
+ヘルプ	Help	0	0	1
+ヘルプ詳細	Help	0	0	0
+ベース\nカード	Base\nCard	0	0	1
+ベースカード	Base Card	0	0	1
+ベースカードのLv.を現時点の最大まであげてください。\nまたは、限界突破アイテムが足りません。	Increase the Lv. of the base card to its current maximum.\nOtherwise, you don't have enough Limit Break items.	1	0	0
+ベース選択	Select Base	1	0	0
+ホーム画面に表示するイラストを設定することができます。	Choose the illustrations shown on the home screen.	0	0	0
+ホーム設定	Home Settings	1	0	1
+ホーム設定をリセットしますが\nよろしいですか？	Reset the home settings.\nAre you sure?	0	0	0
+ホーム設定を決定しました。	Home settings saved.	0	0	0
+ホーム設定リセット	Reset Home Settings	1	0	0
+ボイス	Voice	0	0	1
+ボイスのミュートを解除しました。	Voice unmuted.	0	0	0
+ボイスはありません。	There is no voice.	0	0	1
+ボイスをミュートに設定しました。	Voice muted.	0	0	0
+ボイスを開放するには、クエストで極Lv.をあげる必要があります。	You need to raise your Ultimate level in quests to unlock voices.	1	0	0
+ボイス一覧	Voice List	0	0	1
+ボイス一覧にボイスが追加されました。	Voice added to voice list.	0	0	0
+ボスHP	Boss HP	1	0	1
+ボーナス	Bonus	0	0	1
+マウスホイールで\n文字送り	Advance text\nwith mouse wheel	1	0	1
+マカオ	Macao	1	0	0
+マリア・カデンツァヴナ・イヴ	Maria Cadenzavna Eve	0	0	0
+マルチバトル	Raid	0	0	1
+マルチバトルが開放されました。	Raids Unlocked	0	0	0
+マルチバトルパーティ編成	Raid Party Build	0	0	0
+マルチバトル専用パーティを編成してください。	Please form a special party for the raid.	0	0	0
+ミッション	Mission	0	0	1
+ミッションの一覧です。達成報酬の受け取りと、ミッションの進捗状況をみることができます。	This is the mission list. You can claim mission rewards and check on mission progress.	1	0	0
+ミッションはありません。	There are no missions.	0	0	1
+ミッション達成！！\n\n曲を強化して、【曲名】をLv.XXXにしよう。達成！！\nミッション達成報酬の歌唱石（無償）が直接付与されました。	Mission Complete!\n\nEnhance track and reach Lv.XXX with Track Name. Complete!\nMission Complete reward of Song Stones (Free) has been added directly to your inventory.	1	0	1
+ミュージック	Music	0	0	1
+ミュージック\nボックス	Music\nBox	0	0	1
+ミュージックボックス	Music Box	0	0	0
+ミュート	Mute	0	0	1
+ムービーをスキップしますか？	Skip Movie?	0	0	0
+ムービーをダウンロードします	Download the movie	0	0	0
+ムービーを見ることができます。	You can view movies.	0	0	0
+メイン/イベントクエスト	Main/Event Quest	0	0	0
+メインクエスト	Main Quest	0	0	0
+メインクエスト1-3クリア後にプレイすることが出来ます。	You can play this after clearing Main Quest 1-3.	0	0	0
+メインクエストのストーリーを回想することができます。	You can reminisce about Main Quest stories.	0	0	0
+メインクエストは、アニメの追体験ができるわ。\n私も大活躍するから、是非遊んでみてね。	In the main quest, you'll get the chance to relive the anime.\nI'll be in it, so be sure that you give it a playthrough!	1	0	0
+メインクエストやイベントクエストを進めた後に遊ぶと、より楽しめる内容となってます。	If you continue playing after clearing the main quests and event quests, you're sure to find more and more ways to have fun!	1	0	0
+メインクエスト内の「戦姫絶唱シンフォギア3.5」が開放されたわ。\nこれはアニメ原作3期と4期を繋ぐアプリオリジナルストーリーなの。	"I unlocked the Symphogear 3.5 portion of the main quests.\n It includes app-original stories that string together seasons 3 and 4 of the anime."	1	0	0
+メインストーリーにそったクエストをプレイすることができます。	You can play quests that are part of the Main Story.	0	0	0
+メッセージ速度	Text Speed	0	0	1
+メニュー	Menu	0	0	1
+メモリア	Memoria	1	0	1
+メモリアカード	Memoria Card	1	0	1
+メモリアカード★3の「お気に入り自動設定」を解除しました。	3★ Memoria cards are no longer set to Auto Favorite.	0	0	0
+メモリアカード★3の「お気に入り自動設定」を設定しました。	3★ Memoria cards have been set to Auto Favorite.	0	0	0
+メモリアカード★4の「お気に入り自動設定」を解除しました。	4★ Memoria cards are no longer set to Auto Favorite.	0	0	0
+メモリアカード★4の「お気に入り自動設定」を設定しました。	4★ Memoria cards have been set to Auto Favorite.	0	0	0
+メモリアカード★5の「お気に入り自動設定」を解除しました。	5★ Memoria cards are no longer set to Auto Favorite.	0	0	0
+メモリアカード★5の「お気に入り自動設定」を設定しました。	5★ Memoria cards have been set to Auto Favorite.	0	0	0
+メモリアカードをセットした枠のシンフォギアカードを選択してください。	Select a Symphogear card that has a Memoria card set.	0	0	0
+メモリアカードクエストは\nクエストがついたメモリアカードを獲得したときに追加されるの。	"Memoria card quests will be added\n when you obtain a Memoria card with a quest attached."	0	0	0
+メモリアカードボーナス	Memoria Card Bonus	0	0	1
+メモリアカード選択	Select Memoria Card	1	0	0
+メモリアパッシブ	Memoria Passive	1	0	1
+メンテナンス	Maintenance	1	0	0
+ユーザーの皆様には大変ご迷惑をおかけいたしますが\nメンテナンス終了まで今しばらくお待ち下さい。\n\n※メンテナンス終了時刻が過ぎましたらお手数ですが\nアプリの再起動をお願いいたします。	We apologize for the inconvenience,\nbut Symphogear XD UNLIMITED is currently under maintenance.\n\nIf it is past the time that maintenance\nwas scheduled to end, please restart your app.	1	0	1
+ユーザーの皆様には大変ご迷惑をおかけいたしますがメンテナンス終了まで今しばらくお待ち下さい。\n※メンテナンス終了時刻が過ぎましたらお手数ですがアプリの再起動をお願いいたします。	We apologize for the inconvenience, but Symphogear XD UNLIMITED is currently under maintenance.\nIf it is past the time that maintenance was scheduled to end, please restart your app.	1	0	1
+ユーザーデータを取得できませんでした。 \nタイトル画面へ戻ります。	Could not load the user data. \nReturning to the title screen.	0	0	0
+ライブ事件前	Before the\nConcert Incident	1	1	1
+ライブ会場の惨劇	Tragedy at the Concert Hall	1	0	0
+ランキング	Ranking	0	0	1
+ランクが上がりました！	Your rank has gone up!	1	0	0
+ランクが下がりました。	Your rank has gone down!	1	0	0
+ランクのレベルが	Rank level has	0	0	1
+ランク報酬	Rank Rewards	1	0	0
+リストがありません。	No list available.	0	0	1
+リセット	Reset	0	0	1
+リトライ	Retry	0	0	1
+リーダーにするシンフォギアカードを先に選択してください。	First, select a Symphogear card to make leader.	0	0	0
+リーダーにするシンフォギアカードを選択してください。	Select a Symphogear card to make leader.	0	0	0
+リーダースキル	Leader Skill	0	0	1
+リーダースキルは、リーダーに設定したシンフォギアカードの効果が発動します。\nフレンドのリーダースキルも効果が発動します。	Leader Skills refer to the effect of the Symphogear Cards set on the leader.\nA friend's leader skill will also activate.	1	0	0
+リーダースキル：	Leader Skill: 	0	0	1
+ルナアタック\n事変	Lunar Attack\nIncident	1	0	1
+レアリティ	Rarity	0	0	1
+レアリティ（複数選択できます）	Rarity (multiple choice)	0	0	1
+レア度上限解放	Rarity Limit Unlock	1	0	0
+レア度上限解放確認	Confirm Card Rarity Limit Unlock	1	0	0
+ログ	Log	0	0	1
+ログインできません	Could Not Login	0	0	0
+ログインボーナス取得後に各演出が1回再生され、2回目以降は簡易設定になります。\nエネミーの必殺技演出も含まれます。	After Log-in Bonuses are received, each Special Attack animation will play once. All further animations will be shortened.\nThis also includes enemy animations.	1	0	1
+ログインボーナス期間	Log-in Bonus Period	1	0	1
+ログインボーナス詳細	Login Bonus Details	1	0	0
+・このアイテムの有効期間は30日です。\n・ログインしなかった日は歌唱石（無償）は受け取れません。\n・ログインボーナスはログイン時に受け取れます。\n・ログインボーナスはログイン時に配布され、プレゼントボックスから受け取れます。プレゼントボックスの受け取り期限は90日です。\n・ログインボーナスは購入日の翌日午前0:00から受け取れます。\n・同じ商品を再度購入する場合は、有効期間が残り5日以下になると延長購入ができるようになります。\n・連続購入可能期間は、最大180日になります。\n・有効期間中も通常のログインボーナスは受け取れます。	・This item is valid for 30 days.\n・If you do not log in, you cannot claim your Song Stones (free).\n・Log-in bonuses can be claimed when you log in.\n・Log-in bonuses are distributed when you log in, and can be claimed from the Present Box. Unclaimed items in the Present Box expire after 90 days.\n・Log-in bonuses can be claimed from 00:00 (PT) on the day after purchase.\n・If you are purchasing the same item again, you can make an extension purchase if the item will expire within 5 days.\n・The maximum number of consecutive days this item can be purchased is 180.\n・You can still receive normal log-in bonuses while this item is active.	1	0	0
+・カードLv.が「{0}」に到達	Reach card Lv. {0}.	0	0	0
+・極Lv.が「{0}」以上に到達	Reach Ultimate Lv. {0}.	0	0	0
+・覚醒Lv.が「{0}」に到達	Reach Awakening Lv. {0}.	1	0	0
+一括選択ができる素材がありません。	There are no material cards available for batch selection.	1	0	0
+一覧へ戻る	Back to List	1	0	0
+万能	All-Purpose	1	0	0
+上昇の効果は、5ターンのあいだ継続します。	The increase will last for 5 turns.	0	0	0
+上記のカードを売却します。	Sell the above card.	0	0	0
+上記の金塊を売却します。	Sell the above Gold Ingots.	1	0	0
+上限に達しています。	Limit reached.	0	0	0
+上限に達しているため受け取れないプレゼントがあります。	There are presents you cannot claim because you have reached the limit.	1	0	1
+上限解放	Limit Unlock	1	0	1
+上限解放\nカード	Limit Unlock\nCard	1	0	1
+上限解放\nステータス	Limit Unlock\nStatus	1	0	0
+上限解放\n素材	Limit Unlock	1	0	1
+上限解放することでレアリティが1段階上昇し、最大Lvの上限値が上昇します。	When a card is Limit Unlocked, its rarity increases by 1, and its maximum Lv. also goes up.	1	0	0
+上限解放するベースカードを選択してください。カードを長押しで詳細を確認できます。	Select a base card to Limit Unlock. Press on a card and hold to view its stats and info.	1	0	0
+上限解放前	Before Limit Unlock	1	0	1
+上限解放後	After Limit Unlock	1	0	1
+上限解放素材	Limit Unlock Material	1	0	1
+下記事項に同意のうえ、発行してください。	Agree to the terms below before generating your code.	1	0	1
+不正なアプリです。\n『戦姫絶唱シンフォギアXD UNLIMITED』を遊ぶためには、\n正式版アプリのインストールをお願いいたします。	This application is unrecognized.\nPlease install the official\nSymphogear XD UNLIMITED application.	0	0	0
+不正なパスワードです。パスワードを8〜32文字で入力してください。	Unsuitable password. Please enter a password of 8-32 characters in length.	1	0	0
+不正なプレイデータを確認したため、ご利用を停止しております。\n不明な点がございましたら、下記までお問い合わせください。\n\n\n戦姫絶唱シンフォギアXD UNLIMITED アプリお問い合わせ	Your account has been suspended\nfor the use of invalid play data.\nIf you have any questions or concerns, please contact us.	0	0	1
+不正な端末です。アプリを再起動します。	This device is unrecognized. Please restart the app.	1	0	0
+世界各地の神話や伝承に登場する、超常の性能を秘めた武具を指す言葉。\n\n現在では製造不可能な異端技術ブラックアートの結晶であり、\n多くは遺跡などから発掘されている。\n\n発掘されても、経年による劣化や損傷から、\nかつての状態をそのまま残したものは希少であり、\nほとんどの場合は、「聖遺物の欠片」として存在している。\n\n基底状態にある聖遺物は、\n歌の力によって励起状態となり、その力を解き放つ。\n\n戦記絶唱シンフォギアGX公式HPより	A word referring to weaponry with hidden supernatural powers, appearing in myths and legends all around the world.\n\nBeing the fruit of a heretical, impossible to replicate technology called the Black Arts,\nmany relics are currently excavated from ancient ruins and such.\n\nHowever, with deterioration and damage being so common\n finding one in good condition is extremely rare.\n In most cases, they exist as fragments of their original forms.\n\nIn their basic state\n relics can resonate with the power of song to unleash their power.\n\n Excerpt from Symphogear GX Official Site.	1	0	0
+並び替え	Sort	0	0	1
+並行世界でマリアが出会ったのは最愛の妹。\nマリアは、セレナにある嘘をついてしまう……。	"Maria meets her beloved baby sister in another dimension,\n and then weaves a tale of deceit."	1	0	0
+並行世界で乗っ取られた二課を取り戻すため、\n装者たちはフィーネや弦十郎と共に戦うッ！	"The wielders have to fight alongside Finé and Genjuro\n to reclaim Section 2 after it's been taken over!"	1	0	0
+並行世界を繋ぐ完全聖遺物・ギャラルホルンの謎に迫る「ギャラルホルン編」の序章がプレイ可能になっています。	"You can now play the prologue to Gjallarhorn, a story that follows the mysterious, dimension-binding complete relic Gjallarhorn."	1	0	0
+予期せぬエラーが発生しました。	An unexpected error has occurred.	1	0	0
+今は戻る操作をすることができません。	You can't go back right now.	0	0	0
+今までプレイしたメインクエスト以外のクエストが開放できるようになったわ。\nクエスト選択画面にぜひいってみてね。	"You can now play lots of quests other than the main quests you unlocked.\n Feel free to check out the quest selection screen!"	1	0	0
+今回はしない	Maybe later.	1	0	1
+今回はメモリアカードをセットしてみましょう。	"Now, let's try equipping Memoria cards."	0	0	0
+今後開放される予定の{0}です。	{0} will be unlocked later.	0	0	0
+以上	+	0	0	1
+以下のアイテムを獲得しました	You received the following items:	1	0	1
+以下のボタンをタップすると楽曲の強化を開始します。楽曲の強化はゴールドを消費します。	Tapping the button below will enhance the track. Enhancing the track will consume gold.	1	0	1
+以下のボタンをタップすると陣形の強化を開始します。陣形の強化はゴールドと戦術書を消費します。	Tapping the button below will initiate formation enhancement.\nEnhancement will consume gold and a Tactics Book.	0	1	1
+以下の素材アイテムは上限解放後になくなります。\n\rよろしいですか？	The following materials will be lost after awakening.\n\rWould you like to proceed?	1	0	0
+以下の素材アイテムは覚醒後になくなります。\n\rよろしいですか？	The following materials will be lost after awakening.\n\rWould you like to proceed?	1	0	0
+以下の素材カードは強化後になくなります。\n\nよろしいですか？	The following materials will be lost after enhancement.\n\nWould you like to proceed?	1	0	0
+以下の素材カードは強化後になくなります。\nよろしいですか？	The following materials will be lost after enhancement.\nWould you like to proceed?	1	0	1
+以下の素材カードは覚醒後になくなります。\n\nよろしいですか？	The following materials will be lost after awakening.\n\nWould you like to proceed?	1	0	0
+以下の素材カードは限界突破後になくなります。\n\rまた、専用アイテムを使用した場合は必殺技効果は現在のLvに応じた限界突破段階の効果になります。\n\rよろしいですか？	The following materials will be lost after limit breaking.\n\rIf a special item was used, special attack effects will reflect the current Lv. of limit break.\n\rWould you like to proceed?	0	0	0
+以下の素材カードは限界突破後になくなります。\n\rよろしいですか？	The following materials will be lost after limit breaking.\n\rWould you like to proceed?	1	0	0
+会話シーンを終了しますか？	End scene?	0	0	0
+会話パートのボイスのミュートを解除しました。	Voice unmuted for the conversational part.	0	0	0
+会話パートのボイスをミュートに設定しました。	Voice muted for the conversational part.	0	0	0
+会話パートボイスミュート設定	Story Scene Voice Mute Settings	1	0	1
+位	Rank: 	1	0	1
+位置情報1	Location Data 1	1	0	1
+位置情報2	Location Data 2	1	0	1
+位置情報3	Location Data 3	1	0	1
+位置情報4	Location Data 4	1	0	1
+位置情報5	Location Data 5	1	0	1
+位置情報6	Location Data 6	1	0	1
+位置情報が取得できませんでした。設定を確認の上時間をあけてお試しください	The app could not get location data. Check device settings and wait briefly before trying again.	1	0	0
+位置情報へのアクセスが許可されていません。\nOSの[設定画面]から、位置情報へのアクセスを許可してください。	The app does not have permission to access location data. Go to \n OS [Settings Screen] and allow location data access.	1	0	0
+位置情報を取得できませんでした	Unable to get location information.	1	0	0
+位置情報サービスが無効であった	Location information service was disabled.	1	0	0
+位置情報サービス有効待ち	Waiting for location information service to be enabled.	1	0	0
+位置情報メニューページ	Location Data Menu Page	1	0	0
+位置情報利用に関する確認事項	Terms Regarding Use of Location Data	1	0	0
+位置情報比較ページ	Location Data Comparison Page	1	0	0
+位置情報設定	Location Data Settings	1	0	0
+位置情報関連の一連の情報をまとめるページ。	This page compiles information related to location.	1	0	0
+住んでいる国・地域	Region	0	0	0
+体	Body	1	0	0
+体属性は知属性に強く、技属性に弱い属性です。	Body trumps Intelligence, but is vulnerable to Technique.	1	0	0
+作曲\n作曲	Song\nSong	1	0	1
+作曲 :	Comp.:	1	0	1
+作曲 ：	Comp.:	1	0	1
+作曲：	Comp.   :	1	0	0
+作詞\n作詞	Lyrics\nLyrics	1	0	1
+作詞 :	Lyrics:	1	0	1
+作詞 ：	Lyrics:	1	0	1
+作詞：	Lyrics    :	1	0	0
+使う	Use	0	0	1
+使用期限：	Expires:	0	0	1
+保存	Save	1	0	1
+倉庫	Storage	1	0	0
+倉庫がいっぱいです。\n倉庫枠を拡張するか、倉庫枠を空けてください。	Your storage is full.\nPlease expand your storage slots or empty some storage slots.	1	0	1
+倉庫へ移動	Move to Storage	1	0	1
+倉庫一覧	Storage List	1	0	1
+倉庫内で所持しているカードの一覧を見ることができます。	You can see a list of the cards you have in storage.	0	0	0
+倉庫所持数オーバー	Storage Full	0	0	0
+倉庫枠拡張	Storage Slot Expansion	1	0	1
+個人情報保護に\n関する基本方針	Handling of Private Information	1	0	1
+個人情報保護に関する基本方針	Handling of Private Information	1	0	0
+先にイベントをプレイしたい場合は、「ストーリー開放チケット」を使って過去のイベントを開放することができます。	"If you want to play past events before going in, you can use an Open Ticket to unlock and play them."	0	0	0
+入れ替え	Select	0	0	0
+入手順	Received	1	0	1
+全	All	1	0	0
+全てのバトルにおいてバトル開始・戦闘不能時ボイスをスキップします。	Skips the voice lines at battle start and on\nknockout, in all battles.	0	1	1
+全体	Master	1	0	1
+全国のプレイヤーと対戦することができます。	You can battle with other players across the globe.	1	0	0
+全属性	All Types	1	0	1
+再起動	Restart	1	0	1
+再開しない	Don't restart	1	0	1
+再開する	Restart	0	0	1
+再ﾀﾞｳﾝﾛｰﾄﾞ	Re-download	1	0	1
+出撃	Attack	1	0	1
+出撃条件	Attack Conditions	1	0	1
+出撃条件を満たしていません。	Requirements Not Met	0	0	0
+出撃済	Attacked	1	0	1
+出撃準備	Attack Preparation	1	0	0
+出撃準備へ	To Attack Preparation	1	0	1
+出現する敵	Enemies	0	0	1
+出現カード/提供割合一覧	Possible Cards/Drop Rate List	1	0	0
+分からないことがあったら、\n【メニュー】>【ヘルプ】で確認できるからね。	"If there's something you don't understand,\n you can check it out at Menu > Help."	1	0	0
+初回クリア	First Clear	1	0	1
+初心者応援！\n獲得経験値{0}倍！	Beginner support!\nEXP gained x{0}!	1	0	0
+初期設定	Initial Settings	1	0	0
+別の世界（並行世界）とを繋ぐ聖遺物。\n並行世界側に何らかの危機が訪れた際、\n世界が繋がるらしいが、その詳細は明らかになっていない。	A relic with ties to another world.\nIt appears to connect to our world whenever\n its parallel world is in danger\n, but the exact details remain unclear.	0	1	0
+利用日時	Use Date	1	0	1
+利用規約	Terms of Service	1	0	1
+利用規約への同意	Agree to Terms	0	0	0
+制限時間が過ぎたのでエネミーが逃亡しました。	The enemies fled because the time limit expired.	1	0	0
+前列	Front	1	0	0
+前列{0} {1}, 後列{2} {3}	Front {0} {1}, Rear {2} {3}	1	0	0
+力	Power	1	0	0
+力属性は巧属性に強く、知属性に弱い属性です。	Power trumps Dexterity, but is vulnerable to Intelligence.	1	0	0
+効果（複数選択できます）	Effect (1 or more)	0	0	1
+勝利回数	Wins	0	0	1
+勝敗結果	Match Results	1	0	1
+勝率	Win Rate	1	0	1
+即戦闘不能効果を受ける確率をN%減少する	Reduces chance of instant KO by N%.	0	0	1
+原作\n\n企画・制作\n\n開発・配信\n\nプロデューサー\n\nアシスタントプロデューサー\n\n\nプロジェクトマネージャー\n\n\nアートディレクター\n\nコンテンツディレクター\n\nプランナー\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nシナリオ\n\n\n\n\n\nデザイナー\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nエンジニア\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n演出制作\n\n\n\n\n\n\n\n\n\n\n\n\n\n2Dグラフィッカー\n\n\n\n\n\n\n\n\n\n\n\nサウンドエフェクト\n\n\n\n品質管理\n\n\n\n\n開発サポート\n\n\n\n\n\n\n基盤エンジニア\n\n\nカスタマーサポート\n\n\n音楽\n\n音楽プロデューサー\n音楽ディレクター	Original Work\n\nPlanning & Production\n\nDevelopment & Publishing\n\nProducer\n\nAssistant Producer\n\n\nProject Manager\n\n\nArt Director\n\nContent Director\n\nPlanner\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nScenario\n\n\n\n\n\nDesigner\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nEngineer\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nDirection & Effects\n\n\n\n\n\n\n\n\n\n\n\n\n\n2D Graphics\n\n\n\n\n\n\n\n\n\n\n\nSound Effects\n\n\n\nQuality Assurance\n\n\n\n\nDevelopment Support\n\n\n\n\n\n\nInfrastructure Engineer\n\n\nCustomer Support\n\n\nMusic\n\nMusic Producer\nMusic Director	1	0	1
+原作\n\n企画・制作\n\n開発・配信\n\nプロデューサー\n\nアシスタントプロデューサー\n\n\nプロジェクトマネージャー\n\nコンテンツディレクター\n\nプランナー\n\n\n\n\n\n\n\n\n\n\n\n\n\nシナリオ\n\n\n\n\nデザイナー\n\n\n\n\n\n\n\n\n\n\n\n\n\nエンジニア\n\n\n\n\n\n\n\n\n\n\nサウンドエフェクト\n\n品質管理\n\nカスタマーサポート\n\n音楽\n\n音楽プロデューサー\n音楽ディレクター	Original Work\n\nPlanning & Production\n\nDevelopment & Publishing\n\nProducer\n\nAssistant Producer\n\n\nProject Manager\n\nContent Director\n\nPlanner\n\n\n\n\n\n\n\n\n\n\n\n\n\nScenario\n\n\n\n\nDesigner\n\n\n\n\n\n\n\n\n\n\n\n\n\nEngineer\n\n\n\n\n\n\n\n\n\n\nSound Effects\n\nQuality Assurance\n\nCustomer Support\n\nMusic\n\nMusic Producer\nMusic Director	1	0	1
+参加回数	Attempts	1	0	1
+参加報酬	Participation	1	0	0
+参加救援	Join\nRescue	0	1	1
+参加救援のエネミーはいません。	No enemy for join request available.	1	0	0
+参戦する敵(バトル)を選択してください。	Select an opponent (battle) to fight.	0	0	0
+受け取り\n履歴	Claim\nHistory	0	0	0
+受け取り可能のプレゼントはありません。	You have no presents you can claim.	0	0	0
+受け取り履歴はありません。	There is no claim history.	0	0	1
+受け取り日時　{0}	Date claimed {0}	0	0	0
+受け取る	Claim	0	0	1
+受け取れる報酬はありません。	No reward to claim	0	0	0
+受取り済み	Received	0	0	0
+受取期限/あと{0}	Expires on: {0}	0	0	0
+古い	Old	0	0	0
+古い順	Old	0	0	0
+台湾	Taiwan	1	0	0
+司令の\nお助けボックス	Commander's\nSupport Box	0	0	0
+司令のお助けボックス	Commander's Support Box	1	0	0
+各イベント、キャンペーンの情報や運営からのお知らせをみることができます。	You can see information about events, campaigns, and other news about the game.	1	0	0
+各イベントごとに入手できる報酬でイベントアイテムを購入することができます。	Each event has unique rewards that allow you to purchase event items. 	0	0	0
+各スロットの「楽曲枠」をタップすることで\n「楽曲選択画面」に移動し、楽曲を装備します。	Each slot has a track slot which you can tap to go to the Track Selection screen, where you can equip a song.	1	0	0
+各種クエスト、ヘキサクエストの\nパーティ編成を選択可能です。	Party builds can be selected for every\n Quest and Hexa Quest.	1	0	0
+各種プレイヤー情報をみることができます。	You can view information on different players.	1	0	0
+各種ヘルプをみることができます。	You can see various help topics.	1	0	0
+各種規約/権利文書	Rights and Agreements	1	0	1
+各種規約、権利文書をみることができます。	You can see all relevant rights and agreements.	1	0	0
+各種設定、ヘルプ、その他の機能の一覧です。	This is a list of settings, help, and other features.	1	0	0
+合計	Total	1	0	1
+合計アリーナP	Total Battle Arena Points	1	0	1
+合計バトルアリーナP	Total Battle Arena Points	1	0	0
+合計選択数	Total Selected	1	0	1
+同じ種類のカードを使って「限界突破」をすると、レベルの上限値が上がってカードをさらに「強化」できるようになるんです。	If you use another card of the same type to limit break another card, the level cap will rise, allowing you to enhance it even further!	1	0	0
+同意しない	Disagree	0	0	1
+名前	Name	1	0	1
+名前の変更	Change Name	1	0	0
+名前入力	Enter Name	1	0	0
+名前変更	Change Name	1	0	1
+呪魔	Magic	1	0	0
+商品リスト取得エラー	Purchase Listing Acquisition Error	1	0	0
+回ガチャ	 Roll Gacha	1	0	0
+回想	Memories	1	0	0
+回想\nムービー	Memories\nMovies	1	0	0
+回想/ムービー	Memories/Movies	1	0	1
+回想するクエストを選択してください。	Please select a quest to reminisce over.	1	0	0
+回想するストーリーを選択してください。	Please select a story to reminisce over.	1	0	0
+図鑑	Collection	1	0	0
+固定パーティ	Fixed Party	0	0	0
+固定パーティのためリセットすることはできません。	Fixed parties cannot be reset.	0	0	0
+固定パーティのため設定することはできません。	This is a fixed party, so it cannot be set.	0	0	0
+報酬	Rewards	1	0	1
+報酬\n受け取り	Claim\nReward	0	0	1
+報酬ドロップ率UP	Reward Drop Rate Up	1	0	0
+報酬受け取り	Claim Rewards	1	0	0
+報酬受け取りあと 144日	Limit to Claims: 144 days	1	0	1
+報酬受け取りあと{0}	Limit to Claims: {0}	1	0	0
+報酬受取	Claim Rewards	1	0	1
+報酬受取期間は終了しました。	The period to claim this reward has ended.	1	0	0
+報酬詳細	Reward Details	1	0	1
+売り切れ	Sold out.	1	0	0
+売却	Sell	0	0	1
+売却しました。	Sold.	0	0	0
+売却するカードを選択してください。10枚までまとめて選択できます。カードを長押しで詳細を確認できます。	Select cards to sell. You can select up to 10 at once. Press on a card and hold to view its stats and info.	1	0	0
+売却できる金塊を所持していません。	You do not have any gold ingots to sell.	1	0	0
+売却カードが選択されていません。\n売却するカードを選択してください。	No cards have been selected to sell.\nPlease select a card to sell.	1	0	0
+売却確認	Confirm Sale	1	0	0
+変更内容は保存されません。\nよろしいですか？	Your changes have not been saved.\nProceed anyway?	1	0	0
+変更内容を保存してください。	Please save changes.	0	0	0
+変更内容を破棄します	Discarding changes.	1	0	0
+外部音楽プレイヤーのサウンドを優先再生します。	An external music player will play over in-game audio.	1	0	1
+外部音楽プレイヤーサウンド優先設定	External Music Player Sound Preference	1	0	1
+外部音楽プレイヤーサウンド設定を有効にしました。アプリを再起動後反映されます。	External music player sound settings have been enabled. This will be reflected in the app after restarting.	1	0	0
+外部音楽プレイヤーサウンド設定を解除しました。アプリを再起動後反映されます。	External music player sound settings have been disabled. This will be reflected in the app after restarting.	1	0	0
+天羽 奏	Kanade Amo	1	0	0
+失敗するまで強化	Enhance until failure.	1	0	1
+奇跡	Miracle	1	0	0
+完了	Complete	1	0	1
+実績	Achievements	1	0	1
+対戦相手	Opponent	1	0	1
+対戦相手が見つかりません。	Unable to find opponent.	0	0	0
+対戦者\n更新	Refresh	1	0	1
+対戦者を探す	Find Opponent	1	0	1
+対戦者を更新します。\n※対戦者を更新すると連勝数が\nリセットされます。\nよろしいですか？	Refreshing opponents.\n*Refreshing opponents will\nreset your consecutive win count.\nAre you sure?	1	0	0
+対戦者を更新します。\nよろしいですか？	Refreshing opponents.\nAre you sure?	1	0	0
+対戦者更新	Refresh	0	0	0
+対象のクエストはロック中です。「{0}」をクリアしてクエスト開放の案内を確認しましょう。	The target quest is locked. Clear "{0}" and view the guide on how to unlock the quest.	1	0	0
+封印	Seal	1	0	1
+専用パーティ	Special Party	1	0	1
+専用パーティを保存しました。	Special party saved.	0	0	0
+専用パーティを保存しました。\nこのパーティでプレイする場合は「OK」をタップしてください。\n※あとからこのパーティを編成しなおすことができます。	Special party saved.\nTap "OK" to play with this party.\n*It is possible to rebuild this party later.	0	0	1
+専用パーティを保存しました。\n支援カードが選択されていません。\n続けて、支援カード編成をおこないますか？	Special party saved.\nSupport cards have not been selected.\nWould you like to add support cards to your party now?	1	0	1
+専用パーティを編成したら「出撃」をタップしてください。	Once you've formed your party, tap "Attack."	0	0	0
+専用パーティを編成してください。	Please form a special party.	0	0	0
+専用パーティ編成	Special Party Build	1	0	1
+専用パーティ編成完了	Special party complete	1	0	0
+専用パーティ編成画面	Special Party Build	0	0	0
+小日向 未来	Miku Kohinata	1	0	0
+属性	Type	1	0	1
+属性ボーナス	Type Bonus	0	0	1
+属性相性	Affinity	0	0	1
+属性相性図	Affinity Chart	1	0	1
+属性（複数選択できます）	Type (1 or more)	0	0	1
+左右フリックでパーティを変更できます。パーティが決まったら「保存」および「出撃」をタップしてください。	Flick left or right to change parties. When you have decided on a party, tap "Save" and "Attack".	0	0	0
+左右フリックでパーティを変更できます。パーティが決まったら「保存」をタップしてください。	Flick left or right to change parties. When you have decided on a party, tap "Save".	0	0	0
+左右フリックでパーティを変更できます。パーティが決まったら「出撃」をタップしてください。	Flick left or right to change parties. When you have decided on a party, tap "Attack".	0	0	0
+巧	Dexterity	1	0	0
+巧属性は心属性に強く、力属性に弱い属性です。	Dexterity trumps Heart, but is vulnerable to Power.	1	0	0
+年齢が登録されていません。	Your age is not registered.	1	0	0
+年齢登録に失敗しました。	Age registration failed.	0	0	0
+年齢確認に失敗しました。	Age verification failed.	0	0	0
+引き継ぎによる付与	Gained from transfer	1	0	0
+引き継ぎによる消費	Used by transfer	0	0	0
+強く、弱い	Strongly, Weak	1	0	1
+強化	Enhancement	1	0	1
+強化するベースカードを選択してください。ベースカードを変更すると素材カードはリセットされます。カードを長押しで詳細を確認できます。	Select a base card to enhance. Changing base cards will reset materials. Press on a card and hold to view its stats and info.	0	0	0
+強化へ	Enhance	1	0	1
+強化や覚醒、限界突破時等に使用する通貨です。	This is currency to use for enhancing, awakening, and limit breaking cards.	1	0	0
+強化素材	Enhancers	1	0	1
+強化結果	Results	0	0	1
+後列	Rear	1	0	0
+後列3:ATK30%上昇	Rear 3: ATK Up 30%	1	0	0
+心	Heart	1	0	0
+心属性は技属性に強く、巧属性に弱い属性です。	Heart trumps Technique, but is vulnerable to Dexterity.	1	0	0
+必殺技	Special Attacks	1	0	1
+必殺技Lv	Special Attack Lv.	1	0	1
+必殺技Lv\n上昇確率	Special Attack Lv. Up\nChance	1	0	1
+必殺技Lv.はアップしませんでした。	Special Attack Lv. did not level up	1	0	0
+必殺技Lv上昇確率：	Special Attack Level Up Chance: 	1	0	0
+必殺技Lv上昇確率：{0}%	Special Attack Level Up Chance: {0}%	1	0	0
+必殺技と楽曲は発動時以外にパネルをタップすると発動の予約ができます。\n３つまで予約が可能で、再度同じパネルをタップすると解除もできます。	Tap track panels and special attacks to queue them.\nUp to 3 can be queued at once, and tapping them again will unqueue them.	1	0	0
+必殺技のクールタイム	Special Attack Cooldown	1	0	0
+必殺技の効果が変化します。\n内容をよく確認の上、上限解放を行なってください。	This will change the effectiveness of the Special Attack.\nPlease confirm the details thoroughly before proceeding with the Limit Unlock.	1	0	1
+必殺技は最大レベルです。	This special attack is at the maximum level.	1	0	0
+必殺技をうまく発動させることでバトルを有利に進めましょう。	Making good use of special attacks is the key to fighting effectively.	1	0	0
+必殺技をうまく発動させることでバトルを有利に進めることができます。	Making good use of special attacks is the key to fighting effectively.	1	0	1
+必殺技を発動すると、次に使用するまでに一定時間必要となり、\n再使用可能になるまでの秒数がパネル上に表示されます。	When you unleash a special attack, you must wait a fixed amount of time before it becomes usable again.\nA timer showing how much time is left will be displayed over the panel.	1	0	0
+必殺技パネル	Special Attack Panel	1	0	1
+必殺技パネルを１回タップして必殺技を発動させてみましょう。	Try tapping the special attack panel once to activate a special attack.	1	0	0
+必殺技名	Special Attack Name	1	0	0
+必殺技演出\n簡易設定	Special Attack\nAnimation Settings	1	0	1
+必殺技演出の簡易設定を解除しました。	Special Attack animations set to default.	1	0	0
+必殺技演出の簡易設定を設定しました。	Special Attack animations set to simple.	1	0	0
+必殺技演出簡易設定	Simple Special Attack Effects	1	0	1
+必要	Need	1	0	1
+必要Lv.が足りません。	Level not high enough.	1	0	0
+必要数：	Need:	0	0	1
+応援するッ！	Keep it up!	0	0	1
+怒	Rage	1	0	0
+怒属性は全ての属性に対して、与えるダメージも受けるダメージも多い属性になります。	Rage deals and receives extra damage from all other types.	0	0	0
+成人	Adult	1	0	0
+成功率:	Success:	1	0	1
+戦力詳細	Strength Details	1	0	1
+戦力詳細\nパーティ	Party	0	0	1
+戦力詳細\n支援カード	Support Cards	1	0	1
+戻る	Back	1	0	1
+所持	Owned	1	0	1
+所持SAポイント：	SA Points Owned:	1	0	1
+所持したことのあるカードの一覧を見ることができます。	You can see a list of all of the cards you have ever owned.	1	0	0
+所持しているアイテムの一覧をみることができます。	You can see a list of the items you have in inventory.	1	0	0
+所持しているカードの一覧を見ることができます。	You can see a list of the cards you have.	0	0	0
+所持アイテム	Inventory\nItems	0	1	1
+所持カードへ移動	Move Card to Inventory	1	0	1
+所持カード一覧	Inventory List	0	0	1
+所持上限に達したアイテムを購入しても、上限以上増えません。\n※上限を超えて入手したアイテムは「プレゼントボックス」に送られます。	Purchasing items which have reached the inventory limit\nwill not allow you to hold more than that.\n*Items exceeding the limit will be sent to your Present Box.	0	1	0
+所持上限に達するため、受け取ったアイテムは\n「プレゼントボックス」に送られました。	You will reach your inventory limit, so your\nclaimed items have been sent to your Present Box.	1	0	1
+所持可能なカード枠がいっぱいです。\nカード枠を拡張するか、カード枠を空けてください。	Your card inventory slots are full.\nPlease either expand or empty your card slots.	0	0	1
+所持数	Owned: 	1	0	1
+所持数:	Owned: 	1	0	0
+所持数オーバー	Inventory Full	0	0	0
+所持数上限に達した報酬はプレゼントボックスに送りました。	Rewards that exceed your inventory maximum are sent to your Present Box.	1	0	0
+所持数：	Owned: 	1	0	1
+所持数：{0}	Owned: {0}	1	0	0
+技	Technique	1	0	0
+技属性は体属性に強く、心属性に弱い属性です。	Technique trumps Body, but is vulnerable to Heart.	1	0	0
+挑戦中	Challenged	1	0	1
+挑戦中のエネミーはいません。	No enemy for challenge request available.	1	0	0
+挑戦可能なカオスビーストを選択してください。	Select a valid Chaos Beast.	0	0	0
+挑戦回数	Attempts	1	0	1
+挑戦報酬	Challenge	1	0	0
+挑戦期間外でした。	Challenge period ended.	1	0	1
+挑戦期間外のため出撃できません。	You cannot attack at this time.	0	0	0
+推奨Lv.	Rec. Lv.	1	0	1
+描画設定	Render Settings	1	0	1
+描画頻度を落とすことで電力消費を抑えます\n現在は「通常」に設定されています	Lowering the refresh rate will conserve battery life.\n It is currently set to Normal.	1	0	1
+提供割合	Drop Rate	1	0	1
+撃槍・ガングニール	Striking Spear Gungnir	1	0	1
+撤退	Retreat	1	0	1
+撤退する	Retreat	0	0	1
+支援カードに設定するシンフォギアカードを選択して、「決定」をタップしてください。カードを長押しで詳細を確認できます。	Select a Symphogear Card to make into a Support Card, then tap "Confirm." Press on a card and hold to view its stats and info.	1	0	0
+支援カードに選択されています。	This has been chosen as Support Card.	1	0	0
+支援カード編成	Support Cards	1	0	1
+支援カード編成へ	To Support Card Builds	1	0	1
+攻略情報	Strategy Guide	1	0	1
+救援\n要請	Aid\nRequest	1	0	0
+救援要請	Aid Request	1	0	1
+救援要請しました。	Aid Request sent.	1	0	0
+救援要請のエネミーはいません。	No enemy for support request available.	1	0	0
+敗北回数	Losses	0	0	1
+敵の名前が入ります	The opponent's name goes here.	1	0	1
+新しい	New	0	0	0
+新しいバージョンがあります	A new update is available.	1	0	0
+新しいバージョンのアップデートをおこなってください。	Please update to the new version.	0	0	0
+新しい順	New	0	0	0
+新たなカードを手に入れたいときはガチャに挑戦よ。\nあなただけのパーティで敵をやっつけちゃいましょう。	"If you want to get new cards, then you can try your luck at Gacha.\n Use your party to take down baddies."	1	0	0
+既に購入済みになります。	You have already purchased this.	1	0	0
+日	 	0	0	1
+昇順	Asc.	1	0	1
+暁 切歌	Kirika Akatsuki	1	0	0
+曜日限定クエストなどをプレイすることができます。	You can play day-exclusive and other quests.	0	0	0
+更新	Refresh	1	0	1
+書いてあることについてちょっとだけ説明するわね。	"Allow me to explain what's written."	0	0	0
+最大精度時のデータ	Data at Most Accurate Time	1	0	0
+最大精度時の目的地との距離	Destination Distance at Most Accurate Time	1	0	0
+最後に、あなた宛てにプレゼントが届いているみたいだから、確認してみてね。	"Also, it looks like you got a present, so be sure to check that out."	0	0	0
+最後に、ここまで頑張ったあなたにプレゼントよ。	"And finally, I have a little present for you."	0	0	0
+最新のゲームデータ({0})の\nダウンロードを{1}行います\n<color=red><size=18>※Wi-Fi接続での実行を推奨いたします</size></color>	The latest game data({0})\nwill be{1} downloaded.\n<color=red><size=18>*Using a Wi-Fi connection is recommended.</size></color>	1	0	0
+最新のゲームデータ({0})の\nダウンロードを行います\n<color=red><size=18>※Wi-Fi接続での実行を推奨いたします</size></color>	The latest game data({0})\nwill be downloaded.\n<color=red><size=18>*Using a Wi-Fi connection is recommended.</size></color>	1	0	0
+最終プレイ時間：	Final Play Time: 	1	0	1
+最高ダメージスコア	Highest Damage Score	1	0	1
+最高ダメージ報酬	Highest Damage	1	0	0
+月	 	0	0	1
+月読 調	Shirabe Tsukuyomi	1	0	0
+有利な属性に対してはクリティカルの発生確率が上昇します。	Critical hits will be more likely against types you have an advantage over.	1	0	0
+有効期限が過ぎたため「{0}」を使えません。	You cannot use「{0}」because its period of validity has expired.	1	0	0
+有効期限内のチケットがありません。\n「OK」タップで画面を再読み込みします。	You do not have any tickets that can be used currently.\nTap "OK" to reload screen.	1	0	0
+期間: {0}まで あと{1}	Period: {1} until {0}	0	0	0
+期間外	Period Ended	1	0	0
+期間限定で開放可能	Unlockable for a limited time.	1	0	0
+未受け取り	Unclaimed	1	0	1
+未成年の方は、ゲームの利用方法（利用時間等）を保護者の方とよく相談したうえで利用してください	Minors should be educated by their parents on how to use this game (including game time).\nPlease ask your parents / guardians before playing this game.	1	1	0
+未成年の方へ	To Minors	0	0	0
+未来が並行世界で出会った、もう１人の響。\n彼女が心を閉ざす理由とはッ！？	"Miku meets a Hibiki from another dimension.\n Why has she grown so bitter?!"	1	0	0
+未登録	Not yet registered.	1	0	0
+未設定	Not set	1	0	1
+未読でもスキップする	Skip unread text	0	0	1
+未開放	Locked	1	0	1
+未開放\nストーリー	Locked\nStory	0	0	0
+未開放のイベントイラストです。	This event illustration is locked.	1	0	0
+未開放まであと６時間	Unlocked in 6 hours	1	0	1
+未開放イベントを表示	Show Locked Events	1	0	1
+本アプリに関するご質問や不具合などのご報告をしていただくことができます。	You can ask questions or report problems with this app.	0	0	0
+本ゲームをプレイする際に、「利用規約」および「プライバシーポリシー」に\n同意していただく必要があります。\n「利用規約」「プライバシーポリシー」をご確認のうえ「規約に同意する」ボタンを押して下さい。	You must agree to the Terms of Service and Privacy Policy in order to play.\nPlease press Agree after reading the Terms of Service and Privacy Policy.	0	0	1
+本当によろしいですか？	Are you sure?	0	0	0
+本当に撤退しますか？	Are you sure you want to retreat?	1	0	1
+本日のボーナス	Today's Bonus	1	0	0
+本日の挑戦回数上限に達しています。	You have reached your maximum number of attempts for today.	1	0	0
+条件が設定されていないため削除できませんでした。	Could not delete because conditions were not set.	1	0	0
+条件に該当するクエストはありません。	No quests match your criteria.	0	0	1
+条件に該当するフレンドはいません。	No friends match your criteria.	0	0	1
+条件に該当するムービーはありません。	No movies match your criteria.	0	0	1
+条件を満たしていないため発動出来ません	You do not meet the activation requirements.	1	0	0
+検索した結果がここに表示されます。	Search results will be displayed here.	1	0	1
+検索する	Search	0	0	1
+極	Ultimate	1	0	1
+極クエストは極Lv.をMAXにした\nシンフォギアカードを集めると開放よ。	"Ultimate Quests aren't available yet."	1	0	0
+楽曲	Music	1	0	1
+楽曲Lv.がMAXになりました。	Your Track Lv. is at maximum.	1	0	0
+楽曲には「クールタイム」があり自動でカウントダウンされ、\nクールタイムが終了すると次の楽曲へ変更可能となります。	Tracks have a cooldown timer that counts down automatically.\nWhen the cooldown is finished, the next track can be activated.	1	0	0
+楽曲のLv.が最大です。これ以上強化できません。	Your Track Lv. is at maximum. You cannot enhance any more.	1	0	0
+楽曲のタイトルがはいります	Track title goes here.	0	0	1
+楽曲の切り替え	Change Track	0	0	0
+楽曲の選択	Select Track	1	0	0
+楽曲は所持しているだけで効果を発揮するから、好きな曲をセットするといいわね。	"A track's effects will become active just by selecting it, so pick your favorite tracks."	1	0	0
+楽曲を所持していません	You do not have this track.	1	0	0
+楽曲データ	Track Data	1	0	1
+楽曲パネル	Track Panel	1	0	1
+楽曲効果	Track Effect	1	0	1
+楽曲効果がはいります楽曲効果がはいります楽曲効果がはいります楽曲効果がはいります	Track effect goes here.	0	0	1
+楽曲強化	Track Enhancement	1	0	0
+楽曲強化に必要なゴールドが不足しています。	You lack the necessary gold for Track Enhancement.	1	0	0
+楽曲強化確認	Confirm Track Enhancement	1	0	0
+楽曲選択	Track Select	1	0	0
+標準画質	Standard Quality	1	0	1
+権利表記	Rights	0	0	1
+機種変更	Device Change	1	0	1
+機種変更\nコード発行	Generate\nTransfer Code	1	0	0
+機種変更に関するメニューです。	This is the transfer code menu.	1	0	0
+機種変更の前に必ずお読みください	Please read before changing.	0	0	1
+機種変更ガイド	Device Change Guide	1	0	1
+機種変更コード	Transfer Code	1	0	1
+機種変更コードの取り扱いについて	Regarding the handling of transfer codes:	1	0	1
+機種変更コードをコピーしました。	Transfer code copied.	0	0	0
+機種変更コード発行	Generate Transfer Code	1	0	1
+機種変更コード確認	Confirm Transfer Code	1	0	0
+機種変更時のデータ移行に必要なコードを発行することができます。	You can generate the codes needed to transfer data to a new device.	1	0	0
+次に、今表示されているメモリアカードを選んでみてくれるかしら。	"Tap on the Memoria card that's on your screen to select it."	1	0	0
+次のLv.到達時	Time to reach next Lv.	1	0	1
+次のランク報酬	Next Rank Reward	1	0	1
+次の獲得まで\nあと	Time Until Next: 	1	0	0
+次の獲得まで\nあとxx時間	Time Until Next: xx Hours	1	0	0
+次の達成報酬	Next Completion Rewards	1	0	1
+次の音声まで再生を続ける	Keep playing until next voice	1	0	1
+次は、パーティの編成ね。	"Now, let's build your party."	1	0	0
+次は【WAVE数】ね。これはバトル回数のことを指しているの。\nWAVE数3ってことは3回バトルがあるってことよ。	"Next, we have Wave. This shows how many battles there will be.\n Wave 3 means that there will be three battles."	1	0	0
+次へ	Next	1	0	1
+次回購入可能まで\nあと	Next Purchase In: 	1	0	0
+次回連勝ボーナス	Next Bonus	0	0	1
+歌唱石	Song Stone	1	0	1
+歌唱石\n利用履歴	Song\nStone Log	1	0	1
+歌唱石(購入分)	Song Stones (Amount Purchased)	1	0	0
+歌唱石が不足しています。\n歌唱石を購入しますか？	Not enough Song Stones.\nPurchase Song Stones?	1	0	1
+歌唱石で手に入れたプレゼント一覧です。プレゼントの個別受け取りと、一括受け取りができます。	This is a list of presents obtained by spending Song Stones. You can claim presents individually or all at once.	1	0	0
+歌唱石はガチャなどで使用できます。	Song Stones can be used for Gacha, among other things.	1	0	0
+歌唱石を<color=orange>{0}個</color>使用してコンティニューします\n所持歌唱石：{1}	Use <color=orange>{0}</color> Song Stones to continue.\nAvailable Song Stones: {1}	0	0	0
+歌唱石を<color=orange>{0}個</color>使用してコンティニューしますか？\n所持歌唱石：{1}	Will you use <color=orange>{0}</color> Song Stones to continue?\nAvailable Song Stones: {1}	0	0	0
+歌唱石を<color=orange>{0}個</color>使用してコンティニューしますか？\n所持歌唱石：{1}\n<color=red>※バトルシーンの直接再生では通信しません※</color>	Will you use <color=orange>{0}</color> Song Stones to continue? \nAvailable Song Stones: {1} \n<color=red>*Connection will not be made when battle scenes are directly playing.*</color>	1	0	0
+歌唱石を{0}消費して\n{1}回ガチャをまわします。\nよろしいですか？	Consume {0} Song Stones to do the\n{1} Roll Gacha.\nAre you sure?	1	0	0
+歌唱石を使う	Use	0	0	1
+歌唱石を購入	Purchase Song Stones	1	0	1
+歌唱石を１個使用してコンティニューしますか？	Will you use 1 Song Stone to continue?	0	0	1
+歌唱石不足	Insufficient Song Stones	1	0	0
+歌唱石利用履歴	Song Stone Log	1	0	1
+歌唱石利用規約	Song Stone User Agreement	1	0	1
+残APが、現在のプレイヤーレベルの最大APを超えているため「AP回復」を使えません。	You cannot recover your AP because your AP already exceeds the maximum for the current player level.	1	0	0
+残CPが、最大値を超えているため「CP回復」を使えません。	You cannot use CP Recovery because your CP already exceeds the maximum.	1	0	0
+残EPが、最大値を超えているため「EP回復」を使えません。	You cannot use EP Recovery because your EP already exceeds the maximum.	1	0	0
+毎回異なる「特殊ルール」に基づいて、全国のプレイヤーと対戦することができます。	You can battle with other players worldwide with special rules that change each time.	1	0	0
+気になるシチュエーションのカードは手に入れて見ておきたいわね。	"I can't wait to see the quests tied to my favorite cards."	0	0	0
+気絶	Faint	1	0	1
+決定	OK	0	0	1
+注意事項	NOTICE	0	0	1
+消費AP	AP Cost	1	0	1
+消費CPを変更することで、バトルに補正がかかります	The battle will be adjusted accordingly based on the amount of CP used.	1	0	1
+消費することによりガチャやショップでのアイテムの購入、各種スタミナの回復等を行うことができるアイテムです。	Consuming this item will allow you to purchase Gacha and items at the shop, or refill your stamina.	0	0	0
+無料	Free	1	0	0
+特別な編成で挑むバトルのため\n極Ptは獲得できません。	You are using a special partyfor this battle,\nso you cannot receive Ultimate Points	1	0	0
+特商法/資金決済法に基づく表示	Displayed in compliance with the Act on Specified Commercial Transactions/Settlement Law	1	0	1
+特商法／資金決済法に基づく表示	Displayed in compliance with the Act on Specified Commercial Transactions/Settlement Law	1	0	1
+特殊ルール	Special Rules	1	0	1
+特殊ルールのLv.上限オーバーです。	This is over the level cap via special rules.	1	0	0
+特殊ルールのコスト上限オーバーです。	This is over the cost cap via special rules.	1	0	0
+特異災害対策機動部二課	Special Disaster Response Team, Section 2	1	0	1
+状態の為スキルが使えません	Status effects are preventing skill use.	1	0	0
+状態異常系	Status Ailment	1	0	1
+狂化	Berserk	1	0	1
+獲得%：	Percent obtained:	1	0	0
+獲得EXP	EXP	0	0	1
+獲得アイテム	Items Received	1	0	1
+獲得数：	Obtained: 	1	0	0
+獲得数：\n獲得%	Obtained: \n percent obtained	1	0	0
+獲得日時　	Date obtained　	1	0	0
+獲得日時　{0}	Date obtained {0}	1	0	0
+獲得箇所	Place obtained	1	0	1
+獲得箇所（複数選択できます）	Place obtained (Multiple selections possible)	1	0	1
+獲得経験値{0}倍！	EXP gained x{0}!	0	0	0
+現在の 緯度	Current Latitude	1	0	0
+現在の所持数	Current Amount Owned	1	0	1
+現在チェックインできるミッションはありません。	There are no missions you can currently check in to.	1	0	0
+現在利用可能なガチャはありません。	There are no Gacha available at this time.	1	0	0
+現在購入中です。期間終了5日前から継続購入することができます。	This is currently on sale. You can continue purchasing this until 5 days before the sales period ends.	1	0	0
+現在集計中	Currently calculating	1	0	0
+現在：	Current: 	1	0	1
+現時点で最大です	This is the current maximum.	1	0	0
+環境音	Ambience	1	0	1
+生年月日エラー	Birthdate Error	1	0	0
+生年登録	Register Birthdate	1	0	0
+用途	Use	0	0	1
+画質を低画質に設定しました。	Image quality set to low.	0	0	0
+画質を高画質に設定しました。	Image quality set to high.	0	0	0
+画面をより高画質に表示します。高画質に設定すると、\n動作が遅くなったり、バッテリーの消費が早くなる可能性が\nあります。	This setting will enhance the image resolution. High-resolution may cause slower performance and shortened battery life.	1	0	1
+発動済みです	Activation Complete.	1	0	0
+発見者	Discovered by 	1	0	0
+発見者：	Discovered by:	1	0	1
+登録年齢確認	Verify Age	0	0	0
+監修\n\n\n\n\n\nスペシャルサンクス\n	Supervision\n\n\n\n\n\nSpecial Thanks\n	0	0	1
+目的地として設定した値:緯度	Set Destination Value: Latitude	1	0	0
+目的地との距離	Destination Distance	1	0	0
+目的地と現在地の比較を行なうページです	This page compares device location with the set destination.	1	0	0
+目的地の経度緯度	Destination Coordinates	1	0	0
+目的地名	Destination Name	1	0	0
+相手のフォロワー人数がいっぱいのため、フォローできません。	This person already has the maximum number of followers.	1	0	0
+省エネ	Power Saving	1	0	1
+着せ替え一覧	Outfit List	0	0	1
+着せ替え一覧に衣装が追加されました。	Clothes added to outfit list.	0	0	0
+睡眠	Sleep	1	0	1
+知	Intelligence	1	0	0
+知属性は力属性に強く、体属性に弱い属性です。	Intelligence trumps Power, but is vulnerable to Body.	1	0	0
+確　認	Confirm	1	0	0
+確定枠のカードが選択されていません。\n確定枠のカードを選択してください。	No cards selected within parameters.\nPlease select cards that are within parameters.	1	0	0
+確認	Confirm	1	0	1
+私からメモリアカードをプレゼントしておいたわ。\nあなたへの特別サービスよん。	"Here, I'll give you a special present.\n It's a Memoria card."	0	0	0
+称号	Title	1	0	0
+称号変更	Change Title	1	0	1
+種族:	Class:	1	0	1
+空スロット	Empty Slot	1	0	1
+立花 響	Hibiki Tachibana	1	0	0
+端末のバイブレーション機能でバトル終了時をお知らせします。	Your device will vibrate to notify you when battles end.	0	0	1
+端末設定で課金が制限されています。	Billing has been blocked on your device settings.	1	0	0
+第{0}回	No. {0}	1	0	0
+第{0}回 チャレンジカップ	Challenge Cup {0}	0	0	0
+第{0}回 バトルアリーナ	Battle Arena {0}	0	0	0
+精度	Accuracy	1	0	0
+精錬	Finesse	1	0	0
+素材\n一括選択	Batch Select	1	0	1
+素材が足りません。	Not enough materials.	1	0	0
+素材にするカードを選択してください。10枚までまとめて選択できます。カードを長押しで詳細を確認できます。	Select a material card. Up to 10 can be selected at once. Press on a card and hold to view its stats and info.	1	0	0
+素材にするカードを選択してください。ベースカードと同じカードを素材にすることができます。カードを長押しで詳細を確認できます。	Select a card to use as a material. Two of the same base card can be used as a material. Press on a card and hold to view its stats and info.	1	0	0
+素材のみ	Materials	1	0	1
+素材カードが選択されていません。素材にするカードを選択してください。	No material card has been selected. Please select a card to use as a material.	1	0	0
+素材カードをふくむ	Include Material Cards	1	0	1
+素材カードを選択してください。	Select materials.	0	0	0
+素材カードを選択してください。カードをタップすると入替えができます。カードを長押しで詳細を確認できます。	Select a material card. Cards can be switched out by tapping on them. Press on a card and hold to view its stats and info.	1	0	0
+素材選択	Select Material	1	0	1
+終了	End	0	0	0
+終了したバトルはありません。	There are no completed battles.	1	0	0
+終了しない	Don't Close	1	0	1
+終了する	Close	0	0	1
+終了まで あと{0}	Ends in: {0}	0	0	0
+終了まで{0}	{0} Remaining	1	0	0
+終了まであと0秒	Ends in 0 seconds.	1	0	1
+終了まであと２日	Ends in 2 Days	0	0	1
+経度	Longitude	1	0	0
+結果	Results	1	0	1
+絞り込み	Filter	0	0	1
+絞り込み:	Filter:	0	0	0
+絞り込み:0	Filter: 0	0	0	1
+絞り込み:{0}	Filter: {0}	0	0	0
+絶技	Charge Skill	1	0	1
+絶技自動発動設定\n(バトルアリーナ)	Auto Charge Skill\n(Battle Arena)	1	0	1
+絶技自動発動設定\n(バトルアリーナ以外)	Auto Charge Skill\n(except Battle Arena)	1	0	1
+総ダメージ	Damage	0	0	1
+編成	Party	1	0	1
+編成する	Build	0	0	1
+編成せず出撃	Attack	0	0	1
+編成中	Party Effects: 	1	0	1
+編成効果 :	Effects: 	0	0	1
+編曲 :	Arr.:	0	0	1
+編曲 ：	Arrange.:	1	0	1
+編曲：	Arrange.:	1	0	0
+緯度	Latitude	1	0	1
+繁体字	Chinese (Traditional)	1	0	0
+聖遺物	Relic	0	0	0
+自分の名前が入ります	Your name goes here.	1	0	1
+自動メッセージ速度	Auto Text Speed	0	0	1
+英語	English	1	0	0
+衣装	Outfit	1	0	1
+表示するアイテムがありません。	There are no items to display.	1	0	1
+表示できるイベントイラストがありません。	No event illustrations to show.	0	0	1
+表示切替	Switch View	1	0	1
+表示変更	Sort by	0	0	1
+表示言語	Language	1	0	0
+表示言語切り替え	Change Language	1	0	0
+装備する	Equip	0	0	1
+装備する楽曲を変更できます。	You can change equipped songs.	1	0	0
+装備中	Equipped	1	0	1
+装備可能キャラクター	Compatible Characters	1	0	1
+装者	Wielder	1	0	0
+装者たちは発動することで様々な効果を発揮する「必殺技」を持っています。	Wielders can also activate special attacks that have a variety of effects.	1	0	0
+装者で絞り込み（複数選択できます）	Wielder (1 or more)	0	0	1
+装者のHPが0になると「戦闘不能」になります。	If the HP of a Symphogear wielder falls to 0, they will be knocked out (KO'd).	1	0	0
+装者やエネミーには属性があり、\n有利属性から不利属性への攻撃は多くのダメージをあたえることができます。	All characters have types, and if the attacker is of a type that their target is weak to, more damage will be dealt.	1	0	0
+規約に同意する	Agree	0	0	1
+規約への同意	Agree to Terms	1	0	0
+視聴ムービー	Movies	0	0	0
+覚醒	Awaken	1	0	1
+覚醒\nボーナス	Awaken\nBonus	0	0	1
+覚醒\n素材	Awaken	1	0	0
+覚醒するとパッシブスキルの効果がUPします。さらにカードごとにパラメータボーナスがあります。	Awakening a card increases the effects of its passive skills. Each card will also receive stat bonuses.	1	0	0
+覚醒するベースカードを選択してください。ベースカードを変更すると素材カードはリセットされます。カードを長押しで詳細を確認できます。	Select a base card to awaken. Changing base cards will reset materials. Press on a card and hold to view its stats and info.	0	0	0
+覚醒ボーナス	Awaken Bonus	1	0	1
+覚醒レベルが最大です。	This card’s Awaken Level is at the maximum.	1	0	0
+覚醒可	Ready	1	0	1
+覚醒段階	Awaken Level	1	0	1
+覚醒素材	Awaken Material	1	0	1
+親権者同意	Parental Controls	1	0	0
+解像度	Resolution	1	0	1
+解像度変更	Change Resolution	1	0	1
+解放可	Ready	1	0	1
+解放回数：	Times Unlocked:	1	0	1
+言葉切り替え	Change Language	1	0	0
+言語切り替え	Language	0	0	0
+言語切り替えが完了しました。\n「OK」をタップするとアプリが再起動します。	Language changed.\nTap OK to restart the app.	0	0	0
+言語切り替え完了	Language changed	1	0	0
+討伐報酬	Hunt	0	0	0
+設定	Settings	1	0	1
+設定すると、月の課金額が¥100,000到達、\nまたは超えた場合に確認することができます。	This setting will cause the app to ask for confirmation when\nin-app purchases reach or exceed ¥100,000.	1	0	1
+設定するプレイヤーアイコンを選択してください。プレイヤーアイコンを長押しで詳細を見ることができます。	Please select a Player Icon to use. Press and hold to view info.	0	0	0
+設定するプレートを選択してください。	Select a plate.	0	0	0
+設定する称号を選択してください。	Please select a title to use.	0	0	0
+該当するカードを所持していません。	Empty	0	0	1
+該当するプレイヤーアイコンを所持していません。	You do not have this player icon.	0	0	1
+該当する着せ替えを所持していません。	You don't own any matching outfits.	1	0	1
+該当する称号を所持していません。	You do not have this title.	0	0	1
+詳細	Info	0	0	1
+詳細情報は<u><b><color=white>公式Twitter</color></b></u>(または<u><b><color=white>公式サイト</color></b></u>)にてお知らせいたします。	Check our <u><b><color=white>official Twitte</color></b></u> or <u><b><color=white>homepage</color></b></u> for more information.	0	0	1
+誕生日	Birthday	1	0	1
+誕生日の設定	Set Birthday	1	0	0
+誕生日を設定すると\n特別なボイスを聴けることがあります。	You can hear a special Voice line\n if you set your birthday.	0	0	1
+誕生日設定	Set Birthday	1	0	1
+誠に申し訳ございませんが、アクセスしようとしたページが見つかりませんでした。	We apologize, but the page you are trying to access could not be found.	0	0	0
+説明をスキップしますか？	Skip explanation?	0	0	0
+説明テキスト	Explanation Text	1	0	1
+説明文	Notes	0	0	1
+説明文言	Notes	0	0	1
+課金上限額エラー	Billing Maximum Error	1	0	0
+警告	Warning	1	0	0
+貢献報酬	Contribution	1	0	0
+販売中商品がありません。	There is nothing available for purchase.	1	0	0
+購入	Purchase	1	0	1
+購入できるアイテムがありません。	There are no items that you can purchase.	1	0	1
+購入は必ず電波状態のよいところでおこなってください。	Be absolutely sure that you are in a location with a strong connection before making a purchase.	1	0	1
+購入をキャンセルしました。	Purchase cancelled.	0	0	0
+購入エラー	Purchase Error	1	0	0
+購入上限に達したため、これ以上購入できません。	You have reached your purchasing limit and cannot purchase any more.	1	0	0
+購入処理が正常に終了しませんでした。	There were problems with the transaction, and it could not complete.	1	0	0
+購入分	Purchase Amount	1	0	1
+購入分残高	Purchase Balance	1	0	1
+購入可能数	Purch. Limit	1	0	1
+購入可能期間外となりました。	This is no longer available for purchase.	1	0	0
+購入完了	Purchase Complete	1	0	0
+購入時に49個の歌唱石（有償）を受け取り、次の日から29日間ログインボーナスとして5個の歌唱石（無償）を受け取ることができるアイテムです。	At the time of purchase, you will receive 49 Song Stones (paid) and starting the next day, for the next 29 days, you will receive 5 Song Stones (free) as a daily login bonus.	1	0	0
+購入時に{0}個の歌唱石(有償)を受け取り、カードを保存できる倉庫枠を{1}枠拡張します。\n倉庫は最大{2}枠まで拡張可能です。	When purchased, you will receive {0} Song Stones and expand the number of cards you can store to {1}.\nYour storage can be expanded to a maximum of {2}.	1	0	0
+購入期限が過ぎてしまっているため、購入できません。	You cannot purchase this because you have exceeded your spending limit.	1	0	0
+購入画面	Purchase Screen	1	0	0
+購入確認	Confirm Purchase	1	0	0
+購入結果	Results	0	0	0
+購入金額	Price	0	0	1
+超	Super	1	0	1
+超覚醒	Super Sense	1	0	1
+超覚醒\n素材	Super Sense	1	0	1
+超覚醒　(対象となるシンフォギアカードを表示します)	Super Sense (shows eligible Symphogear cards)	0	0	1
+超覚醒できる条件に達していません。	Does not meet the requirements.	0	0	0
+身に纏う者の感情や想いに共振・共鳴し、\n旋律を奏でる機構が内蔵されているのが最大の特徴。\nその旋律に合わせて装者が歌唱することにより、\nシンフォギアはバトルポテンシャルを相乗発揮していく。\n\nシンフォギア・システムには、\n総数301,655,722種類のロックが施されており、\n装者の技量、そのバトルスタイルに応じて\n系統的、段階的に限定解除される構造となっている。\n\n戦記絶唱シンフォギアGX公式HPより	Its most notable trait is an internal mechanism that resonates\nwith the wielder's thoughts and emotions by playing a melody.\nIf the wielder sings along with this melody,\nthe Symphogear will synergize with them and\nmanifest its abilities in battle .\n\nThe Symphogear System has a total of 301,655,722 locks applied to it,\nwhich are unlocked in stages based on the wielder's combat ability\nand battle style.\n\nTaken from the 'Symphogear GX' Official Homepage	1	0	0
+近日実装予定です	Implementation coming soon.	1	0	0
+返金について	Regarding Refunds	1	0	0
+送信	Send	1	0	1
+送信データが処理されませんでした。	Data could not be sent.	0	0	0
+送信データに問題があったため処理を続行できません。	There was a problem with your connection and the process could not be carried out.	1	0	0
+送信データに異常がみられたため処理を続行できません。	There was a problem with the data received, so the process could not be carried out.	1	0	0
+通信エラー	Connection Error	1	0	0
+通信環境が不安定のため、しばらくお待ち下さい。	There is an issue with your connection. Please wait.	1	0	0
+通常\nステータス	Regular\nStatus	0	0	0
+通常ステータス	Regular Status	1	0	1
+通知	Notification	1	0	1
+連れていったプレイヤーをフォローしますか？	Do you want to follow the player you brought along?	1	0	1
+連勝ボーナス	Streak Bonus	1	0	1
+連勝ボーナスまで	Wins Until SB	0	0	1
+連勝数	Streak Count	1	0	1
+連勝継続時間	Streak Duration	1	0	1
+連打防止フィルター\nなんかロード用の画像はいるかも	Consecutive Hit Filter\nMight need a picture for the loading screen.	1	0	1
+連携	Link	1	0	1
+進捗度	Stage	0	0	1
+進行度	Progress Rate	1	0	1
+遊び方	How to Play	1	0	1
+運営から\nお客様へ	Message from\nStaff	1	0	1
+運営からお客様へ	Message from the staff	1	0	0
+運営への\nご意見	Contact us.	1	0	1
+運営へのご意見	Opinions for management	1	0	0
+過去\nランキング	Past\nRanking	0	0	1
+過去3ヶ月間の歌唱石の利用履歴をみることができます。	You can see up to 3 months of your Song Stone use history.	1	0	0
+過去イベントストーリー開放	Unlock Past Event Stories	1	0	0
+達人	Expert	1	0	0
+達成P	Achievement P	1	0	1
+達成報酬	Completion Rewards	1	0	1
+選択したフレンドのリーダースキルのみ適用されます。\nフレンドはバトルに参加しません。	Only the selected Friend's Leader Skill will be applied.\nThe Friend will not join the battle.	1	0	1
+選択してください	Select your region.	1	0	0
+選択できるカードがありません。	No cards to select.	0	0	0
+選択中	Equipped	1	0	1
+選択中のシンフォギアカードに、この楽曲は装備できません。	The selected Symphogear Card cannot equip this track.	1	0	0
+選択確認	Confirm Selection	1	0	0
+選択肢でスキップ解除	Stop skipping at choices	1	0	1
+重要な\nお知らせ	Important\nInfo	1	0	1
+重要なお知らせ	Important Notifications	1	0	0
+金塊一括売却	Sell Gold Ingots	1	0	1
+錬成効果	Alchemy Effects	1	0	1
+錬成効果スロット数:	Alchemy Slots:	0	0	1
+錬成強化合計Lv.	Total Alchemy Lv.	1	0	1
+錬金術師	Alchemist	1	0	0
+鍛錬/古代	Training/Ancient	1	0	0
+閉じる	Close	0	0	1
+開催期間が終わってしまったイベントのストーリーをプレイすることができる、「ストーリー開放チケット」をプレゼントボックスに入れておくわね。	"I put a Story Unlock Ticket in your Present Box. You can use it to play event quests that are already finished."	0	0	0
+開催期間が終了しました。	The availability period has ended.	1	0	0
+開催期間外です	This is not active	1	0	0
+開催期間外です。	Battle is not open.	1	0	0
+開放された楽曲の一覧を見ることができます。選択した楽曲は自動再生されます。	You can see a list of all unlocked tracks. Selected tracks will play automatically.	1	0	0
+開放しました。	Unlocked.	0	0	0
+開放する	Unlock	0	0	1
+開放できる{0}がありません	No {0} were available to unlock.	1	0	0
+開放まで あと{0}	Unlocked in: {0}	1	0	0
+開放中	Now open	1	0	0
+開放条件	Unlock Requirements	1	0	1
+開放済	Unlocked	1	0	1
+降順	Desc.	1	0	1
+限界突破	Limit Break	1	0	1
+限界突破\n可能	Ready	0	0	1
+限界突破 G-beat（IGNITED arrangement） off vocal	Limit Break G-beat (IGNITED arrangement) off vocal	1	0	1
+限界突破することでカードの最大Lv.の上限値があがります。シンフォギアカードは必殺技の効果があがります。メモリアカードはパッシブスキルの効果があがります。	Limit Breaking a card increases its maximum Lv. Symphogear cards have Special Attack effects, while Memoria Cards have passive skill effects.	0	0	0
+限界突破するベースカードを選択してください。ベースカードを変更すると素材カードはリセットされます。カードを長押しで詳細を確認できます。	Select a base card to limit break. Changing base cards will reset materials. Press on a card and hold to view its stats and info.	0	0	0
+限界突破段階を満たしていません。	Limit Break has not yet been reached.	1	0	0
+限界突破素材	Material	0	0	1
+限界突破補助ツール	Support Tool	0	0	1
+限突可	Ready	1	0	1
+陣形	Formation	1	0	1
+陣形Lv.	Formation Lv.	1	0	1
+陣形のLv.が最大です。これ以上強化できません。	Your formation Lv. is at maximum. You cannot enhance any more.	1	0	0
+陣形の選択及び強化ができます。	You can select and enhance battle formations.	1	0	0
+陣形を選択してください。	Select a Formation.	0	0	0
+陣形効果　　　：	Form. Effects: 	0	0	1
+陣形名	Formation Name	1	0	1
+陣形強化	Enhance	1	0	1
+陣形強化に必要なアイテムが不足しています。	You lack the necessary items for formation enhancement.	1	0	0
+陣形強化に必要なゴールドが不足しています。	You lack the necessary gold for formation enhancement.	1	0	0
+陣形画面	Formation screen	1	0	0
+難易度選択	Difficulty	0	0	1
+雪音 クリス	Chris Yukine	1	0	0
+電波の良いところで\n再度お試しください。	Please go somewhere with a better connection and try again.	1	0	0
+非表示	Hide	0	0	1
+韓国	Korea	1	0	0
+韓国語	Korean	1	0	0
+音量	Volume	1	0	1
+順位報酬	Ranking Rewards	1	0	1
+頑張っているみたいね。\nいくつかの機能が開放されたから、改めてクエストについて紹介するわ。	Wow, looks like you're doing really well.\nA few new features have been unlocked, so how about I tell you a little more about quests?	1	0	0
+風鳴 弦十郎	Genjuro Kazanari	1	0	0
+風鳴 翼	Tsubasa Kazanari	1	0	0
+香港	Hong Kong	1	0	0
+高度	Altitude	1	0	0
+高画質	High Quality	1	0	1
+高画質版のムービーをダウンロードします	Download the high-quality movie	0	0	0
+高画質版は標準画質版よりもデータ量が多いため\nWi-Fi環境でのダウンロードをおすすめします。	The high-quality version is larger than the standard one,\nso downloading over Wi-Fi is recommended.	1	0	0
+高画質設定	High-Res.	0	0	1
+高画質設定に失敗しました。	Failed to set image quality to high.	1	0	0
+高画質設定は、[ホーム] > [メニュー] > [オプション] > [その他]から、\nあとで変更することができます。	High-resolution settings can be changed from [Home] > [Menu] > [Option] > [Other], and changed at a later time.	1	0	0
+高解像度設定	High Resolution	1	0	0
+魅了	Charm	1	0	1
+魔法少女事変	Magical Girl\nIncident	0	1	1
+麻痺	Paralysis	1	0	1
+（その他）	(Other)	0	0	1
+１日１回だけ再生	Play once per day.	1	0	1
+１３年前の国連総会にて認定された特異災害の総称。\n\n形状に差異が見られ、\n一部には兵器のような攻撃手段が備わっているが、\n全てのノイズに見られる特徴として――\n\n〇人間だけを襲い、接触した人間を炭素転換する。\n〇一般的な物理エネルギーの効果を減衰?無効とする。\n〇空間からにじみ出るように突如発生する。\n〇有効な撃退方法はなく、\n\\u3000同体積に匹敵する人間を炭素転換し、自身も炭素の塊と崩れ落ちる以外には、\n\\u3000出現から一定時間後に起こる自壊を待つしかない。\n〇生物のような形態から、\n\\u3000過去にコミュニケーションを取る試みも進められたがいずれも失敗。 \n\\u3000意思の疎通や制御、支配といったものは不可能であると考えられる。\n\n…などが挙げられている。\n\n戦記絶唱シンフォギアG公式HPより	Thirteen years ago, the United Nations General Assembly classified the Noise as a "special disaster."\n\nThey have been seen taking various forms, some outfitted with weaponized means of attack,\nbut all share the following characteristics:\n\n-They assault only human beings, rendering their bodies into carbonized ash on contact.\n-They are generally capable of attenuating and negating physical energy.\n-They manifest suddenly out of thin air, phasing into existence.\n-There are no effective means to repel a Noise attack.\n\\u3000Matching humans in size, they render them into lumps of carbon along with themselves,\n\nand even if they don’t do that, they will disintegrate after a set period of time.\n-They take on forms akin to living creatures,\n\\u3000and although communication attempts were able to progress in the past, they all ended in failure.\n\\u Understanding, controlling or even guiding their intentions are thought to be impossible.\n\n...that about sums them up.\n\nTaken from the 'Symphogear G' Official Homepage	1	0	0
+？？？	???	0	0	0
+ﾃﾞﾌｫﾙﾄ\nに戻す	Reset to\nDefault	1	0	1

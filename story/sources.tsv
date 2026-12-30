@@ -1,0 +1,48 @@
+source_id	priority	type	state	credit	scene_credit
+fix	0	hand edit	ok	Corrections by Project BURST.	
+official_en	1	official	ok	Official English script of Symphogear XD Unlimited (Global release, Pokelabo), as kept in the XDU web player data (unlimited.poweris.moe). Property of the rights holders.	
+fan_web_eng	2	fan	ok	Fan translation by YameteTomete (EV14, EV15, EV35, EV56, EV106 and memoria chapters), from the XDU web player data (unlimited.poweris.moe).	Fan translation: YameteTomete
+author_kamihikouki	3	fan	ok	Fan translation by Kamihikouki (https://www.youtube.com/@kmhk2212), from the translator's own text (Project BURST).	Fan translation: Kamihikouki\nyoutube.com/@kmhk2212
+added_kamihikouki	4	fan	ok	Added by Project BURST (not in Kamihikouki's own text).	Fan translation: Kamihikouki
+fan_badstion	5	fan	ok	Fan translation of MA3.5 by BADstion, from the BADstion team's translation files (https://www.youtube.com/@badstion7638).	Fan translation: BADstion
+fan_badstion_531gopen	6	fan	ok	Fan translation by BADstion/531gopen, from the BADstion team's translation files (https://www.youtube.com/@badstion7638).	Fan translation: BADstion/531gopen
+fan_badstion_balentine	7	fan	ok	Fan translation by BADstion/Balentine, from the BADstion team's translation files (https://www.youtube.com/@badstion7638).	Fan translation: BADstion/Balentine
+fan_badstion_eri	8	fan	ok	Fan translation by BADstion/eri, from the BADstion team's translation files (https://www.youtube.com/@badstion7638).	Fan translation: BADstion/eri
+fan_badstion_gordof	9	fan	ok	Fan translation by BADstion/gordof, from the BADstion team's translation files (https://www.youtube.com/@badstion7638).	Fan translation: BADstion/gordof
+fan_badstion_sonocchi	10	fan	ok	Fan translation by BADstion/Sonocchi, from the BADstion team's translation files (https://www.youtube.com/@badstion7638).	Fan translation: BADstion/Sonocchi
+fan_badstion_sushirism	11	fan	ok	Fan translation by BADstion/Sushirism, from the BADstion team's translation files (https://www.youtube.com/@badstion7638).	Fan translation: BADstion/Sushirism
+fan_badstion_the_masked_translator	12	fan	ok	Fan translation by BADstion/The Masked Translator, from the BADstion team's translation files (https://www.youtube.com/@badstion7638).	Fan translation: BADstion/The Masked Translator
+fan_badstion_white_knight	13	fan	ok	Fan translation by BADstion/White Knight, from the BADstion team's translation files (https://www.youtube.com/@badstion7638).	Fan translation: BADstion/White Knight
+fan_badstion_zoid9000	14	fan	ok	Fan translation by BADstion/zoid9000, from the BADstion team's translation files (https://www.youtube.com/@badstion7638).	Fan translation: BADstion/zoid9000
+fan_badstion_7thspacevelocity	15	fan	ok	Fan translation by BADstion/7thspacevelocity, from the BADstion team's translation files (https://www.youtube.com/@badstion7638).	Fan translation: BADstion/7thspacevelocity
+fan_badstion_chariotdunord	16	fan	ok	Fan translation by BADstion/chariotdunord, from the BADstion team's translation files (https://www.youtube.com/@badstion7638).	Fan translation: BADstion/chariotdunord
+fan_tumblr_yametetomete	17	fan	ok	Fan translation by YameteTomete (SI2-31, SI2-35), posted on Tumblr (7thspacevelocity.tumblr.com).	Fan translation: YameteTomete
+fan_sushirism_ma35	18	fan	ok	Fan translation of MA3.5 by Sushirism (BADstion), MEGA document.	Fan translation: Sushirism (BADstion)
+fan_sushirism_ev128	19	fan	ok	Fan translation of EV128 by Sushirism, YouTube captions.	Fan translation: Sushirism
+fan_cinnamoki_si2	20	fan	ok	Fan translation of SI2-188 and SI2-189 by Cinnamoki, YouTube captions.	Fan translation: Cinnamoki
+fan_tumblr_badstion_7thspacevelocity	21	fan	ok	Fan translation of memoria chapters by BADstion/7thspacevelocity, posted on Tumblr (7thspacevelocity.tumblr.com).	Fan translation: BADstion/7thspacevelocity
+fan_tumblr_badstion_chariotdunord	22	fan	ok	Fan translation of SI2-22 by BADstion/chariotdunord, posted on Tumblr (chariotdunord.tumblr.com).	Fan translation: BADstion/chariotdunord
+caption_cinnamoki	23	fan	ok	English captions by Cinnamoki (https://www.youtube.com/@cinnamoki).	Fan translation: Cinnamoki\nyoutube.com/@cinnamoki
+caption_sushirism	24	fan	ok	English captions by Sushirism (https://www.youtube.com/@sushirism5182).	Fan translation: Sushirism\nyoutube.com/@sushirism5182
+revised_caption_cinnamoki	25	fan	ok	English captions by Cinnamoki (https://www.youtube.com/@cinnamoki). Wording revised by Project BURST.	Fan translation: Cinnamoki / Revisions: Project BURST\nyoutube.com/@cinnamoki
+ocr_badstion_531gopen	26	fan	ok	Fan translation by BADstion/531gopen, from the English subtitles of BADstion's YouTube videos (https://www.youtube.com/@badstion7638), recovered by OCR (Project BURST).	Fan translation: BADstion/531gopen\nyoutube.com/@badstion7638
+ocr_badstion_gordof	27	fan	ok	Fan translation by BADstion/gordof, from the English subtitles of BADstion's YouTube videos (https://www.youtube.com/@badstion7638), recovered by OCR (Project BURST).	Fan translation: BADstion/gordof\nyoutube.com/@badstion7638
+ocr_badstion_sushirism	28	fan	ok	Fan translation by BADstion/Sushirism, from the English subtitles of BADstion's YouTube videos (https://www.youtube.com/@badstion7638), recovered by OCR (Project BURST).	Fan translation: BADstion/Sushirism\nyoutube.com/@badstion7638
+ocr_badstion_the_masked_translator	29	fan	ok	Fan translation by BADstion/The Masked Translator, from the English subtitles of BADstion's YouTube videos (https://www.youtube.com/@badstion7638), recovered by OCR (Project BURST).	Fan translation: BADstion/The Masked Translator\nyoutube.com/@badstion7638
+ocr_badstion_white_knight	30	fan	ok	Fan translation by BADstion/White Knight, from the English subtitles of BADstion's YouTube videos (https://www.youtube.com/@badstion7638), recovered by OCR (Project BURST).	Fan translation: BADstion/White Knight\nyoutube.com/@badstion7638
+ocr_kamihikouki	31	fan	ok	Fan translation by Kamihikouki, from the English subtitles of Kamihikouki's YouTube videos (https://www.youtube.com/@kmhk2212), recovered by OCR (Project BURST).	Fan translation: Kamihikouki\nyoutube.com/@kmhk2212
+ocr_kantan_subs	32	fan	ok	Fan translation by KanTan Subs, from the English subtitles of KanTan Subs's YouTube videos (https://www.youtube.com/@kantansubs9444), recovered by OCR (Project BURST).	Fan translation: KanTan Subs\nyoutube.com/@kantansubs9444
+ocr_sushirism	33	fan	ok	Fan translation by Sushirism, from the English subtitles of Sushirism's YouTube videos (https://www.youtube.com/@sushirism5182), recovered by OCR (Project BURST).	Fan translation: Sushirism\nyoutube.com/@sushirism5182
+ocr_teebalen	34	fan	ok	Fan translation by TeeBalen, from the English subtitles of TeeBalen's YouTube videos (https://www.youtube.com/@TeeBalen), recovered by OCR (Project BURST).	Fan translation: TeeBalen\nyoutube.com/@TeeBalen
+ocr_yukipogames	35	fan	ok	Fan translation by YukipoGames, from the English subtitles of YukipoGames's YouTube videos (https://www.youtube.com/@yukipogames), recovered by OCR (Project BURST).	Fan translation: YukipoGames\nyoutube.com/@yukipogames
+global_ui	36	official	ok	Official English UI text of Symphogear XD Unlimited 1.2.0 (Global release, Pokelabo), from the APK's messages.po. Property of the rights holders.	
+fandom_wiki	37	reference	ok	Character names and voice actors from the Symphogear Fandom Wiki (symphogear.fandom.com, CC BY-SA), as kept in the asset library's knowledge database (wiki snapshot of 2026-11-19).	
+xdu_wiki	38	reference	ok	Music Box track effects (page Songs; its translations by Millhi and KanadeAnon) and card attack, skill and memoria names (card templates, transcribed from the English version of the game) from the Symphogear XDU English Wiki (symphogear-xdu-english.fandom.com, CC BY-SA), as archived in asset-library (2026-12-19).	
+symphogear_wiki	39	reference	ok	Song credits, attribute names and older cards' attack names from the Symphogear Fandom Wiki (symphogear.fandom.com, song pages, page Attribute and the XDU card list (Eng Ver.), CC BY-SA), as archived in asset-library (2026-12-19).	
+sheet_names	40	reference	ok	Chapter names from the Symphogear XDU English Translation Sheet (community sheet, updated 2026-10-31).	
+added_sonocchi	41	fan	ok	Added by Project BURST (not in Sonocchi's own text).	Additional translation: Project BURST
+added_teebalen	42	fan	ok	Added by Project BURST (not in TeeBalen's own text).	Additional translation: Project BURST
+extended_ocr_teebalen	43	fan	ok	First sentence translated by TeeBalen, recovered by OCR from TeeBalen's YouTube videos (https://www.youtube.com/@TeeBalen). Second sentence translated by Project BURST from the Japanese game script.	Fan translation: TeeBalen / Additional translation: Project BURST\nyoutube.com/@TeeBalen
+ocr_badstion_sonocchi	44	fan	ok	Fan translation by BADstion/Sonocchi, from the English subtitles of BADstion's YouTube videos (https://www.youtube.com/@badstion7638), recovered by OCR (Project BURST).	Fan translation: BADstion/Sonocchi\nyoutube.com/@badstion7638
+ocr_faithseafood	45	fan	ok	Fan translation by Faithseafood, from the English subtitles of Faithseafood's YouTube videos (https://www.youtube.com/@faithseafood), recovered by OCR (Project BURST).	Fan translation: Faithseafood\nyoutube.com/@faithseafood
+ocr_sonocchi	46	fan	ok	Fan translation by Sonocchi, from the English subtitles of Sonocchi's YouTube videos (https://www.youtube.com/@Sonocchi), recovered by OCR (Project BURST).	Fan translation: Sonocchi\nyoutube.com/@Sonocchi
