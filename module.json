@@ -1,6 +1,6 @@
 {
  "id": "xdu-lang-en",
- "version": "0.1.12",
+ "version": "0.1.13",
  "title": "English language pack (en): official, fan and reviewed subtitle translations",
  "requires": {
   "client": "DMM 8.4.0",
@@ -18,18 +18,19 @@
   "form": "release 1",
   "story_scripts": 3025,
   "story_english_rows": 121717,
-  "native_port": "fb61c7f"
+  "native_port": "f18443f"
  },
  "testedWith": {
   "plugin": [
    "9.0.0-homebrew.8",
    "9.0.0-homebrew.9",
-   "9.0.0-homebrew.11"
+   "9.0.0-homebrew.11",
+   "9.0.0-homebrew.12"
   ]
  },
  "source": {
   "xdu-lang-en": {
-   "commit": "93b481cb9415",
+   "commit": "f6f4efd3546d",
    "branch": "main"
   }
  },
@@ -43,7 +44,7 @@
   "db/music_effects.tsv": "2731715803dcb0db37ddf194d146cd5d26af03ba0f3743927d2dbdde414664da",
   "db/music_titles.tsv": "759f74eb49b67af0ff085f1f5c2851e0068b30cf0e314b50a28f6b31def6d7cb",
   "db/story_titles.tsv": "cb6e68d331997053085373dca1d1c3c3832a6ad41ef20a36adf4fa5ba402379f",
-  "pack.json": "323407316562038713715583504f880600ec5c33f37d7c6a5b45650095d75f52",
+  "pack.json": "65fdda42df1cf7fb40af447cd679d2703e64f5f171fe69c3e9cf530eb3e8ea60",
   "prebuilt/gettext/en_US/LC_MESSAGES/messages.mo": "8f24826858ff250c845b4c3d50448f5e38c38cbed01d6025a39ea8c64f26ac37",
   "prebuilt/messages.mo": "8f24826858ff250c845b4c3d50448f5e38c38cbed01d6025a39ea8c64f26ac37",
   "prebuilt/messages.po": "a5a1ef70e16fe9e758ab12fcadacae43b132b6706cbb75d7db06df85e86dcbe4",
@@ -2897,7 +2898,7 @@
   "story/main_xd03/404001521.tsv": "ccf8766ae6e9d4fa60f76372652ad1175a799f621fe588691a57442444e22350",
   "story/main_xd03/404001522.tsv": "a28cfc3c3388a2d81893e170b3af20b0bd252688dfb7ada379891624a621a9ad",
   "story/main_xd03/404001531.tsv": "46da2c0f7db7c96dddf0f62d99a1b372c2fa31124aa9f364922124d74ff02611",
-  "story/names.tsv": "cbeab2ca7b9047ada01bb4208f3400dc83949953a2355f802218f5572acea450",
+  "story/names.tsv": "9e1b3d058705a64d26d300b3e3fc9d6421de72fab0002d62a5ca8d14d8cc5563",
   "story/scene_credits.tsv": "e3d77b00b09ad2c9eb425453684dbd29bbe60a0d3728916a5fe9dd5820b06f75",
   "story/scene_scripts.tsv": "a7612f75dc8634c4f4a1631fc04d976c1e038c9e647a233d3861a2a3ff413cf0",
   "story/side01/202000111.tsv": "65828c34ed804e61bae66b67ffcd2cef6f62e897e7f942c2191ce77bb94d7839",
@@ -3078,7 +3079,7 @@
   "story/side02/201007811.tsv": "cc0c031780bbaf3d0480feee53ac6123da4cdbba4b977e25f9d55b44e69dac86",
   "story/side02/201007911.tsv": "9d076c686030aac7620f44939a911845055700be87b7ee29dd7c118da0c55e60",
   "story/side02/201008011.tsv": "ac2bf43b79af32b185f1c84a6725aa72e0644d427c5cd279549a9d1fe3baa795",
-  "story/sources.tsv": "243d7c1839e00317767bf7efe11488066b35509d6a56590325fdec53709cc6b8",
+  "story/sources.tsv": "1e3fb69e21fc3d985dc8f2cf8ba4aafbedf54d6d022bcf061afb9d73d65165a7",
   "texts/battle_dialogue.tsv": "e783b3b92c84194ca82103eb58da3faaf177e33eb02b2a1cff5110e1a50761b7",
   "texts/credits_header.txt": "586bfdcc7b3a748779ea24b16435ff3229087573e8baaf1727a6b9e24ab46d46",
   "texts/popups/CopyRightScrollPopup.txt": "138a3d1f0295aff2eb741ed11f9a1062c3f9d367fdb754bee44bbcf932e1ec6d",

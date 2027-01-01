@@ -1,12 +1,12 @@
 {
   "id": "xdu-lang-en",
   "language": "en",
-  "version": "0.1.12",
+  "version": "0.1.13",
   "game": "Symphogear XD Unlimited, Japanese client 9.0.0 (story tables match the 9.0.0 CDN Utage scripts)",
   "global_po_sha256": "8ee3ba155c95e722f606cf964026ea44c42e8100435ef372a7f35e7e8d7a1a48",
   "generated": {
     "files": 3288,
-    "content_sha256": "aaa898134eb9b773beb1281b49a1576dd2d9f6778f3110fb14df2f43b98f9c4a",
+    "content_sha256": "9bbd830fdfc6fdf136e74803cb1c73be55d30eeb4d9124bbbab3a1c5abbf865a",
     "story": {
       "tables": 3025,
       "scenes_listed": 1541,
@@ -73,7 +73,7 @@
   "form": "release 1",
   "release": {
     "files": 3048,
-    "content_sha256": "74190f94984ab8ae78892f1cfc9d7c6a20be35ef03aea12bb7131f4e4c5a98a1",
+    "content_sha256": "bf950d7a425b6c32783b7811dc00ddb5e2f3207464b935efb514dfb30336b925",
     "story_scripts": 3025,
     "story_english_rows": 121717,
     "prebuilt": {
@@ -95,7 +95,7 @@
         "ui/place_texts.tsv": "4976b562e3fa742b2091c32715a351f9bd59370cdf29d96d817872902ead37ba",
         "ui/scene_texts.tsv": "018e7bffef24bceca253fe97b4bff3ab24daab6c54570355d663d308ef87c968"
       },
-      "native_port": "fb61c7f"
+      "native_port": "f18443f"
     }
   }
 }
